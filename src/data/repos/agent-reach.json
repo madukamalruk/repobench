@@ -1,0 +1,62 @@
+{
+  "id": "agent-reach",
+  "name": "Agent Reach",
+  "repoUrl": "https://github.com/Panniantong/agent-reach",
+  "sourceDiscovered": "https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md",
+  "stars": 116900,
+  "license": "MIT",
+  "version": "1.6.1",
+  "entryType": "tool",
+  "category": "web-research",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "windsurf", "cli"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["python", "public-web", "github", "youtube", "cli"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "One CLI for reading public web sources from an AI agent.",
+      "overview": "Agent Reach wraps platform-specific readers behind a Python CLI with JSON output. Its public channels can fetch material such as GitHub README files and YouTube subtitles when available.",
+      "verdictReason": "Use RepoBench's Lean Mode only. Keep the CLI in a dedicated venv on a non-system drive and limit it to public, unauthenticated sources. Skip CloakBrowser and all browser cookie or session copying.",
+      "capabilities": [
+        "Find public GitHub repositories and read their documentation or discussion threads.",
+        "Look up YouTube video metadata and subtitles when the video exposes them."
+      ],
+      "bestFor": [
+        "Agents that frequently need public GitHub, YouTube or web sources during research."
+      ],
+      "watchOutFor": [
+        "Some optional channels reuse browser logins. Leave those channels disabled and review setup steps before running them.",
+        "Use the official GitHub project as the package source. The similarly named PyPI package is unrelated.",
+        "Channel availability depends on upstream platform changes and what each source publishes."
+      ]
+    },
+    "si": {
+      "tagline": "AI agent එකකින් public web sources කියවන්න පුළුවන් තනි CLI එකක්.",
+      "overview": "Agent Reach එක platform එකකට වෙන වෙනම තියෙන readers, JSON output දෙන Python CLI එකක් හරහා භාවිත කරන්න ඉඩ දෙනවා. Public channels හරහා GitHub README files සහ තිබෙන විට YouTube subtitles වගේ දේවල් ගන්න පුළුවන්.",
+      "verdictReason": "RepoBench නිර්දේශ කරන Lean Mode එක විතරක් භාවිත කරන්න. CLI එක dedicated non-system drive එකක වෙනම venv එකක තියාගෙන, login අවශ්‍ය නැති public sources වලට සීමා කරන්න. CloakBrowser භාවිතයත් browser cookies හෝ sessions copy කිරීමත් මඟ හරින්න.",
+      "capabilities": [
+        "Public GitHub repos හොයාගෙන ඒවායේ documentation සහ discussion threads කියවන්න පුළුවන්.",
+        "YouTube video metadata සහ video එකෙන් ලබා දෙන subtitles බලන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Research කරන අතරතුර public GitHub, YouTube හෝ වෙනත් web sources නිතර අවශ්‍ය වෙන agents සඳහා ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "සමහර optional channels browser logins නැවත භාවිත කරනවා. ඒවා disable කරලා තියාගන්න. Setup steps ධාවනය කරන්න කලින් ඒවා කියවලා බලන්න.",
+        "Package එක සඳහා නිල GitHub project එක භාවිත කරන්න. PyPI එකේ ඒ නමට සමාන package එක වෙනත් project එකක එකක්.",
+        "Channel එකක් වැඩ කරනවාද කියන එක upstream platform එකේ වෙනස්කම් සහ source එකෙන් publish කරන දේ මත රඳා පවතිනවා."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["python -m venv .venv"],
+      "notes": {
+        "en": "Run this from a dedicated project directory on a non-system drive. This prepares the venv. Review the official GitHub release and its setup steps before adding the CLI. Use public channels only.",
+        "si": "Dedicated non-system drive එකක වෙන් කළ project directory එකෙන් මේ command එක ධාවනය කරලා venv එක හදාගන්න. CLI එක එකතු කරන්න කලින් නිල GitHub release එක සහ setup steps බලන්න. Public channels විතරක් භාවිත කරන්න."
+      }
+    }
+  ]
+}

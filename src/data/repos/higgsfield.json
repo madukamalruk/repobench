@@ -1,0 +1,51 @@
+{
+  "id": "higgsfield",
+  "name": "Higgsfield",
+  "repoUrl": "https://github.com/higgsfield-ai/higgsfield",
+  "sourceDiscovered": "https://github.com/higgsfield-ai/higgsfield",
+  "stars": 6400,
+  "license": "Apache-2.0",
+  "version": "0.0.3",
+  "entryType": "repo",
+  "category": "model-training",
+  "platforms": ["cli", "web-library"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["distributed-training", "gpu-cluster", "fsdp", "deepspeed", "pytorch"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "GPU cluster infrastructure for multi-node model pre-training.",
+      "overview": "The higgsfield-ai/higgsfield repository orchestrates distributed training across GPU nodes. The similarly named AI video website is a separate product.",
+      "verdictReason": "Skip it for a local agent stack. The framework targets GPU clusters running large training jobs, and the upstream repository is archived.",
+      "capabilities": [
+        "Allocate cluster nodes and queue experiments when compute resources are busy.",
+        "Shard model training across GPUs with PyTorch FSDP or DeepSpeed ZeRO-3."
+      ],
+      "bestFor": [
+        "Reading a historical example of multi-node training orchestration for large models."
+      ],
+      "watchOutFor": [
+        "The intended workflow depends on GPU nodes, distributed-training dependencies and cluster setup.",
+        "GitHub marks the repository as archived. Check its compatibility with current drivers and PyTorch before reusing code."
+      ]
+    },
+    "si": {
+      "tagline": "Multi-node model pre-training සඳහා හදපු GPU cluster infrastructure එකක්.",
+      "overview": "higgsfield-ai/higgsfield repo එක GPU nodes කිහිපයක distributed training jobs මෙහෙයවනවා. ඒ නමට සමාන AI video website එක වෙනම product එකක්.",
+      "verdictReason": "Local agent stack එකකට මේක මඟ හරින්න. Framework එක හදලා තියෙන්නේ විශාල training jobs ධාවනය කරන GPU clusters සඳහායි. Upstream repo එකත් දැන් archive කරලා.",
+      "capabilities": [
+        "Training jobs වලට cluster nodes වෙන් කරලා, compute resources කාර්යබහුල වෙලාවට experiments queue කරන්න පුළුවන්.",
+        "PyTorch FSDP හෝ DeepSpeed ZeRO-3 හරහා training එක GPU කිහිපයකට බෙදන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "විශාල models සඳහා multi-node training orchestration කරපු පැරණි උදාහරණයක් කියවා බලන්න ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "මේ workflow එකට GPU nodes, distributed-training dependencies සහ cluster setup එකක් අවශ්‍ය වෙනවා.",
+        "GitHub එකේ repo එක archived ලෙස දක්වනවා. Code එක නැවත භාවිත කරන්න කලින් වර්තමාන drivers සහ PyTorch එක්ක ගැළපෙනවාද බලන්න."
+      ]
+    }
+  },
+  "install": []
+}

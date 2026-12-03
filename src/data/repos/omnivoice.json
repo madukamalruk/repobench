@@ -1,0 +1,51 @@
+{
+  "id": "omnivoice",
+  "name": "OmniVoice",
+  "repoUrl": "https://github.com/k2-fsa/OmniVoice",
+  "sourceDiscovered": "https://huggingface.co/k2-fsa/OmniVoice/tree/main",
+  "stars": 17700,
+  "license": "Apache-2.0",
+  "version": "0.2.1",
+  "entryType": "repo",
+  "category": "audio-speech",
+  "platforms": ["cli", "web-library"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["text-to-speech", "voice-dubbing", "voice-cloning", "pytorch"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Multilingual text-to-speech for standalone voice dubbing.",
+      "overview": "OmniVoice is a zero-shot TTS model with a Python API and command-line tools. It generates speech from text and can condition the voice on a reference recording or a description of the speaker.",
+      "verdictReason": "Skip it for general agent setup. The published model files total about 3.27 GB before runtime dependencies and caches. Use a separate environment only when a project needs voice dubbing.",
+      "capabilities": [
+        "Synthesize speech in more than 600 languages according to the project.",
+        "Generate speech using a consented voice reference or configurable speaker traits."
+      ],
+      "bestFor": [
+        "A standalone dubbing project with prepared scripts and permission to use the reference voices."
+      ],
+      "watchOutFor": [
+        "Allow for storage beyond the published weights, including PyTorch, tokenizer files and local caches.",
+        "Test script pronunciation and runtime on the intended hardware before planning a production dubbing run."
+      ]
+    },
+    "si": {
+      "tagline": "වෙනම voice dubbing වැඩකට භාවිත කළ හැකි බහුභාෂා TTS model එකක්.",
+      "overview": "OmniVoice කියන්නේ Python API එකක් සහ command-line tools තියෙන zero-shot TTS model එකක්. Text එකෙන් කථන හඬ හදන අතර reference recording එකකට හෝ speaker ගේ හඬ ගැන විස්තරයකට අනුව ඒ හඬ සකස් කරන්න පුළුවන්.",
+      "verdictReason": "සාමාන්‍ය agent setup එකට මේක මඟ හරින්න. Runtime dependencies සහ caches ගණන් ගන්න කලින් publish කර ඇති model files විතරක් 3.27 GB පමණ වෙනවා. Project එකකට voice dubbing ඕනෑ වුණොත් විතරක් වෙනම environment එකක භාවිත කරන්න.",
+      "capabilities": [
+        "Project එකට අනුව භාෂා 600 කට වඩා වැඩි ගණනකින් කථන හඬ හදන්න පුළුවන්.",
+        "අවසරය ඇති reference recording එකකින් හෝ තෝරා දෙන speaker traits අනුව හඬ හදන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Script එක සූදානම් කරලා, reference හඬ භාවිතයට අවසර අරගෙන කරන වෙනම dubbing project එකකට ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "Weights වලට අමතරව PyTorch, tokenizer files සහ local caches සඳහාත් storage වෙන් කරන්න.",
+        "සම්පූර්ණ dubbing වැඩේ සැලසුම් කරන්න කලින් උච්චාරණය සහ ධාවන කාලය භාවිත කරන hardware එකෙන්ම පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": []
+}

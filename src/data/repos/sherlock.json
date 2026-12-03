@@ -1,0 +1,51 @@
+{
+  "id": "sherlock",
+  "name": "Sherlock",
+  "repoUrl": "https://github.com/sherlock-project/sherlock",
+  "sourceDiscovered": "https://github.com/sherlock-project/sherlock",
+  "stars": 120700,
+  "license": "MIT",
+  "version": "0.16.2",
+  "entryType": "tool",
+  "category": "security-osint",
+  "platforms": ["cli"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["osint", "username-lookup", "python", "cli"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "A specialist OSINT CLI for finding public username matches.",
+      "overview": "Sherlock checks whether a username appears on supported sites and returns candidate profile links. It is a narrow public account lookup tool.",
+      "verdictReason": "Skip it in a general coding-agent setup. Broad account checks and their dependencies add overhead for a workflow that rarely needs OSINT.",
+      "capabilities": [
+        "Check username availability or presence across a maintained collection of public sites.",
+        "Export candidate matches in formats such as CSV."
+      ],
+      "bestFor": [
+        "Auditing the public footprint of a username you own or are authorized to review."
+      ],
+      "watchOutFor": [
+        "A matching handle alone cannot establish that two profiles belong to the same person.",
+        "Changed site behavior, rate limits and ambiguous responses can produce missing or false results."
+      ]
+    },
+    "si": {
+      "tagline": "Public username matches හොයන විශේෂිත OSINT CLI එකක්.",
+      "overview": "Sherlock එක username එකක් support කරන sites වල පේන්න තියෙනවාද කියලා බලලා, ගැළපෙන්න පුළුවන් profile links දෙනවා. මේක public accounts හොයන්න හදපු සීමිත මෙවලමක්.",
+      "verdictReason": "සාමාන්‍ය coding-agent setup එකෙන් මේක මඟ හරින්න. OSINT කලාතුරකින් අවශ්‍ය වැඩකට sites ගණනාවක් පරීක්ෂා කිරීම සහ ඒ සඳහා dependencies තියාගැනීම අමතර බරක්.",
+      "capabilities": [
+        "Project එක නඩත්තු කරන public sites ලැයිස්තුවේ username එකක් පේන්න තියෙනවාද කියලා බලන්න පුළුවන්.",
+        "ගැළපෙන්න පුළුවන් results CSV වගේ formats වලට export කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "ඔබට අයිති හෝ පරීක්ෂා කරන්න අවසර තියෙන username එකක public footprint එක බලන්න ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "Handle එක සමාන වුණාට profiles දෙකම එකම පුද්ගලයාගේ කියලා තහවුරු කරන්න බැහැ.",
+        "Site එකක හැසිරීම වෙනස් වීම, rate limits සහ අපැහැදිලි responses නිසා වැරදි results එන්න හෝ සමහර results මඟහැරෙන්න පුළුවන්."
+      ]
+    }
+  },
+  "install": []
+}
