@@ -1,0 +1,60 @@
+{
+  "id": "stlink",
+  "name": "stlink",
+  "repoUrl": "https://github.com/stlink-org/stlink",
+  "sourceDiscovered": "https://github.com/stlink-org/stlink",
+  "stars": 5261,
+  "license": "BSD-3-Clause",
+  "version": "latest",
+  "entryType": "tool",
+  "category": "developer-tooling",
+  "platforms": ["cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["stm32", "stlink", "arm", "cortex-m", "gdb", "embedded", "cli"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Open-source STM32 MCU programming, flashing, and GDB debugging toolset.",
+      "overview": "stlink is the standard open-source host toolset (`st-flash`, `st-info`, `st-util`) for programming and debugging STM32 microcontrollers over ST-LINK/V2 and ST-LINK-V3 probes.",
+      "verdictReason": "Essential, battle-tested CLI foundation for any STM32 hardware bring-up, flashing script, or GDB-based debugging pipeline.",
+      "capabilities": [
+        "Probe connected STM32 MCUs, read chip IDs/flash sizes, and flash binary or ELF images via `st-flash` and `st-info`.",
+        "Expose a GDB server (`st-util`) for step-by-step hardware debugging, semihosting, and trace workflows."
+      ],
+      "bestFor": [
+        "STM32 firmware engineers and robotics teams automating build-and-flash scripts or local GDB debugging."
+      ],
+      "watchOutFor": [
+        "Requires proper USB/udev permissions (or ST-LINK drivers on Windows) to access hardware probes reliably.",
+        "Verify target flash addresses and readout protection options before running erase or write commands."
+      ]
+    },
+    "si": {
+      "tagline": "STM32 MCU programming, flashing, සහ GDB debugging සඳහා open-source toolset එක.",
+      "overview": "stlink කියන්නේ ST-LINK/V2 සහ ST-LINK-V3 probes හරහා STM32 microcontrollers program සහ debug කරන්න භාවිත කරන ප්‍රමුඛ open-source host toolset (`st-flash`, `st-info`, `st-util`) එකයි.",
+      "verdictReason": "ඕනෑම STM32 hardware bring-up, flashing script, හෝ GDB debugging pipeline එකක් සඳහා අත්‍යවශ්‍ය සහ විශ්වාසදායක CLI toolset එකක්.",
+      "capabilities": [
+        "`st-flash` සහ `st-info` හරහා connect වෙලා තියෙන STM32 MCUs probe කරන්න, chip info බලන්න, සහ binaries flash කරන්න පුළුවන්.",
+        "Step-by-step hardware debugging, semihosting, සහ trace workflows සඳහා `st-util` GDB server එක run කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Build-and-flash scripts හෝ local GDB debugging automate කරන STM32 firmware engineers සහ robotics teams සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Hardware probes access කරන්න නිවැරදි USB/udev permissions (හෝ Windows වල ST-LINK drivers) අවශ්‍ය වෙනවා.",
+        "Erase හෝ write commands run කරන්න කලින් target flash addresses සහ protection settings පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["st-info --probe"],
+      "notes": {
+        "en": "Install via your OS package manager or official GitHub releases, then run `st-info --probe` to verify ST-LINK probe detection.",
+        "si": "OS package manager එකෙන් හෝ නිල GitHub releases වලින් install කරලා, `st-info --probe` මගින් ST-LINK probe එක detect වෙනවාද කියලා තහවුරු කරගන්න."
+      }
+    }
+  ]
+}

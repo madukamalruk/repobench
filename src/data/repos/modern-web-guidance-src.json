@@ -1,0 +1,49 @@
+{
+  "id": "modern-web-guidance-src",
+  "name": "Modern Web Guidance (Source)",
+  "repoUrl": "https://github.com/GoogleChrome/modern-web-guidance-src",
+  "sourceDiscovered": "https://github.com/GoogleChrome/modern-web-guidance-src",
+  "stars": 12497,
+  "license": "Apache-2.0",
+  "version": "main",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["web-library", "cli"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["web-standards", "chrome", "source-repo", "documentation", "baseline"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Upstream source repository for GoogleChrome's Modern Web Guidance skill.",
+      "overview": "This repository hosts the authoring source, build scripts, and underlying documentation used to generate the distributed GoogleChrome/modern-web-guidance skill package.",
+      "verdictReason": "Keep as a reference repository if you want to inspect how GoogleChrome structures and compiles web-platform guidance for agents; install the compiled skill repo instead for daily use.",
+      "capabilities": [
+        "Shows the source markdown, taxonomy, and build pipeline behind modern-web-guidance.",
+        "Useful for verifying where specific web best-practice rules originate."
+      ],
+      "bestFor": [
+        "Skill authors studying how large vendor guidance packs are structured and built."
+      ],
+      "watchOutFor": [
+        "Do not install this raw source repo directly as an agent skill—use GoogleChrome/modern-web-guidance instead."
+      ]
+    },
+    "si": {
+      "tagline": "GoogleChrome හි Modern Web Guidance skill එකේ upstream source repository එක.",
+      "overview": "මෙම repository එක මඟින් GoogleChrome/modern-web-guidance skill package එක නිර්මාණය කිරීමට භාවිත කරන authoring source, build scripts, සහ මූලික documentation අන්තර්ගත වෙනවා.",
+      "verdictReason": "GoogleChrome විසින් agents සඳහා web-platform guidance සකස් කරන ආකාරය බැලීමට reference repository එකක් ලෙස තබා ගන්න; දෛනික භාවිතය සඳහා compiled skill repo එක ස්ථාපනය කරන්න.",
+      "capabilities": [
+        "Modern-web-guidance පිටුපස ඇති source markdown, taxonomy, සහ build pipeline එක පෙන්වනවා.",
+        "නිශ්චිත web best-practice rules පැමිණෙන මූලාශ්‍රය තහවුරු කර ගැනීමට උදව් වෙනවා."
+      ],
+      "bestFor": [
+        "විශාල vendor guidance packs සකස් කර build කරන ආකාරය අධ්‍යයනය කරන skill authors සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "මෙම raw source repo එක කෙලින්ම agent skill එකක් ලෙස ස්ථාපනය නොකරන්න—ඒ වෙනුවට GoogleChrome/modern-web-guidance භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": []
+}

@@ -1,0 +1,49 @@
+{
+  "id": "top-github-users",
+  "name": "Top GitHub Users",
+  "repoUrl": "https://github.com/gayanvoice/top-github-users",
+  "sourceDiscovered": "https://github.com/gayanvoice/top-github-users",
+  "stars": 4992,
+  "license": "Unknown",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "productivity",
+  "platforms": ["web-library"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["github", "rankings", "leaderboard", "metrics"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Automated GitHub user follower and contribution ranking lists by country.",
+      "overview": "Generates country-level leaderboards of GitHub accounts ranked by follower count and public contributions.",
+      "verdictReason": "Skip for engineering workflows—follower and commit leaderboards are vanity metrics with no practical impact on code quality, tooling, or learning.",
+      "capabilities": [
+        "Publishes static country-by-country Markdown leaderboards of GitHub user rankings."
+      ],
+      "bestFor": [
+        "Casual curiosity about GitHub follower rankings by country."
+      ],
+      "watchOutFor": [
+        "Follower and raw commit counts do not measure engineering skill or project impact.",
+        "License is unspecified and the repo offers no reusable developer tooling."
+      ]
+    },
+    "si": {
+      "tagline": "රට අනුව GitHub පරිශීලකයන්ගේ followers සහ contributions ශ්‍රේණිගත කරන ලැයිස්තු.",
+      "overview": "Follower සංඛ්‍යාව සහ public contributions අනුව රට මට්ටමින් GitHub ගිණුම්වල leaderboards ජනනය කරන repository එකකි.",
+      "verdictReason": "Engineering workflows සඳහා මඟ හරින්න—follower සහ commit leaderboards යනු code quality, tooling හෝ ඉගෙනීමට ප්‍රායෝගික බලපෑමක් නැති vanity metrics පමණි.",
+      "capabilities": [
+        "රට අනුව GitHub පරිශීලක ශ්‍රේණිගත කිරීම් static Markdown leaderboards ලෙස පළ කරයි."
+      ],
+      "bestFor": [
+        "රට අනුව GitHub follower ශ්‍රේණිගත කිරීම් ගැන සාමාන්‍ය කුතුහලය සඳහා පමණි."
+      ],
+      "watchOutFor": [
+        "Follower සහ raw commit සංඛ්‍යාවලින් ඉංජිනේරු කුසලතාව හෝ ව්‍යාපෘති බලපෑම මනිනු නොලැබේ.",
+        "License එක සඳහන් කර නැති අතර නැවත භාවිත කළ හැකි developer tooling කිසිවක් අඩංගු නොවේ."
+      ]
+    }
+  },
+  "install": []
+}

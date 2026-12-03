@@ -1,0 +1,51 @@
+{
+  "id": "claude-bughunter",
+  "name": "Claude BugHunter",
+  "repoUrl": "https://github.com/elementalsouls/Claude-BugHunter",
+  "sourceDiscovered": "https://github.com/elementalsouls/Claude-BugHunter",
+  "stars": 34265,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "security-osint",
+  "platforms": ["claude-code"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["security", "bug-bounty", "red-team", "pentesting", "claude-code"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Large Claude Code skill bundle for bug bounty hunting and external red-team testing.",
+      "overview": "Claude BugHunter packages 85 skills, 16 slash commands, and hundreds of vulnerability patterns aimed at bug bounty hunting and external offensive security assessments.",
+      "verdictReason": "Skip for general engineering workspaces: installing an 85-skill offensive bundle bloats agent context and is unnecessary when focused defensive security-audit skills already cover codebase hardening.",
+      "capabilities": [
+        "Provides pattern libraries and slash commands across 24 vulnerability classes for bug bounty workflows.",
+        "Includes infrastructure and identity attack checklists for authorized external red-team engagements."
+      ],
+      "bestFor": [
+        "Dedicated, authorized bug bounty hunters or offensive security researchers working in isolated environments."
+      ],
+      "watchOutFor": [
+        "Massive skill/command surface area increases prompt context overhead and trigger collisions.",
+        "Offensive security workflows must only be used against explicitly authorized targets."
+      ]
+    },
+    "si": {
+      "tagline": "Bug bounty hunting සහ external red-team testing සඳහා විශාල Claude Code skill bundle එකක්.",
+      "overview": "Claude BugHunter තුළ bug bounty hunting සහ offensive security assessments ඉලක්ක කරගත් skills 85ක්, slash commands 16ක්, සහ vulnerability patterns විශාල ප්‍රමාණයක් අඩංගු වෙනවා.",
+      "verdictReason": "සාමාන්‍ය engineering workspaces සඳහා මඟ හරින්න: skills 85ක විශාල offensive bundle එකක් install කිරීමෙන් agent context එක අනවශ්‍ය ලෙස පිරෙන අතර, defensive security-audit skills දැනටමත් codebase hardening සඳහා ප්‍රමාණවත්.",
+      "capabilities": [
+        "Bug bounty workflows සඳහා vulnerability classes 24ක් ආවරණය කරන pattern libraries සහ slash commands ලබා දෙනවා.",
+        "Authorized red-team engagements සඳහා infrastructure සහ identity attack checklists අඩංගුයි."
+      ],
+      "bestFor": [
+        "Isolated environments වල authorized bug bounty හෝ offensive security research කරන අයට පමණක් ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "විශාල skill/command ප්‍රමාණය නිසා prompt context overhead සහ skill trigger collisions ඇති වෙන්න පුළුවන්.",
+        "Offensive security workflows භාවිත කළ යුත්තේ නිල අවසරය ඇති targets වලට පමණයි."
+      ]
+    }
+  },
+  "install": []
+}

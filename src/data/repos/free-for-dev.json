@@ -1,0 +1,55 @@
+{
+  "id": "free-for-dev",
+  "name": "Free for Dev",
+  "repoUrl": "https://github.com/ripienaar/free-for-dev",
+  "sourceDiscovered": "https://github.com/ripienaar/free-for-dev",
+  "stars": 144739,
+  "license": "Unknown",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "productivity",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["awesome-list", "free-tier", "saas", "devops", "cloud", "infrastructure"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Community-curated directory of SaaS, PaaS, and IaaS services offering free developer tiers.",
+      "overview": "A massive, continuously updated awesome-list cataloging cloud hosting, databases, CI/CD, monitoring, auth, email, and developer infrastructure services that provide meaningful free tiers for indie devs and students.",
+      "verdictReason": "Bookmark as a go-to reference when choosing zero-cost hosting, auth, telemetry, or database services for prototypes and student projects.",
+      "capabilities": [
+        "Organizes hundreds of developer services by category including PaaS, DBaaS, CI/CD, DNS, monitoring, and storage.",
+        "Summarizes exact free-tier quotas, limits, and credit-card requirements where documented.",
+        "Maintained via community PRs with automated link and formatting checks."
+      ],
+      "bestFor": [
+        "Students, solo builders, and early-stage prototypes needing zero-budget cloud infrastructure.",
+        "Quickly comparing free-tier limits across competing SaaS and PaaS providers."
+      ],
+      "watchOutFor": [
+        "Cloud providers frequently change or deprecate free tiers—always verify current pricing on the vendor's official site before committing.",
+        "Some listed services require a credit card for identity verification even on the free plan."
+      ]
+    },
+    "si": {
+      "tagline": "Developers ලට free tiers ලබා දෙන SaaS, PaaS සහ IaaS සේවා එකතු කළ community directory එක.",
+      "overview": "Cloud hosting, databases, CI/CD, monitoring, auth, email සහ developer infrastructure සේවා අතරින් සැලකිය යුතු free tiers ලබා දෙන සේවා වර්ගීකරණය කර ඇති නිරන්තරයෙන් යාවත්කාලීන වන awesome-list එකක්.",
+      "verdictReason": "Prototypes සහ student projects සඳහා වියදමක් නැති hosting, auth, telemetry හෝ database සේවා තෝරා ගැනීමේදී ප්‍රධාන reference එකක් ලෙස තබා ගන්න.",
+      "capabilities": [
+        "PaaS, DBaaS, CI/CD, DNS, monitoring සහ storage වැනි කාණ්ඩ අනුව සේවා සිය ගණනක් පෙළගස්වා ඇත.",
+        "සටහන් කර ඇති තැන්වලදී නිශ්චිත free-tier quotas, සීමාවන් සහ credit-card අවශ්‍යතා සාරාංශ කරයි.",
+        "Automated link සහ formatting checks සමඟ community PRs හරහා නඩත්තු කෙරේ."
+      ],
+      "bestFor": [
+        "Zero-budget cloud infrastructure අවශ්‍ය සිසුන්ට, solo builders ලට සහ early-stage prototypes වලට.",
+        "තරඟකාරී SaaS සහ PaaS providers අතර free-tier සීමාවන් ඉක්මනින් සංසන්දනය කිරීමට."
+      ],
+      "watchOutFor": [
+        "Cloud providers නිතර free tiers වෙනස් කරන හෝ නවත්වන නිසා, භාවිතයට පෙර අදාළ vendor ගේ නිල වෙබ් අඩවියෙන් වත්මන් pricing පරීක්ෂා කරන්න.",
+        "සමහර සේවා free plan එක සඳහා වුවද identity verification වෙනුවෙන් credit card එකක් ඉල්ලා සිටිය හැක."
+      ]
+    }
+  },
+  "install": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "freecad-mcp",
+  "name": "FreeCAD MCP",
+  "repoUrl": "https://github.com/neka-nat/freecad-mcp",
+  "sourceDiscovered": "https://github.com/neka-nat/freecad-mcp",
+  "stars": 3582,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["freecad", "cad", "3d-modeling", "mcp", "python", "hardware"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Model Context Protocol server for controlling FreeCAD with AI agents.",
+      "overview": "FreeCAD MCP bridges AI coding agents and FreeCAD via an RPC/MCP interface, allowing agents to create documents, build parametric objects, execute FreeCAD Python code, and inspect 3D viewport renders.",
+      "verdictReason": "Strong fit for parametric mechanical CAD, enclosure design, and robotics hardware co-design where reproducible Python-driven FreeCAD geometry is preferred.",
+      "capabilities": [
+        "Create and edit FreeCAD documents, parametric solids, and parts library components via MCP tools.",
+        "Execute FreeCAD Python scripts and capture viewport screenshots for visual verification."
+      ],
+      "bestFor": [
+        "Hardware and robotics engineers automating parametric enclosures, brackets, and STEP/DXF exports."
+      ],
+      "watchOutFor": [
+        "Requires a running FreeCAD instance with the companion RPC addon enabled.",
+        "Always inspect generated dimensions and clearances in FreeCAD before exporting files for 3D printing or laser cutting."
+      ]
+    },
+    "si": {
+      "tagline": "AI agents මගින් FreeCAD පාලනය කරන්න පුළුවන් Model Context Protocol server එක.",
+      "overview": "FreeCAD MCP මගින් RPC/MCP interface එකක් හරහා AI agents සහ FreeCAD සම්බන්ධ කරනවා. මෙයින් documents හදන්න, parametric objects build කරන්න, FreeCAD Python code run කරන්න, සහ 3D viewport views බලන්න පුළුවන්.",
+      "verdictReason": "Parametric mechanical CAD, enclosure design, සහ Python-driven robotics hardware co-design workflows වලට ඉතාම ගැළපෙන MCP server එකක්.",
+      "capabilities": [
+        "MCP tools හරහා FreeCAD documents, parametric solids, සහ parts library components create සහ edit කරන්න පුළුවන්.",
+        "FreeCAD Python scripts execute කරලා visual verification සඳහා viewport screenshots ගන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Parametric enclosures, brackets, සහ STEP/DXF exports automate කරන hardware සහ robotics engineers සඳහා වඩාත් සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "මෙය වැඩ කරන්න FreeCAD instance එකක් සහ companion RPC addon එක enable කරලා run වෙමින් තිබිය යුතුයි.",
+        "3D printing හෝ laser cutting වලට files export කරන්න කලින් FreeCAD ඇතුළේ dimensions සහ clearances අනිවාර්යයෙන් පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["uvx freecad-mcp"],
+      "notes": {
+        "en": "Install the FreeCAD RPC addon inside FreeCAD first, then configure `freecad-mcp` in your MCP client.",
+        "si": "මුලින්ම FreeCAD ඇතුළේ FreeCAD RPC addon එක install කරලා, ඊට පස්සේ ඔබේ MCP client එකේ `freecad-mcp` configure කරගන්න."
+      }
+    }
+  ]
+}

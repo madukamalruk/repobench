@@ -1,0 +1,60 @@
+{
+  "id": "auth0-agent-skills",
+  "name": "Auth0 Agent Skills",
+  "repoUrl": "https://github.com/auth0/agent-skills",
+  "sourceDiscovered": "https://github.com/auth0/agent-skills",
+  "stars": 60,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "security-osint",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["auth0", "oauth", "rbac", "sso", "authentication", "skills"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Auth0 skills for implementing OAuth, RBAC, SSO, and SDK integrations safely.",
+      "overview": "Auth0's official agent skills guide coding assistants through current Auth0 JavaScript/TypeScript SDKs, OAuth2/OIDC flows, role-based access control (RBAC), and secure token handling.",
+      "verdictReason": "Enable on demand when integrating or auditing Auth0 authentication. Authentication flows are easy to misconfigure, so official SDK guidance is valuable when Auth0 is in your stack.",
+      "capabilities": [
+        "Guide Auth0 SDK setup for web apps and APIs using current patterns.",
+        "Enforce proper OAuth2/OIDC callback, session, and RBAC claim validation."
+      ],
+      "bestFor": [
+        "Applications using Auth0 for login, SSO, or API authorization."
+      ],
+      "watchOutFor": [
+        "Never commit Auth0 client secrets or tenant credentials into source files.",
+        "Only enable when Auth0 is actually part of the project stack."
+      ]
+    },
+    "si": {
+      "tagline": "OAuth, RBAC, SSO සහ Auth0 SDK integrations ආරක්ෂිතව implement කරන්න නිල Auth0 skills.",
+      "overview": "Auth0 හි නිල agent skills මඟින් අලුත් Auth0 JavaScript/TypeScript SDKs, OAuth2/OIDC flows, RBAC සහ ආරක්ෂිත token handling සඳහා coding assistants වලට නිවැරදි මඟපෙන්වීම ලබා දෙනවා.",
+      "verdictReason": "Auth0 authentication integrate කරද්දී හෝ audit කරද්දී විතරක් on-demand enable කරන්න. Auth flows වැරදෙන්න ඉඩ වැඩි නිසා Auth0 භාවිත කරන stack එකකදී මේක ඉතා ප්‍රයෝජනවත්.",
+      "capabilities": [
+        "Web apps සහ APIs සඳහා අලුත් patterns අනුව Auth0 SDK setup කරන්න මඟ පෙන්වනවා.",
+        "නිවැරදි OAuth2/OIDC callback, session සහ RBAC claim validation ක්‍රියාත්මක කරනවා."
+      ],
+      "bestFor": [
+        "Login, SSO හෝ API authorization සඳහා Auth0 භාවිත කරන applications."
+      ],
+      "watchOutFor": [
+        "Auth0 client secrets හෝ tenant credentials කිසිවිටෙක source files වල commit කරන්න එපා.",
+        "Project එකේ Auth0 භාවිත වෙනවා නම් විතරක් enable කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["npx skills add auth0/agent-skills"],
+      "notes": {
+        "en": "Install or enable only in repositories using Auth0.",
+        "si": "Auth0 භාවිත කරන repositories වල විතරක් install හෝ enable කරන්න."
+      }
+    }
+  ]
+}

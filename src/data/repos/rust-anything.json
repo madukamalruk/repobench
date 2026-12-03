@@ -1,0 +1,51 @@
+{
+  "id": "rust-anything",
+  "name": "rust-anything",
+  "repoUrl": "https://github.com/erkamyaman/rust-anything",
+  "sourceDiscovered": "https://github.com/erkamyaman/rust-anything",
+  "stars": 13425,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["claude-code", "codex", "cli"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["rust", "migration", "porting", "ffi", "pyo3", "napi"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Agent skill workflow for incrementally rewriting existing apps in Rust.",
+      "overview": "rust-anything guides coding agents through piece-by-piece rewrites of TypeScript, Python, Go, C, and other codebases into Rust, verifying parity against the original implementation at each step via FFI, PyO3, or N-API.",
+      "verdictReason": "Skip unless you are actively migrating a production codebase to Rust; incremental FFI-bridged rewrites add build complexity that is unnecessary for standard TypeScript, Python, or C++ embedded projects.",
+      "capabilities": [
+        "Plans incremental module-by-module Rust ports with differential testing against the original code.",
+        "Supports FFI bridges such as PyO3 for Python and N-API for Node.js/TypeScript."
+      ],
+      "bestFor": [
+        "Teams intentionally porting performance-critical modules from Python or Node.js into Rust."
+      ],
+      "watchOutFor": [
+        "Mixed-language FFI boundaries increase build toolchain and debugging complexity.",
+        "Not relevant if your target stack is already native C/C++ firmware or standard web TypeScript."
+      ]
+    },
+    "si": {
+      "tagline": "පවතින apps පියවරෙන් පියවර Rust වලට rewrite කරන්න උදව් වෙන agent skill එකක්.",
+      "overview": "rust-anything මගින් TypeScript, Python, Go, C වැනි codebases කොටසින් කොටස Rust වලට rewrite කරමින්, සෑම පියවරකදීම FFI, PyO3, හෝ N-API හරහා මුල් code එක සමඟ parity පරීක්ෂා කිරීමට agents වලට මඟ පෙන්වනවා.",
+      "verdictReason": "Active Rust migration project එකක් නොමැති නම් මඟ හරින්න; සාමාන්‍ය TypeScript, Python, හෝ C++ embedded projects වලට FFI-bridged rewrites අනවශ්‍ය build complexity එකක් එකතු කරනවා.",
+      "capabilities": [
+        "මුල් code එකට සාපේක්ෂව differential testing එක්ක module-by-module Rust ports සැලසුම් කරනවා.",
+        "Python සඳහා PyO3 සහ Node.js/TypeScript සඳහා N-API වැනි FFI bridges සඳහා සහාය දෙනවා."
+      ],
+      "bestFor": [
+        "Python හෝ Node.js වල performance-critical modules හිතාමතාම Rust වලට port කරන teams සඳහා ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "Mixed-language FFI boundaries නිසා build toolchain සහ debugging සංකීර්ණ වෙනවා.",
+        "ඔබේ stack එක දැනටමත් native C/C++ firmware හෝ සාමාන්‍ය web TypeScript නම් මෙය අවශ්‍ය වන්නේ නැහැ."
+      ]
+    }
+  },
+  "install": []
+}

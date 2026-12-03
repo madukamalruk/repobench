@@ -1,0 +1,62 @@
+{
+  "id": "diagram-design",
+  "name": "Diagram Design",
+  "repoUrl": "https://github.com/cathrynlavery/diagram-design",
+  "sourceDiscovered": "https://github.com/cathrynlavery/diagram-design",
+  "stars": 78479,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "image-video",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "active",
+  "tags": ["diagrams", "svg", "html", "architecture", "data-visualization"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Editorial HTML+SVG diagram skill covering 54 diagram types without Mermaid slop.",
+      "overview": "Diagram Design guides coding agents to build crisp, self-contained HTML and SVG diagrams across 54 structured types—including architecture, sequence, state, ER, Gantt, Sankey, and Wardley maps—avoiding generic Mermaid defaults.",
+      "verdictReason": "Excellent replacement for raw Mermaid when publication-grade visual clarity is needed, though it should be used on demand rather than replacing lightweight markdown diagrams everywhere.",
+      "capabilities": [
+        "Covers 54 editorial diagram types including architecture, sequence, state, ER, Gantt, Sankey, and UML.",
+        "Outputs self-contained HTML and SVG with clean typography and zero drop-shadow clutter.",
+        "Can redraw existing draw.io, Excalidraw, Mermaid, or PlantUML diagrams into bespoke SVGs."
+      ],
+      "bestFor": [
+        "Technical reports, engineering documentation, and architecture deep-dives needing clean vector diagrams."
+      ],
+      "watchOutFor": [
+        "Self-contained HTML+SVG outputs are heavier to maintain in git diffs than plain Mermaid text.",
+        "Verify text wrapping and arrow routing in a browser after generation."
+      ]
+    },
+    "si": {
+      "tagline": "Mermaid slop නොමැතිව diagram වර්ග 54ක් ආවරණය කරන editorial HTML+SVG diagram skill එකක්.",
+      "overview": "Diagram Design මඟින් architecture, sequence, state, ER, Gantt, Sankey, සහ Wardley maps ඇතුළු structured diagram වර්ග 54ක් සඳහා පැහැදිලි, self-contained HTML සහ SVG diagrams සෑදීමට coding agents වලට මඟ පෙන්වනවා.",
+      "verdictReason": "උසස් තත්ත්වයේ visual clarity අවශ්‍ය විට සාමාන්‍ය Mermaid වෙනුවට භාවිත කළ හැකි විශිෂ්ට විකල්පයකි. නමුත් සෑම තැනකම සරල markdown diagrams වෙනුවට නොව අවශ්‍ය විට පමණක් භාවිත කරන්න.",
+      "capabilities": [
+        "Architecture, sequence, state, ER, Gantt, Sankey, සහ UML ඇතුළු editorial diagram වර්ග 54ක් ආවරණය කරනවා.",
+        "පිරිසිදු typography සහිත self-contained HTML සහ SVG output ලබා දෙනවා.",
+        "පවතින draw.io, Excalidraw, Mermaid, හෝ PlantUML diagrams නැවත bespoke SVGs ලෙස ඇඳිය හැක."
+      ],
+      "bestFor": [
+        "පිරිසිදු vector diagrams අවශ්‍ය technical reports, engineering documentation, සහ architecture deep-dives සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Self-contained HTML+SVG files සාමාන්‍ය Mermaid text වලට වඩා git diffs වලදී නඩත්තු කිරීමට බර වැඩියි.",
+        "නිර්මාණය කළ පසු text wrapping සහ arrow routing browser එකකින් පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/cathrynlavery/diagram-design.git"],
+      "notes": {
+        "en": "Add to your skills folder and invoke on demand when bespoke HTML+SVG diagrams are required.",
+        "si": "ඔබේ skills folder එකට එකතු කර bespoke HTML+SVG diagrams අවශ්‍ය විට පමණක් invoke කරන්න."
+      }
+    }
+  ]
+}

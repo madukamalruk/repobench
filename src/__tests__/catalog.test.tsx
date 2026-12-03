@@ -70,32 +70,39 @@ test('combines instant search with verdict and category and clears those filters
   fireEvent.change(search, { target: { value: 'subtitles' } })
   fireEvent.change(category, { target: { value: 'web-research' } })
   expect(screen.getByRole('button', { name: 'Agent Reach' })).toBeVisible()
-  expect(screen.getByRole('status')).toHaveTextContent('1 of 4 entries')
+  expect(screen.getByRole('status')).toHaveTextContent(`1 of ${repos.length} entries`)
   expect(Object.fromEntries(new URLSearchParams(window.location.search))).toEqual({
     lang: 'en', q: 'subtitles', verdict: 'conditional', cat: 'web-research',
   })
 
   fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }))
-  expect(screen.getAllByRole('article')).toHaveLength(4)
+  expect(screen.getAllByRole('article')).toHaveLength(repos.length)
   expect(search).toHaveFocus()
   expect(window.location.search).toBe('?lang=en')
 })
 
 test('initializes the other facets from a shared URL and responds to history navigation', () => {
+  const cliSavedTools = repos.filter(
+    (repo) => repo.platforms.includes('cli') && repo.entryType === 'tool' && repo.status === 'saved',
+  )
+  const webArchivedRepos = repos.filter(
+    (repo) => repo.platforms.includes('web-library') && repo.entryType === 'repo' && repo.status === 'archived',
+  )
+
   window.history.replaceState(null, '', '/?platform=cli&type=tool&status=saved')
   render(<App />)
 
   expect(screen.getByRole('combobox', { name: 'Platform' })).toHaveValue('cli')
   expect(screen.getByRole('combobox', { name: 'Entry type' })).toHaveValue('tool')
   expect(screen.getByRole('combobox', { name: 'Status' })).toHaveValue('saved')
-  expect(screen.getAllByRole('article')).toHaveLength(1)
+  expect(screen.getAllByRole('article')).toHaveLength(cliSavedTools.length)
   expect(screen.getByRole('button', { name: 'Agent Reach' })).toBeVisible()
 
   act(() => {
     window.history.replaceState(null, '', '/?platform=web-library&type=repo&status=archived')
     window.dispatchEvent(new PopStateEvent('popstate'))
   })
-  expect(screen.getAllByRole('article')).toHaveLength(2)
+  expect(screen.getAllByRole('article')).toHaveLength(webArchivedRepos.length)
   expect(screen.getByRole('button', { name: 'OmniVoice' })).toBeVisible()
   expect(screen.getByRole('button', { name: 'Higgsfield' })).toBeVisible()
 })

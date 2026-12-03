@@ -1,0 +1,62 @@
+{
+  "id": "last30days-skill",
+  "name": "Last 30 Days Skill",
+  "repoUrl": "https://github.com/mvanhorn/last30days-skill",
+  "sourceDiscovered": "https://github.com/mvanhorn/last30days-skill",
+  "stars": 80140,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "web-research",
+  "platforms": ["antigravity", "claude-code", "codex", "cli"],
+  "verdict": "conditional",
+  "status": "active",
+  "tags": ["research", "trends", "hacker-news", "reddit", "github", "youtube", "keyless"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Agent skill for researching the last 30 days of developer trends across public feeds.",
+      "overview": "Last 30 Days Skill aggregates recent discussions, releases, and signals from Hacker News, Reddit, GitHub, YouTube, Polymarket, and other public sources to summarize what changed in the past month.",
+      "verdictReason": "Great for trend discovery when strictly run in keyless mode (--no-browser-cookies --web-backend keyless). Never enable browser cookie copying or authenticated scraping.",
+      "capabilities": [
+        "Discovers recent developer discussions and trending repositories across HN, Reddit, GitHub, and YouTube.",
+        "Supports keyless public-web mode without requiring paid search APIs or browser cookies.",
+        "Synthesizes 30-day snapshots suitable for tech research and blog topic discovery."
+      ],
+      "bestFor": [
+        "Tracking recent ecosystem shifts, new tool releases, and developer community sentiment."
+      ],
+      "watchOutFor": [
+        "Always pass --no-browser-cookies and --web-backend keyless; never copy browser cookies or session tokens.",
+        "Verify claims and release details against primary upstream repositories before citing."
+      ]
+    },
+    "si": {
+      "tagline": "පසුගිය දින 30 තුළ developer trends public feeds හරහා research කිරීමේ agent skill එකක්.",
+      "overview": "Last 30 Days Skill මඟින් Hacker News, Reddit, GitHub, YouTube, Polymarket, සහ වෙනත් public sources වලින් මෑත කාලීන සාකච්ඡා සහ නව releases එකතු කර පසුගිය මාසයේ ප්‍රවණතා සාරාංශ කරනවා.",
+      "verdictReason": "Keyless mode (--no-browser-cookies --web-backend keyless) එකෙන් පමණක් ධාවනය කරන විට trend discovery සඳහා ඉතා හොඳයි. කිසිවිටෙක browser cookie copying හෝ authenticated scraping සක්‍රීය නොකරන්න.",
+      "capabilities": [
+        "HN, Reddit, GitHub, සහ YouTube හරහා මෑත කාලීන developer සාකච්ඡා සහ trending repos සොයා ගන්නවා.",
+        "Paid search APIs හෝ browser cookies නොමැතිව keyless public-web mode එකෙන් ක්‍රියාත්මක වේ.",
+        "Tech research සහ blog topics සඳහා දින 30ක සාරාංශ සකස් කරනවා."
+      ],
+      "bestFor": [
+        "මෑත කාලීන ecosystem වෙනස්කම්, නව tool releases, සහ developer community ප්‍රවණතා නිරීක්ෂණය කිරීමට සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "සෑම විටම --no-browser-cookies සහ --web-backend keyless භාවිත කරන්න; කිසිවිටෙක browser cookies හෝ session tokens copy නොකරන්න.",
+        "තොරතුරු උපුටා දැක්වීමට පෙර මූලික upstream repositories සමඟ සසඳා තහවුරු කරගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/mvanhorn/last30days-skill.git"],
+      "notes": {
+        "en": "Run strictly in keyless mode with --no-browser-cookies --web-backend keyless.",
+        "si": "සෑම විටම --no-browser-cookies --web-backend keyless සමඟ keyless mode එකෙන් පමණක් ධාවනය කරන්න."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "claude-plugins-official",
+  "name": "Claude Plugins Official",
+  "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+  "sourceDiscovered": "https://github.com/anthropics/claude-plugins-official",
+  "stars": 49072,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "repo",
+  "category": "agent-workflows",
+  "platforms": ["claude-code", "antigravity"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["claude-code", "plugins", "mcp", "skills", "anthropic", "directory"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Anthropic's official curated directory of high-quality Claude Code plugins.",
+      "overview": "The central, Anthropic-managed registry of vetted Claude Code plugins—bundling skills, MCP servers, slash commands, and hooks with standardized manifest structures.",
+      "verdictReason": "Keep as a primary reference directory for discovering vetted plugins and studying official plugin packaging conventions rather than installing everything at once.",
+      "capabilities": [
+        "Browse official and partner-maintained plugins with standardized manifests.",
+        "Inspect reference plugin layouts, hooks, and MCP server configurations."
+      ],
+      "bestFor": [
+        "Discovering trusted plugins and referencing Anthropic's official plugin manifest conventions."
+      ],
+      "watchOutFor": [
+        "Install only the specific plugins you need—loading too many plugins bloats agent context.",
+        "Verify third-party partner plugins' permissions and auth scopes before enabling."
+      ]
+    },
+    "si": {
+      "tagline": "Anthropic විසින් නඩත්තු කරන උසස් තත්ත්වයේ Claude Code plugins වල නිල නාමාවලිය.",
+      "overview": "Skills, MCP servers, slash commands සහ hooks සම්මත manifest structures එක්ක එකතු කරපු, Anthropic විසින් පරීක්ෂා කළ Claude Code plugins වල ප්‍රධාන directory එක.",
+      "verdictReason": "සියල්ල එකවර install කරනවා වෙනුවට, විශ්වාසදායක plugins හොයාගන්න සහ නිල plugin packaging ක්‍රම ඉගෙන ගන්න ප්‍රධාන reference එකක් ලෙස තියාගන්න.",
+      "capabilities": [
+        "සම්මත manifests සහිත නිල සහ partner plugins browse කරන්න පුළුවන්.",
+        "Reference plugin layouts, hooks සහ MCP server configurations අධ්‍යයනය කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "විශ්වාසදායක plugins සොයා ගැනීමට සහ Anthropic හි නිල plugin conventions බැලීමට."
+      ],
+      "watchOutFor": [
+        "අවශ්‍ය plugins විතරක් install කරන්න; වැඩිපුර plugins load කිරීමෙන් agent context එක පිරෙනවා.",
+        "Partner plugins enable කරන්න කලින් ඒවායේ permissions සහ auth scopes පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["claude plugin marketplace list"],
+      "notes": {
+        "en": "Browse entries in the official directory and install individual plugins selectively.",
+        "si": "නිල directory එකේ entries බලලා අවශ්‍ය plugins විතරක් තෝරාගෙන install කරන්න."
+      }
+    }
+  ]
+}

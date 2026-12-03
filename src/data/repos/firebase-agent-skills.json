@@ -1,0 +1,60 @@
+{
+  "id": "firebase-agent-skills",
+  "name": "Firebase Agent Skills",
+  "repoUrl": "https://github.com/firebase/agent-skills",
+  "sourceDiscovered": "https://github.com/firebase/agent-skills",
+  "stars": 534,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "data-engineering",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["firebase", "firestore", "auth", "cloud-functions", "skills"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Agent Skills for building with Firebase Auth, Firestore, Hosting, and Cloud Functions.",
+      "overview": "Maintained by the Firebase team, this repository packages focused agent skills covering Firebase project setup, Firestore data modeling, security rules, Firebase Auth, Hosting, and Cloud Functions.",
+      "verdictReason": "Enable on demand when working on Firebase-backed web apps. Keeps security rules and SDK patterns accurate without adding overhead to non-Firebase repos.",
+      "capabilities": [
+        "Author and audit Firestore security rules and composite indexes.",
+        "Configure Firebase Auth, Hosting, and Cloud Functions using current modular SDK patterns."
+      ],
+      "bestFor": [
+        "Web or mobile apps backed by Firestore, Firebase Auth, and Firebase Hosting."
+      ],
+      "watchOutFor": [
+        "Always test Firestore security rules against the Firebase Emulator Suite before deploying.",
+        "Keep disabled when not working on Firebase projects to avoid unnecessary skill noise."
+      ]
+    },
+    "si": {
+      "tagline": "Firebase Auth, Firestore, Hosting සහ Cloud Functions එක්ක වැඩ කරන්න නිල Agent Skills එකතුව.",
+      "overview": "Firebase කණ්ඩායම විසින් නඩත්තු කරන මේ repo එකේ Firebase project setup, Firestore data modeling, security rules, Firebase Auth, Hosting සහ Cloud Functions සඳහා වෙන් වූ agent skills අඩංගු වෙනවා.",
+      "verdictReason": "Firebase භාවිත කරන web apps වල වැඩ කරද්දී විතරක් on-demand enable කරන්න. එතකොට අනෙක් repos වලට අමතර බරක් නැතිව Firebase security rules සහ SDK patterns නිවැරදිව තියාගන්න පුළුවන්.",
+      "capabilities": [
+        "Firestore security rules සහ composite indexes නිවැරදිව ලියන්න සහ audit කරන්න.",
+        "අලුත් modular SDK patterns අනුව Firebase Auth, Hosting සහ Cloud Functions configure කරන්න."
+      ],
+      "bestFor": [
+        "Firestore, Firebase Auth සහ Firebase Hosting මත පදනම් වූ web හෝ mobile apps සඳහා."
+      ],
+      "watchOutFor": [
+        "Deploy කරන්න කලින් Firestore security rules අනිවාර්යයෙන්ම Firebase Emulator Suite එකෙන් test කරන්න.",
+        "Firebase නොවන projects වලදී disable කරලා තියාගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["npx skills add firebase/agent-skills"],
+      "notes": {
+        "en": "Install only into workspaces using Firebase, or enable the Firebase plugin on demand.",
+        "si": "Firebase භාවිත කරන workspaces වලට විතරක් install කරන්න, නැත්නම් අවශ්‍ය වෙලාවට plugin එක enable කරන්න."
+      }
+    }
+  ]
+}

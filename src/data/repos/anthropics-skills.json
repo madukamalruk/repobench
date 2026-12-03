@@ -1,0 +1,60 @@
+{
+  "id": "anthropics-skills",
+  "name": "Anthropic Agent Skills",
+  "repoUrl": "https://github.com/anthropics/skills",
+  "sourceDiscovered": "https://github.com/anthropics/skills",
+  "stars": 203988,
+  "license": "Unknown",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "agent-workflows",
+  "platforms": ["claude-code", "antigravity", "codex", "cursor"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["agent-skills", "anthropic", "skill-md", "workflows", "reference"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Anthropic's public reference repository for the Agent Skills specification and examples.",
+      "overview": "The canonical public repository showcasing how `SKILL.md` files, supporting scripts, and reference assets are structured across diverse domains—from document creation to creative and engineering workflows.",
+      "verdictReason": "Essential reference for authoring clean, portable `SKILL.md` packages. Cherry-pick individual skills or study the patterns rather than bulk-installing the whole repo.",
+      "capabilities": [
+        "Provide canonical `SKILL.md` templates, frontmatter schemas, and folder structures.",
+        "Demonstrate real-world agent skills across documents, design, and engineering."
+      ],
+      "bestFor": [
+        "Skill authors and engineers designing reusable agent workflows."
+      ],
+      "watchOutFor": [
+        "Check license terms per skill folder before redistributing—the repository uses mixed/custom licensing.",
+        "Only copy or install the specific skills relevant to your workflow."
+      ]
+    },
+    "si": {
+      "tagline": "Agent Skills specification එක සහ උදාහරණ සඳහා Anthropic හි public reference repository එක.",
+      "overview": "`SKILL.md` files, helper scripts සහ reference assets විවිධ domains වලට ගැළපෙන විදියට හදන්නේ කොහොමද කියලා පෙන්වන ප්‍රධාන public repository එක.",
+      "verdictReason": "පිරිසිදු, portable `SKILL.md` packages ලියන්න ඉගෙන ගන්න අත්‍යවශ්‍ය reference එකක්. මුළු repo එකම install නොකර අවශ්‍ය skills විතරක් තෝරාගෙන භාවිත කරන්න.",
+      "capabilities": [
+        "නිවැරදි `SKILL.md` templates, frontmatter schemas සහ folder structures ලබා දෙනවා.",
+        "Documents, design සහ engineering වගේ ක්ෂේත්‍ර සඳහා සැබෑ උදාහරණ පෙන්වනවා."
+      ],
+      "bestFor": [
+        "නැවත භාවිත කළ හැකි agent workflows හදන skill authors සහ engineers සඳහා."
+      ],
+      "watchOutFor": [
+        "නැවත බෙදාහැරීමට කලින් එක් එක් skill folder එකේ license එක පරීක්ෂා කරන්න.",
+        "ඔබේ workflow එකට අදාළ skills විතරක් copy හෝ install කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["npx skills add anthropics/skills"],
+      "notes": {
+        "en": "Select only the specific skills you need or browse the repo as a reference for authoring your own.",
+        "si": "ඔබට අවශ්‍ය skills විතරක් තෝරාගන්න, නැත්නම් ඔබේම skills ලියන්න reference එකක් විදියට repo එක බලන්න."
+      }
+    }
+  ]
+}

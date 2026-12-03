@@ -1,0 +1,60 @@
+{
+  "id": "cloudflare-skills",
+  "name": "Cloudflare Skills",
+  "repoUrl": "https://github.com/cloudflare/skills",
+  "sourceDiscovered": "https://github.com/cloudflare/skills",
+  "stars": 3591,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["cloudflare", "workers", "r2", "d1", "kv", "skills"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Cloudflare skills teaching AI agents how to build on Workers, R2, D1, KV, and Pages.",
+      "overview": "Cloudflare's official skill collection covers Wrangler workflows, Cloudflare Workers, Durable Objects, R2 object storage, D1 SQLite, KV, and Cloudflare Tunnels so agents follow current edge-runtime constraints.",
+      "verdictReason": "Enable on demand for Cloudflare Workers, Pages, or R2/D1 projects. Edge runtime APIs differ from Node.js, so having these skills active prevents subtle compatibility bugs.",
+      "capabilities": [
+        "Configure wrangler.toml / wrangler.jsonc bindings for D1, R2, KV, and Durable Objects.",
+        "Write edge-compatible Workers and Pages Functions without Node-only API mistakes."
+      ],
+      "bestFor": [
+        "Edge APIs, Cloudflare Workers, Pages deployments, and serverless storage on R2/D1."
+      ],
+      "watchOutFor": [
+        "Keep disabled outside Cloudflare projects to keep your active skill list lean.",
+        "Use `wrangler login` or scoped API tokens in environment variables—never commit secrets."
+      ]
+    },
+    "si": {
+      "tagline": "Workers, R2, D1, KV සහ Pages මත build කරන්න AI agents වලට උගන්වන නිල Cloudflare skills.",
+      "overview": "Cloudflare හි නිල skill එකතුවේ Wrangler workflows, Cloudflare Workers, Durable Objects, R2, D1, KV සහ Tunnels සඳහා උපදෙස් අඩංගු වෙනවා. Edge-runtime සීමාවන්ට ගැළපෙන්න code ලියන්න මේක උදව් වෙනවා.",
+      "verdictReason": "Cloudflare Workers, Pages හෝ R2/D1 projects වලදී විතරක් on-demand enable කරන්න. Edge runtime APIs Node.js වලට වඩා වෙනස් නිසා මේ skills තිබීමෙන් compatibility bugs වළක්වා ගන්න පුළුවන්.",
+      "capabilities": [
+        "D1, R2, KV සහ Durable Objects සඳහා wrangler.toml / wrangler.jsonc bindings configure කරන්න.",
+        "Node-only APIs වල වැරදීම් නැතිව edge-compatible Workers සහ Pages Functions ලියන්න."
+      ],
+      "bestFor": [
+        "Edge APIs, Cloudflare Workers, Pages deployments සහ R2/D1 serverless storage projects සඳහා."
+      ],
+      "watchOutFor": [
+        "Cloudflare නොවන projects වලදී active skill list එක සැහැල්ලුව තියාගන්න මේක disable කරන්න.",
+        "API tokens commit නොකර `wrangler login` හෝ environment variables භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["npx skills add cloudflare/skills"],
+      "notes": {
+        "en": "Add to Cloudflare Workers/Pages projects or enable the Cloudflare plugin only when needed.",
+        "si": "Cloudflare Workers/Pages projects වලට එකතු කරන්න, නැත්නම් අවශ්‍ය වෙලාවට විතරක් Cloudflare plugin එක enable කරන්න."
+      }
+    }
+  ]
+}

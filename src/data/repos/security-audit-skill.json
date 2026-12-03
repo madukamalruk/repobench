@@ -1,0 +1,62 @@
+{
+  "id": "security-audit-skill",
+  "name": "Security Audit Skill",
+  "repoUrl": "https://github.com/cloudflare/security-audit-skill",
+  "sourceDiscovered": "https://github.com/cloudflare/security-audit-skill",
+  "stars": 81969,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "security-osint",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["security", "audit", "vulnerability-research", "cloudflare", "trust-boundaries"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Multi-phase security audit skill with verified, machine-readable findings.",
+      "overview": "Built by Cloudflare, this coding-agent skill structures security reviews into threat modeling, trust-boundary mapping, vulnerability hunting, and independent verification so findings are backed by concrete code evidence.",
+      "verdictReason": "Strong default security review skill for APIs, auth flows, and CLI tools. Keeps findings grounded in verified code paths rather than speculative false positives.",
+      "capabilities": [
+        "Guides multi-phase security audits across APIs, services, CLI tools, libraries, and daemons.",
+        "Maps attack surfaces and trust boundaries before hunting for concrete vulnerabilities.",
+        "Produces independently verified, machine-readable findings."
+      ],
+      "bestFor": [
+        "Focused security reviews, auth/input-handling audits, and pre-release vulnerability checks."
+      ],
+      "watchOutFor": [
+        "Full multi-phase audits consume significant context; use focused guidance mode for routine PR reviews.",
+        "Always validate exploitability against the actual runtime environment and deployment config."
+      ]
+    },
+    "si": {
+      "tagline": "තහවුරු කළ, machine-readable findings ලබා දෙන multi-phase security audit skill එකක්.",
+      "overview": "Cloudflare මඟින් නිර්මාණය කළ මෙම coding-agent skill එක security reviews පියවර කිහිපයකට බෙදා threat modeling, trust-boundary mapping, vulnerability hunting, සහ independent verification සිදු කරනවා.",
+      "verdictReason": "APIs, auth flows, සහ CLI tools සඳහා ඉතා හොඳ security review skill එකක්. අනුමාන මත පදනම් වූ false positives වෙනුවට සැබෑ code evidence මත පදනම් වූ findings ලබා දෙනවා.",
+      "capabilities": [
+        "APIs, services, CLI tools, libraries, සහ daemons හරහා multi-phase security audits මෙහෙයවනවා.",
+        "Vulnerabilities සෙවීමට පෙර attack surfaces සහ trust boundaries හඳුනා ගන්නවා.",
+        "ස්වාධීනව තහවුරු කළ, machine-readable findings නිපදවනවා."
+      ],
+      "bestFor": [
+        "Focused security reviews, auth/input-handling audits, සහ pre-release vulnerability checks සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "සම්පූර්ණ multi-phase audits සඳහා වැඩි context ප්‍රමාණයක් වැය වේ; සාමාන්‍ය PR reviews සඳහා focused guidance mode භාවිත කරන්න.",
+        "සැබෑ runtime environment සහ deployment config එකට සාපේක්ෂව exploitability නිතරම තහවුරු කරගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/cloudflare/security-audit-skill.git"],
+      "notes": {
+        "en": "Add the skill to your agent skills directory and trigger full audit mode only for explicit security reviews.",
+        "si": "Skill එක ඔබේ agent skills directory එකට එකතු කර explicit security reviews සඳහා පමණක් full audit mode භාවිත කරන්න."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "free-claude-code",
+  "name": "free-claude-code",
+  "repoUrl": "https://github.com/Alishahryar1/free-claude-code",
+  "sourceDiscovered": "https://github.com/Alishahryar1/free-claude-code",
+  "stars": 76141,
+  "license": "NOASSERTION",
+  "version": "latest",
+  "entryType": "tool",
+  "category": "agent-workflows",
+  "platforms": ["claude-code", "codex", "antigravity", "cli"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["proxy", "tokens", "claude-code", "session", "risk"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Third-party proxy claiming free multi-harness LLM tokens via external providers and browser sessions.",
+      "overview": "free-claude-code attempts to route Claude Code, Codex, Antigravity, and other coding-agent harnesses through third-party free-tier APIs or native browser-session wrappers.",
+      "verdictReason": "Skip on security, Terms of Service, and reliability grounds: routing coding-agent traffic or browser sessions through third-party proxies risks account suspension, credential/code exposure, and sudden upstream breakage.",
+      "capabilities": [
+        "Wraps third-party endpoints and browser-session bridges to emulate coding-agent APIs.",
+        "Targets multiple agent harnesses from terminal, IDE, or browser."
+      ],
+      "bestFor": [
+        "Not recommended for real projects; stick to official provider plans, local models (Ollama/llama.cpp), or sanctioned API keys."
+      ],
+      "watchOutFor": [
+        "Terms of Service risk: automating or proxying consumer web sessions can trigger account bans or rate-limit blocks.",
+        "Security risk: routing proprietary codebases, secrets, or session cookies through unofficial proxy layers exposes sensitive data.",
+        "Reliability & license risk: `NOASSERTION` license and fragile upstream scraping/endpoints break without warning."
+      ]
+    },
+    "si": {
+      "tagline": "External providers සහ browser sessions හරහා නොමිලේ LLM tokens ලබා දෙන බව කියන third-party proxy එකක්.",
+      "overview": "free-claude-code මගින් Claude Code, Codex, Antigravity වැනි coding-agent harnesses, third-party free-tier APIs හෝ browser-session wrappers හරහා ධාවනය කිරීමට උත්සාහ කරනවා.",
+      "verdictReason": "ආරක්ෂාව, Terms of Service, සහ විශ්වසනීයත්වය පිළිබඳ ගැටලු නිසා මඟ හරින්න: third-party token/session proxies හරහා coding agents භාවිත කිරීමෙන් account bans, code/credential exposure, සහ හදිසි බිඳවැටීම් ඇති විය හැකියි.",
+      "capabilities": [
+        "Coding-agent APIs අනුකරණය කිරීමට third-party endpoints සහ browser-session bridges භාවිත කරනවා.",
+        "Terminal, IDE, හෝ browser හරහා agent harnesses කිහිපයකට සම්බන්ධ වීමට උත්සාහ කරනවා."
+      ],
+      "bestFor": [
+        "සැබෑ projects සඳහා නිර්දේශ නොකරයි; නිල provider plans, local models, හෝ සුදුසු API keys භාවිත කරන්න."
+      ],
+      "watchOutFor": [
+        "Terms of Service අවදානම: consumer web sessions proxy කිරීම හෝ automate කිරීම නිසා accounts suspend විය හැකියි.",
+        "ආරක්ෂක අවදානම: ඔබේ codebase, secrets, හෝ session cookies නිල නොවන proxy layers හරහා යැවීමෙන් දත්ත නිරාවරණය විය හැකියි.",
+        "Reliability සහ license අවදානම: `NOASSERTION` license එකක් ඇති අතර upstream endpoints ඕනෑම වෙලාවක අක්‍රිය විය හැකියි."
+      ]
+    }
+  },
+  "install": []
+}

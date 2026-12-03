@@ -1,0 +1,55 @@
+{
+  "id": "applied-ml",
+  "name": "Applied ML",
+  "repoUrl": "https://github.com/eugeneyan/applied-ml",
+  "sourceDiscovered": "https://github.com/eugeneyan/applied-ml",
+  "stars": 31028,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "model-training",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["machine-learning", "production", "recsys", "nlp", "data-science", "engineering-blogs"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Curated papers and engineering blogs on shipping data science and ML systems in production.",
+      "overview": "Maintained by Eugene Yan, this repository indexes high-signal tech blogs, architecture write-ups, and applied papers from engineering teams at Netflix, Uber, DoorDash, Airbnb, and others on real-world ML deployment.",
+      "verdictReason": "Essential reference for production ML system design, evaluation, feature stores, and recommendation architectures—grounded in real company post-mortems and case studies rather than toy benchmarks.",
+      "capabilities": [
+        "Organizes production ML case studies across search, recommendations, NLP, computer vision, data quality, and MLOps.",
+        "Highlights lessons learned, system architectures, and evaluation trade-offs from industry teams.",
+        "Includes dedicated sections on LLM evaluation, retrieval, and production guardrails."
+      ],
+      "bestFor": [
+        "ML engineers designing production pipelines, recommender systems, or search/RAG evaluation.",
+        "Preparing for ML system design interviews with real-world industry case studies."
+      ],
+      "watchOutFor": [
+        "Reading-focused curated archive—contains links and summaries rather than runnable training code.",
+        "Some older engineering blog links may occasionally move behind redirects or paywalls."
+      ]
+    },
+    "si": {
+      "tagline": "Production හි data science සහ ML systems ක්‍රියාත්මක කිරීම පිළිබඳ papers සහ engineering blogs එකතුව.",
+      "overview": "Eugene Yan විසින් පවත්වාගෙන යන මෙම repository එකේ Netflix, Uber, DoorDash, Airbnb වැනි ආයතනවල ඉංජිනේරු කණ්ඩායම් විසින් ප්‍රකාශයට පත් කළ production ML architecture ලිපි සහ applied papers අඩංගු වේ.",
+      "verdictReason": "Production ML system design, evaluation, feature stores සහ recommendation architectures සඳහා අත්‍යවශ්‍ය reference එකකි—සැබෑ කර්මාන්ත අත්දැකීම් මත පදනම් වේ.",
+      "capabilities": [
+        "Search, recommendations, NLP, computer vision, data quality සහ MLOps හරහා production ML case studies සංවිධානය කරයි.",
+        "කර්මාන්ත කණ්ඩායම්වලින් ලබාගත් පාඩම්, system architectures සහ evaluation trade-offs ඉස්මතු කරයි.",
+        "LLM evaluation, retrieval සහ production guardrails පිළිබඳ විශේෂ කොටස් ඇතුළත් වේ."
+      ],
+      "bestFor": [
+        "Production pipelines, recommender systems හෝ search/RAG evaluation නිර්මාණය කරන ML ඉංජිනේරුවන්ට.",
+        "සැබෑ කර්මාන්ත උදාහරණ ඇසුරෙන් ML system design සඳහා සූදානම් වීමට."
+      ],
+      "watchOutFor": [
+        "මෙය කියවීම සඳහා වූ curated archive එකකි—run කළ හැකි training code වෙනුවට links සහ සාරාංශ අඩංගු වේ.",
+        "සමහර පැරණි engineering blog links කාලයත් සමඟ redirect හෝ paywall වී තිබිය හැක."
+      ]
+    }
+  },
+  "install": []
+}

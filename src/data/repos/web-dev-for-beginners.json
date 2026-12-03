@@ -1,0 +1,55 @@
+{
+  "id": "web-dev-for-beginners",
+  "name": "Web Dev For Beginners",
+  "repoUrl": "https://github.com/microsoft/Web-Dev-For-Beginners",
+  "sourceDiscovered": "https://github.com/microsoft/Web-Dev-For-Beginners",
+  "stars": 97230,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["curriculum", "html", "css", "javascript", "tutorials", "education"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Microsoft's 24-lesson, 12-week open-source curriculum for learning web development fundamentals.",
+      "overview": "A structured 12-week, 24-lesson curriculum created by Microsoft Cloud Advocates covering HTML, CSS, JavaScript, accessibility, browser extensions, and practical starter projects with quizzes and assignments.",
+      "verdictReason": "Keep as a structured learning reference for web fundamentals and workshop material. No local installation is required unless cloning for offline study or teaching.",
+      "capabilities": [
+        "Provides 24 self-contained lessons with pre- and post-lecture quizzes, written instructions, and hands-on assignments.",
+        "Covers core browser fundamentals including DOM manipulation, event-driven programming, accessibility, and API usage.",
+        "Includes sketchnotes, multi-language translations, and project-based exercises suitable for self-study or classroom use."
+      ],
+      "bestFor": [
+        "Beginners building a solid foundation in HTML, CSS, and vanilla JavaScript.",
+        "Mentors or student clubs looking for ready-made workshop lessons and assignments."
+      ],
+      "watchOutFor": [
+        "Focuses on foundational vanilla web technologies rather than modern frameworks like React, Next.js, or TypeScript.",
+        "Some external links or tooling screenshots in older lessons may lag behind current browser UI updates."
+      ]
+    },
+    "si": {
+      "tagline": "Web development මූලික කරුණු ඉගෙන ගන්න Microsoft වෙතින් ලබා දෙන සති 12ක, පාඩම් 24ක open-source curriculum එක.",
+      "overview": "Microsoft Cloud Advocates විසින් නිර්මාණය කරන ලද මේ සති 12ක, පාඩම් 24ක curriculum එකේ HTML, CSS, JavaScript, accessibility, browser extensions සහ ප්‍රායෝගික starter projects quizzes හා assignments සමඟ අඩංගු වෙනවා.",
+      "verdictReason": "Web මූලික කරුණු ඉගෙන ගැනීමට හෝ workshops සඳහා structured reference එකක් ලෙස තබා ගන්න. Offline study හෝ ඉගැන්වීම සඳහා clone කරන්නේ නැත්නම් local installation අවශ්‍ය නැහැ.",
+      "capabilities": [
+        "Pre-lecture සහ post-lecture quizzes, ලිඛිත උපදෙස් සහ hands-on assignments සමඟ සම්පූර්ණ පාඩම් 24ක් ලබා දෙනවා.",
+        "DOM manipulation, event-driven programming, accessibility සහ API භාවිතය වැනි browser fundamentals ආවරණය කරනවා.",
+        "Self-study හෝ classroom භාවිතය සඳහා ගැළපෙන sketchnotes, බහු-භාෂා පරිවර්තන සහ project-based අභ්‍යාස ඇතුළත් වෙනවා."
+      ],
+      "bestFor": [
+        "HTML, CSS සහ vanilla JavaScript වලින් ශක්තිමත් පදනමක් හදාගන්න කැමති ආධුනිකයන්ට.",
+        "Ready-made workshop පාඩම් සහ assignments හොයන mentors ලට හෝ student clubs වලට."
+      ],
+      "watchOutFor": [
+        "React, Next.js හෝ TypeScript වැනි modern frameworks වලට වඩා vanilla web technologies කෙරෙහි අවධානය යොමු කරයි.",
+        "පැරණි පාඩම්වල ඇති සමහර external links හෝ tooling screenshots නවතම browser UI වෙනස්කම් සමඟ තරමක් පරණ විය හැකියි."
+      ]
+    }
+  },
+  "install": []
+}

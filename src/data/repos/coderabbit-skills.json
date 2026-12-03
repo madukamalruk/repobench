@@ -1,0 +1,60 @@
+{
+  "id": "coderabbit-skills",
+  "name": "CodeRabbit Skills",
+  "repoUrl": "https://github.com/coderabbitai/skills",
+  "sourceDiscovered": "https://github.com/coderabbitai/skills",
+  "stars": 231,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "cli"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["coderabbit", "code-review", "pr-review", "diff", "skills"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Agent skills for running automated CodeRabbit code reviews on local diffs and PRs.",
+      "overview": "CodeRabbit's official skills repository integrates AI-assisted diff reviews into coding agents, allowing agents to invoke CodeRabbit CLI reviews and triage findings before committing or opening pull requests.",
+      "verdictReason": "Enable on demand for pre-commit or PR diff reviews when CodeRabbit CLI is installed and authenticated. Keep fast local checks (`tsc`, `pyright`, unit tests) as the primary per-edit gate.",
+      "capabilities": [
+        "Trigger CodeRabbit reviews on uncommitted or staged diffs from the agent.",
+        "Parse and prioritize CodeRabbit review comments for targeted fixes."
+      ],
+      "bestFor": [
+        "Pre-PR quality checks and second-opinion diff reviews on connected repositories."
+      ],
+      "watchOutFor": [
+        "Requires CodeRabbit CLI installation and authentication.",
+        "Avoid running heavy external review calls on every small edit; reserve for pre-commit or PR checkpoints."
+      ]
+    },
+    "si": {
+      "tagline": "Local diffs සහ PRs මත ස්වයංක්‍රීය CodeRabbit code reviews ධාවනය කරන්න agent skills.",
+      "overview": "CodeRabbit හි නිල skills repository එක මඟින් coding agents වලට commit කරන්න හෝ PR එකක් දාන්න කලින් CodeRabbit CLI reviews run කරලා findings triage කරන්න ඉඩ ලබා දෙනවා.",
+      "verdictReason": "CodeRabbit CLI install කරලා authenticate කරලා තියෙන වෙලාවට pre-commit හෝ PR diff reviews සඳහා on-demand enable කරන්න. සාමාන්‍ය per-edit checks සඳහා fast local checks (`tsc`, `pyright`, unit tests) ප්‍රධාන වශයෙන් තියාගන්න.",
+      "capabilities": [
+        "Agent එක ඇතුළෙන්ම uncommitted හෝ staged diffs මත CodeRabbit reviews trigger කරන්න.",
+        "CodeRabbit review comments කියවා අවශ්‍ය fixes වලට ප්‍රමුඛතාව දෙන්න."
+      ],
+      "bestFor": [
+        "PR එකකට කලින් quality checks සහ connected repos වල second-opinion diff reviews සඳහා."
+      ],
+      "watchOutFor": [
+        "CodeRabbit CLI installation සහ authentication අවශ්‍යයි.",
+        "සෑම පොඩි edit එකකටම ධාවනය නොකර pre-commit හෝ PR checkpoints වලදී විතරක් භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["npx skills add coderabbitai/skills"],
+      "notes": {
+        "en": "Requires CodeRabbit CLI authenticated on your machine; enable on demand for review checkpoints.",
+        "si": "ඔබේ machine එකේ CodeRabbit CLI authenticate කර තිබිය යුතුයි; review checkpoints වලදී on-demand enable කරන්න."
+      }
+    }
+  ]
+}

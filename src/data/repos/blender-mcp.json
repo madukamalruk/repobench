@@ -1,0 +1,60 @@
+{
+  "id": "blender-mcp",
+  "name": "Blender MCP (mcp-for-blender)",
+  "repoUrl": "https://github.com/ahujasid/mcp-for-blender",
+  "sourceDiscovered": "https://github.com/ahujasid/mcp-for-blender",
+  "stars": 37030,
+  "license": "GPL-3.0",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "image-video",
+  "platforms": ["antigravity", "claude-code", "cursor", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["blender", "3d", "mcp", "python", "rendering", "assets"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Community MCP integration for controlling Blender 3D scenes with LLMs.",
+      "overview": "Blender MCP (`ahujasid/mcp-for-blender`) connects AI agents directly to Blender through a local addon socket, enabling scene inspection, procedural Python scripting, material/lighting adjustments, and asset imports.",
+      "verdictReason": "Widely adopted and actively maintained MCP server for 3D scene automation, product/hardware visualization, and rapid Blender Python iteration.",
+      "capabilities": [
+        "Inspect live Blender scene hierarchy, objects, materials, and camera setups.",
+        "Execute Blender Python (`bpy`) code, modify meshes or lighting, and import external 3D assets."
+      ],
+      "bestFor": [
+        "3D artists, robotics/hardware visualization workflows, and developers automating Blender renders via agents."
+      ],
+      "watchOutFor": [
+        "Executes arbitrary Python inside your active Blender session; back up `.blend` files before running complex agent scripts.",
+        "Not affiliated with the official Blender Foundation; keep the Blender addon and MCP server versions aligned."
+      ]
+    },
+    "si": {
+      "tagline": "LLMs මගින් Blender 3D scenes පාලනය කරන්න පුළුවන් ජනප්‍රිය MCP integration එක.",
+      "overview": "Blender MCP (`ahujasid/mcp-for-blender`) මගින් local addon socket එකක් හරහා AI agents කෙලින්ම Blender සමඟ සම්බන්ධ කරනවා. Scene inspection, procedural Python scripting, materials/lighting වෙනස් කිරීම, සහ asset imports මෙයින් කරන්න පුළුවන්.",
+      "verdictReason": "3D scene automation, hardware visualization, සහ වේගවත් Blender Python iteration සඳහා ඉතා ජනප්‍රිය සහ සක්‍රීයව නඩත්තු කරන MCP server එකක්.",
+      "capabilities": [
+        "Live Blender scene hierarchy, objects, materials, සහ camera setups inspect කරන්න පුළුවන්.",
+        "Blender Python (`bpy`) code run කරලා meshes, lighting edit කරන්න සහ external 3D assets import කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Agents හරහා Blender renders automate කරන 3D artists සහ robotics/hardware visualization workflows සඳහා ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "ඔබේ active Blender session එක ඇතුළේ Python code execute වෙන නිසා සංකීර්ණ agent scripts run කරන්න කලින් `.blend` files backup කරගන්න.",
+        "නිල Blender Foundation project එකක් නොවන නිසා Blender addon එකයි MCP server version එකයි ගැළපෙනවාද කියලා බලන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["uvx blender-mcp"],
+      "notes": {
+        "en": "Install `addon.py` from the repository into Blender Preferences > Add-ons, start the socket server, and connect via `uvx blender-mcp`.",
+        "si": "Repository එකේ `addon.py` එක Blender Preferences > Add-ons හරහා install කරලා socket server එක start කර `uvx blender-mcp` මගින් connect කරන්න."
+      }
+    }
+  ]
+}

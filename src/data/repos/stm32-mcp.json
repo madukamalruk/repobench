@@ -1,0 +1,60 @@
+{
+  "id": "stm32-mcp",
+  "name": "STM32 MCP",
+  "repoUrl": "https://github.com/shieldyguy/stm32-mcp",
+  "sourceDiscovered": "https://github.com/shieldyguy/stm32-mcp",
+  "stars": 26,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["stm32", "embedded", "mcp", "firmware", "debugging"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "MCP server for building, flashing, and debugging STM32 firmware projects.",
+      "overview": "STM32 MCP exposes STM32 build, flash, and debug operations to coding agents over the Model Context Protocol. It streamlines repetitive embedded firmware loops directly from an AI-assisted IDE or CLI.",
+      "verdictReason": "Useful addition for STM32 firmware workflows where agents assist with compilation, flashing, and probe-level debugging without manual context switching.",
+      "capabilities": [
+        "Build STM32 firmware projects and surface compiler diagnostics to the agent.",
+        "Flash compiled binaries to target STM32 boards and trigger debug operations."
+      ],
+      "bestFor": [
+        "Embedded engineers iterating on STM32 firmware alongside an MCP-compatible coding agent."
+      ],
+      "watchOutFor": [
+        "Small community footprint (26 stars); review the MCP server code and tool permissions before connecting live hardware.",
+        "Verify motor safety limits, pin/timer assignments, and target voltage rails before flashing agent-modified firmware."
+      ]
+    },
+    "si": {
+      "tagline": "STM32 firmware projects build, flash, සහ debug කරන්න පුළුවන් MCP server එකක්.",
+      "overview": "STM32 MCP මගින් Model Context Protocol හරහා STM32 build, flash, සහ debug ක්‍රියාවලි coding agents වෙත ලබා දෙනවා. AI-assisted IDE හෝ CLI එකෙන්ම embedded firmware development loop එක වේගවත් කරගන්න මෙය උදව් වෙනවා.",
+      "verdictReason": "Agents ලගේ උදව්වෙන් STM32 firmware compile, flash, සහ probe-level debugging කරන workflows වලට ඉතා ප්‍රයෝජනවත් MCP server එකක්.",
+      "capabilities": [
+        "STM32 firmware projects build කරලා compiler diagnostics කෙලින්ම agent වෙත ලබා දෙනවා.",
+        "Compile කරපු binaries STM32 boards වලට flash කරන්න සහ debug operations run කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "MCP-compatible coding agent එකක් එක්ක STM32 firmware develop කරන embedded engineers සඳහා ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "තවමත් කුඩා community එකක් (stars 26) තියෙන නිසා live hardware connect කරන්න කලින් MCP server code එක සහ tool permissions පරීක්ෂා කරන්න.",
+        "Agent කෙනෙක් වෙනස් කරපු firmware flash කරන්න කලින් motor safety limits, pin/timer assignments, සහ voltage rails අනිවාර්යයෙන් check කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/shieldyguy/stm32-mcp.git"],
+      "notes": {
+        "en": "Clone the repository, inspect the setup instructions in its README, and register the MCP server in your client configuration.",
+        "si": "Repository එක clone කරලා README එකේ තියෙන setup steps බලලා ඔබේ client configuration එකේ MCP server එක register කරගන්න."
+      }
+    }
+  ]
+}

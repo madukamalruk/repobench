@@ -1,0 +1,63 @@
+{
+  "id": "kicad-mcp-server",
+  "name": "KiCAD MCP Server",
+  "repoUrl": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+  "sourceDiscovered": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+  "stars": 3747,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["kicad", "pcb", "eda", "hardware", "mcp", "electronics"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Model Context Protocol server enabling AI agents to inspect, edit, and verify KiCad schematics and PCBs.",
+      "overview": "KiCAD MCP Server bridges LLMs directly to KiCad projects, schematics, footprints, routing, DRC/ERC checks, and manufacturing exports (Gerbers, BOM, drill files, 3D views) via structured TypeScript/Python tooling.",
+      "verdictReason": "A game-changer for hardware and robotics workflows. Lets the agent run ERC/DRC, inspect netlists, check clearances, and export JLCPCB-ready fabrication outputs without manual clicking.",
+      "capabilities": [
+        "Create and modify KiCad schematics, symbols, footprints, and PCB layouts.",
+        "Run ERC/DRC checks, inspect ratsnest/clearances, and export Gerbers, BOM, and drill files."
+      ],
+      "bestFor": [
+        "Embedded hardware, robotics PCBs, and KiCad-to-JLCPCB manufacturing workflows."
+      ],
+      "watchOutFor": [
+        "Always visually inspect PCB routing, copper pours, and DRC reports in KiCad UI before ordering boards.",
+        "Back up or commit your KiCad project in Git before running batch automated layout edits."
+      ]
+    },
+    "si": {
+      "tagline": "KiCad schematics සහ PCBs පරීක්ෂා කරන්න, edit කරන්න සහ verify කරන්න AI agents වලට ඉඩ දෙන MCP server එක.",
+      "overview": "KiCAD MCP Server එක මඟින් LLMs සෘජුවම KiCad projects, schematics, footprints, routing, DRC/ERC checks සහ manufacturing exports (Gerbers, BOM, drill files) එක්ක සම්බන්ධ කරනවා.",
+      "verdictReason": "Hardware සහ robotics workflows වලට ඉතාම වටිනා මෙවලමක්. Agent එකටම ERC/DRC run කරන්න, netlists සහ clearances බලන්න, සහ JLCPCB-ready fabrication files export කරන්න පුළුවන්.",
+      "capabilities": [
+        "KiCad schematics, symbols, footprints සහ PCB layouts නිර්මාණය සහ edit කිරීම.",
+        "ERC/DRC checks ධාවනය කිරීම, clearances පරීක්ෂා කිරීම සහ Gerbers, BOM, drill files export කිරීම."
+      ],
+      "bestFor": [
+        "Embedded hardware, robotics PCBs සහ KiCad සිට JLCPCB දක්වා manufacturing workflows සඳහා."
+      ],
+      "watchOutFor": [
+        "Boards order කරන්න කලින් අනිවාර්යයෙන්ම KiCad UI එකෙන් PCB routing, copper pours සහ DRC reports ඇහෙන් බලලා verify කරන්න.",
+        "Batch automated layout edits කරන්න කලින් KiCad project එක Git වල commit හෝ backup කරගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": [
+        "git clone https://github.com/mixelpixx/KiCAD-MCP-Server.git",
+        "npm install && npm run build"
+      ],
+      "notes": {
+        "en": "Clone and build locally, then register the server path in your MCP client config with KiCad installed.",
+        "si": "Local එකේ clone කරලා build කරන්න, ඊට පස්සේ KiCad install කර ඇති machine එකේ MCP client config එකට server path එක එකතු කරන්න."
+      }
+    }
+  ]
+}

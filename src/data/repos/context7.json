@@ -1,0 +1,60 @@
+{
+  "id": "context7",
+  "name": "Context7",
+  "repoUrl": "https://github.com/upstash/context7",
+  "sourceDiscovered": "https://github.com/upstash/context7",
+  "stars": 65835,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "windsurf"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["mcp", "mcp-server", "docs", "llm", "upstash"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Up-to-date, version-specific library documentation directly in your AI agent's context.",
+      "overview": "Context7 is an MCP server built by Upstash that fetches current, version-accurate documentation and code examples for libraries and frameworks on demand. It prevents agents from hallucinating deprecated APIs or outdated syntax.",
+      "verdictReason": "Essential daily-driver MCP for any coding workflow. Keeping it enabled permanently eliminates stale training-cutoff API guesses across React, Next.js, Tailwind, Zod, and backend SDKs.",
+      "capabilities": [
+        "Resolve library names to exact Context7-compatible library IDs.",
+        "Query version-specific API references, setup guides, and working code snippets."
+      ],
+      "bestFor": [
+        "Fast-moving frameworks and libraries where LLM training data is often out of date."
+      ],
+      "watchOutFor": [
+        "Requires network access to query the Context7 documentation index.",
+        "Very niche or private internal libraries may not be indexed yet."
+      ]
+    },
+    "si": {
+      "tagline": "AI agent එකේ context එකටම අලුත්ම, version-specific library documentation ලබා දෙන MCP server එක.",
+      "overview": "Context7 කියන්නේ Upstash විසින් නිර්මාණය කළ MCP server එකක්. මේකෙන් frameworks සහ libraries වල අලුත්ම documentation සහ code examples එවෙලේම ගෙනත් දෙන නිසා පරණ හෝ වැරදි APIs hallucinate වෙන එක වළක්වනවා.",
+      "verdictReason": "ඕනෑම coding workflow එකකට අත්‍යවශ්‍ය daily-driver MCP එකක්. මේක නිතරම enable කරලා තියාගැනීමෙන් React, Next.js, Tailwind, Zod වගේ libraries වල පරණ syntax භාවිත වෙන එක නවතිනවා.",
+      "capabilities": [
+        "Library නම් වලට අදාළ නිවැරදි Context7 library IDs resolve කරගන්න පුළුවන්.",
+        "Version එකට අදාළ API references, setup guides සහ නිවැරදි code snippets query කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "වේගයෙන් update වෙන frameworks සහ LLM training data පරණ වෙලා තියෙන libraries එක්ක වැඩ කරද්දී."
+      ],
+      "watchOutFor": [
+        "Context7 documentation index එක query කරන්න internet connection එක අවශ්‍යයි.",
+        "ඉතා කුඩා හෝ private internal libraries තවම index වෙලා නැති වෙන්න පුළුවන්."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["npx -y @upstash/context7-mcp"],
+      "notes": {
+        "en": "Add @upstash/context7-mcp to your MCP client configuration (Antigravity, Claude Code, Cursor, or Windsurf) via npx.",
+        "si": "ඔබේ MCP client configuration එකට (Antigravity, Claude Code, Cursor, හෝ Windsurf) npx හරහා @upstash/context7-mcp එකතු කරන්න."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "mattpocock-skills",
+  "name": "Matt Pocock Skills",
+  "repoUrl": "https://github.com/mattpocock/skills",
+  "sourceDiscovered": "https://github.com/mattpocock/skills",
+  "stars": 338506,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "agent-workflows",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["agent-skills", "engineering-workflows", "grilling", "architecture", "prd", "tdd"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Battle-tested engineering skills curated from Matt Pocock's personal .agents setup.",
+      "overview": "A widely adopted collection of practical coding-agent skills—including deep-module codebase design, architecture improvement, grilling through design decisions, PRD/planning workflows, and interface design.",
+      "verdictReason": "Saved as a top-tier reference collection. Cherry-pick individual skills you need rather than installing every workflow wholesale to avoid overlapping triggers.",
+      "capabilities": [
+        "Covers architectural grilling, deep-module design, API/interface design, and PRD-to-plan workflows.",
+        "Demonstrates concise, high-signal skill authoring patterns for real software engineering.",
+        "Provides modular skills that can be adopted individually across TypeScript and general codebases."
+      ],
+      "bestFor": [
+        "Engineers looking for proven skill patterns or cherry-picking specific design and architecture workflows."
+      ],
+      "watchOutFor": [
+        "Installing the entire collection alongside another workflow suite like Superpowers can cause trigger conflicts.",
+        "Review each skill's assumptions before dropping it into hardware or embedded repositories."
+      ]
+    },
+    "si": {
+      "tagline": "Matt Pocock ගේ පෞද්ගලික .agents setup එකෙන් ලබාගත් ප්‍රායෝගික engineering skills එකතුවක්.",
+      "overview": "Deep-module codebase design, architecture improvement, design decisions පරීක්ෂා කිරීමේ grilling, PRD/planning workflows, සහ interface design ඇතුළු ප්‍රායෝගික coding-agent skills එකතුවකි.",
+      "verdictReason": "ඉහළ මට්ටමේ reference collection එකක් ලෙස සුරැකි. Triggers overlap වීම වැළැක්වීමට සියලුම skills එකවර ස්ථාපනය නොකර අවශ්‍ය skills පමණක් තෝරාගෙන භාවිත කරන්න.",
+      "capabilities": [
+        "Architectural grilling, deep-module design, API/interface design, සහ PRD-to-plan workflows ආවරණය කරනවා.",
+        "සැබෑ software engineering සඳහා සංක්ෂිප්ත, high-signal skill authoring patterns පෙන්වා දෙනවා.",
+        "TypeScript සහ සාමාන්‍ය codebases වලට වෙන් වෙන්ව එකතු කළ හැකි modular skills සපයනවා."
+      ],
+      "bestFor": [
+        "ප්‍රායෝගික skill patterns සොයන හෝ නිශ්චිත design සහ architecture workflows තෝරා ගන්නා engineers සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Superpowers වැනි වෙනත් workflow suite එකක් සමඟ සම්පූර්ණ එකතුවම ස්ථාපනය කිරීමෙන් trigger conflicts ඇති විය හැක.",
+        "Hardware හෝ embedded repositories වලට එක් කිරීමට පෙර එක් එක් skill එකේ උපකල්පන පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/mattpocock/skills.git"],
+      "notes": {
+        "en": "Clone and cherry-pick individual skill folders into your .agents/skills directory.",
+        "si": "Clone කර අවශ්‍ය skill folders පමණක් තෝරාගෙන ඔබේ .agents/skills directory එකට copy කරන්න."
+      }
+    }
+  ]
+}

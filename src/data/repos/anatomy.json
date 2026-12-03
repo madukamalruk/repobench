@@ -1,0 +1,62 @@
+{
+  "id": "anatomy",
+  "name": "Anatomy",
+  "repoUrl": "https://github.com/wheresryan22/anatomy",
+  "sourceDiscovered": "https://github.com/wheresryan22/anatomy",
+  "stars": 30303,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "image-video",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "active",
+  "tags": ["svg", "isometric", "visualization", "webgl", "technical-diagrams"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Interactive isometric SVG and WebGL explainer skill for machines and complex systems.",
+      "overview": "Anatomy teaches coding agents how to generate detailed, interactive isometric SVG figures with four-tone shading, live readouts, and optional WebGL shaders to explain hardware, machines, and system architectures.",
+      "verdictReason": "Great on-demand skill for hardware, robotics, and system explainers, but keep it on-demand rather than auto-triggering in standard web repos.",
+      "capabilities": [
+        "Generates layered isometric SVG diagrams with four-tone shading and interactive callouts.",
+        "Supports live readouts, optional WebGL shaders, and printable A4 PDF output.",
+        "Ideal for visualizing mechanical assemblies, PCBs, and physical systems."
+      ],
+      "bestFor": [
+        "Engineering handbooks, hardware documentation, and interactive technical explainers."
+      ],
+      "watchOutFor": [
+        "Generated SVGs and shaders can be large; inspect rendered output in a real browser to verify alignment.",
+        "Avoid auto-triggering on routine UI tasks where simple layout or standard diagrams are expected."
+      ]
+    },
+    "si": {
+      "tagline": "යන්ත්‍ර සහ සංකීර්ණ පද්ධති පැහැදිලි කිරීම සඳහා interactive isometric SVG සහ WebGL skill එකක්.",
+      "overview": "Anatomy මඟින් hardware, යන්ත්‍ර, සහ system architectures පැහැදිලි කිරීමට four-tone shading, live readouts, සහ විකල්ප WebGL shaders සහිත interactive isometric SVG රූප නිර්මාණය කිරීමට coding agents වලට උගන්වනවා.",
+      "verdictReason": "Hardware, robotics, සහ system explainers සඳහා ඉතා හොඳ on-demand skill එකක්. නමුත් සාමාන්‍ය web repos වලදී auto-trigger නොකර අවශ්‍ය විට පමණක් භාවිත කරන්න.",
+      "capabilities": [
+        "Four-tone shading සහ interactive callouts සහිත layered isometric SVG diagrams නිර්මාණය කරනවා.",
+        "Live readouts, optional WebGL shaders, සහ printable A4 PDF output සඳහා සහාය දක්වනවා.",
+        "Mechanical assemblies, PCBs, සහ physical systems දෘශ්‍යමාන කිරීමට ඉතා සුදුසුයි."
+      ],
+      "bestFor": [
+        "Engineering handbooks, hardware documentation, සහ interactive technical explainers සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "නිපදවන SVGs සහ shaders විශාල විය හැක; alignment පරීක්ෂා කිරීමට සැබෑ browser එකකින් output එක බලන්න.",
+        "සාමාන්‍ය UI කාර්යයන් වලදී මෙය auto-trigger කිරීමෙන් වළකින්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/wheresryan22/anatomy.git"],
+      "notes": {
+        "en": "Install in your skills directory and invoke explicitly when creating isometric technical explainers.",
+        "si": "ඔබේ skills directory එකේ ස්ථාපනය කර isometric technical explainers සාදන විට පමණක් explicit ලෙස invoke කරන්න."
+      }
+    }
+  ]
+}

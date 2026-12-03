@@ -1,0 +1,60 @@
+{
+  "id": "supabase-plugin",
+  "name": "Supabase Plugin",
+  "repoUrl": "https://github.com/supabase-community/supabase-plugin",
+  "sourceDiscovered": "https://github.com/supabase-community/supabase-plugin",
+  "stars": 65,
+  "license": "Unknown",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "data-engineering",
+  "platforms": ["antigravity", "claude-code", "cursor"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["supabase", "postgres", "mcp", "database", "rls", "migrations"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Supabase plugin and Postgres best-practices bundle for AI coding assistants.",
+      "overview": "Provides AI agents with structured workflows, Postgres best-practice rules, and MCP-backed project management for Supabase—covering schema migrations, Row-Level Security (RLS) policies, Edge Functions, logs, and advisors.",
+      "verdictReason": "High-value when building on Supabase and Postgres. Pairing Postgres best-practice rules with MCP inspection prevents common RLS misconfigurations and slow-query anti-patterns.",
+      "capabilities": [
+        "Manage Supabase projects, branches, migrations, and Edge Functions.",
+        "Guide Postgres schema design, indexing, and RLS policy authoring with built-in best practices."
+      ],
+      "bestFor": [
+        "Full-stack apps using Supabase Auth, Postgres, RLS, Storage, or Edge Functions."
+      ],
+      "watchOutFor": [
+        "Authenticate via official Supabase OAuth/CLI flow; never paste service-role keys into prompts or committed configs.",
+        "Review generated SQL migrations and RLS policies carefully before applying to production."
+      ]
+    },
+    "si": {
+      "tagline": "AI coding assistants සඳහා Supabase plugin සහ Postgres best-practices එකතුව.",
+      "overview": "Supabase මත වැඩ කරන AI agents වලට schema migrations, Row-Level Security (RLS) policies, Edge Functions, logs සහ advisors හසුරුවන්න අවශ්‍ය workflows සහ Postgres best-practice rules මේකෙන් ලබා දෙනවා.",
+      "verdictReason": "Supabase සහ Postgres එක්ක project හදද්දී ඉතා ප්‍රයෝජනවත්. Postgres best-practice rules සහ MCP inspection එකට භාවිත කිරීමෙන් RLS වැරදීම් සහ slow queries වළක්වා ගන්න පුළුවන්.",
+      "capabilities": [
+        "Supabase projects, branches, migrations සහ Edge Functions manage කරන්න පුළුවන්.",
+        "Built-in best practices එක්ක Postgres schema design, indexing සහ RLS policies ලියන්න උදව් වෙනවා."
+      ],
+      "bestFor": [
+        "Supabase Auth, Postgres, RLS, Storage හෝ Edge Functions භාවිත කරන full-stack apps සඳහා."
+      ],
+      "watchOutFor": [
+        "නිල Supabase OAuth/CLI flow එකෙන් authenticate වෙන්න; කිසිවිටෙක service-role keys prompts හෝ repo configs වල දාන්න එපා.",
+        "Production එකට apply කරන්න කලින් generated SQL migrations සහ RLS policies හොඳින් review කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["claude plugin install supabase"],
+      "notes": {
+        "en": "Install via your agent's plugin manager and connect your Supabase account through the built-in OAuth flow.",
+        "si": "ඔබේ agent එකේ plugin manager හරහා install කරලා built-in OAuth flow එකෙන් Supabase account එක connect කරන්න."
+      }
+    }
+  ]
+}

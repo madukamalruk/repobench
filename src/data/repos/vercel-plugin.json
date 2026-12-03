@@ -1,0 +1,60 @@
+{
+  "id": "vercel-plugin",
+  "name": "Vercel Plugin",
+  "repoUrl": "https://github.com/vercel/vercel-plugin",
+  "sourceDiscovered": "https://github.com/vercel/vercel-plugin",
+  "stars": 357,
+  "license": "NOASSERTION",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["vercel", "nextjs", "ai-sdk", "deployment", "skills"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Vercel ecosystem plugin with product skills, knowledge graph, and deployment conventions.",
+      "overview": "A comprehensive Vercel plugin bundling skills, specialized agents, and conventions across Next.js, AI SDK, Vercel Functions, Edge Middleware, v0, and deployment workflows.",
+      "verdictReason": "Enable on demand only when actively building or deploying Next.js / Vercel projects. Keeping it disabled outside Vercel repos saves context and token budget.",
+      "capabilities": [
+        "Guide Next.js App Router, Edge Middleware, and Vercel AI SDK implementations.",
+        "Provide up-to-date Vercel CLI, environment, and deployment conventions."
+      ],
+      "bestFor": [
+        "Next.js applications hosted on Vercel or projects using the Vercel AI SDK."
+      ],
+      "watchOutFor": [
+        "Heavy plugin footprint—keep disabled when working on static GitHub Pages, embedded, or non-Vercel projects.",
+        "Use `vercel login` / CLI auth rather than committing Vercel tokens."
+      ]
+    },
+    "si": {
+      "tagline": "Next.js, AI SDK සහ deployment conventions ඇතුළත් නිල Vercel ecosystem plugin එක.",
+      "overview": "Next.js, AI SDK, Vercel Functions, Edge Middleware, v0 සහ deployment workflows සඳහා skills, specialized agents සහ Vercel conventions එකට ගෙන එන පුළුල් plugin එකක්.",
+      "verdictReason": "Next.js හෝ Vercel projects වල වැඩ කරන වෙලාවට විතරක් on-demand enable කරන්න. අනෙක් projects වලදී disable කරලා තියාගැනීමෙන් context සහ token budget ඉතිරි වෙනවා.",
+      "capabilities": [
+        "Next.js App Router, Edge Middleware සහ Vercel AI SDK implementations වලට නිවැරදි මඟපෙන්වීම.",
+        "අලුත්ම Vercel CLI, environment සහ deployment conventions ලබා දීම."
+      ],
+      "bestFor": [
+        "Vercel මත host කරන Next.js apps හෝ Vercel AI SDK භාවිත කරන projects සඳහා."
+      ],
+      "watchOutFor": [
+        "Plugin footprint එක විශාල නිසා static GitHub Pages, embedded හෝ Vercel නොවන projects වලදී disable කරලා තියන්න.",
+        "Vercel tokens commit නොකර `vercel login` / CLI auth භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["claude plugin install vercel"],
+      "notes": {
+        "en": "Enable only for Vercel/Next.js workspaces and disable again after finishing to preserve context budget.",
+        "si": "Vercel/Next.js workspaces සඳහා විතරක් enable කරලා වැඩේ ඉවර වුණාම ආපහු disable කරන්න."
+      }
+    }
+  ]
+}

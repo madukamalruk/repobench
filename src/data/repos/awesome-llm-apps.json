@@ -1,0 +1,55 @@
+{
+  "id": "awesome-llm-apps",
+  "name": "Awesome LLM Apps",
+  "repoUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "sourceDiscovered": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "stars": 146759,
+  "license": "Apache-2.0",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "agent-workflows",
+  "platforms": ["cli", "web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["llm", "ai-agents", "rag", "python", "mcp", "multi-agent"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "100+ open-source AI agent, RAG, and LLM application examples in Python.",
+      "overview": "A large collection of runnable LLM applications, multi-agent workflows, RAG pipelines, voice agents, and MCP integrations built with OpenAI, Anthropic, Gemini, and local open-weights models.",
+      "verdictReason": "Strong reference cookbook for inspecting working RAG, multi-agent, and MCP patterns before designing your own architecture. Clone selectively or read individual app folders rather than installing everything.",
+      "capabilities": [
+        "Includes 100+ standalone example apps covering starter agents, advanced multi-agent teams, RAG, and voice/memory workflows.",
+        "Demonstrates integrations across OpenAI, Anthropic, Google Gemini, Ollama, Qdrant, and MCP.",
+        "Each app folder typically ships with its own README and requirements file."
+      ],
+      "bestFor": [
+        "Engineers prototyping RAG pipelines, multi-agent workflows, or tool-calling apps who want working reference code.",
+        "Comparing how different agent frameworks structure prompts, memory, and tool schemas."
+      ],
+      "watchOutFor": [
+        "Individual example apps vary in code quality and dependency freshness—audit `requirements.txt` and API key handling before running.",
+        "Many examples default to paid cloud LLM APIs unless you swap in a local model provider."
+      ]
+    },
+    "si": {
+      "tagline": "Python වලින් ලියූ open-source AI agent, RAG සහ LLM application උදාහරණ 100+ ක එකතුවක්.",
+      "overview": "OpenAI, Anthropic, Gemini සහ local open-weights models භාවිතයෙන් ගොඩනගා ඇති LLM applications, multi-agent workflows, RAG pipelines, voice agents සහ MCP integrations විශාල සංඛ්‍යාවක් මෙහි අඩංගු වේ.",
+      "verdictReason": "ඔබේම architecture එක නිර්මාණය කිරීමට පෙර වැඩ කරන RAG, multi-agent සහ MCP patterns අධ්‍යයනය කිරීමට ඉතා හොඳ reference cookbook එකකි. සියල්ල install නොකර අවශ්‍ය app folders පමණක් පරීක්ෂා කරන්න.",
+      "capabilities": [
+        "Starter agents, advanced multi-agent teams, RAG සහ voice/memory workflows ආවරණය කරන උදාහරණ apps 100+ ක් ඇතුළත් වේ.",
+        "OpenAI, Anthropic, Google Gemini, Ollama, Qdrant සහ MCP සමඟ integrations පෙන්වා දෙයි.",
+        "සෑම app folder එකකම පාහේ වෙනම README සහ requirements ගොනුවක් ඇත."
+      ],
+      "bestFor": [
+        "RAG pipelines, multi-agent workflows හෝ tool-calling apps prototype කරන ඉංජිනේරුවන්ට.",
+        "විවිධ agent frameworks prompts, memory සහ tool schemas සකසන ආකාරය සංසන්දනය කිරීමට."
+      ],
+      "watchOutFor": [
+        "එක් එක් උදාහරණ app එකේ code quality සහ dependency freshness වෙනස් විය හැක—run කිරීමට පෙර `requirements.txt` සහ API key handling පරීක්ෂා කරන්න.",
+        "Local model provider එකක් මාරු නොකළහොත් බොහෝ උදාහරණ paid cloud LLM APIs භාවිත කරයි."
+      ]
+    }
+  },
+  "install": []
+}

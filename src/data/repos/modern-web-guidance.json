@@ -1,0 +1,62 @@
+{
+  "id": "modern-web-guidance",
+  "name": "Modern Web Guidance",
+  "repoUrl": "https://github.com/GoogleChrome/modern-web-guidance",
+  "sourceDiscovered": "https://github.com/GoogleChrome/modern-web-guidance",
+  "stars": 28904,
+  "license": "Apache-2.0",
+  "version": "main",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "conditional",
+  "status": "active",
+  "tags": ["web-standards", "chrome", "baseline", "css", "html", "performance"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Google Chrome skill keeping coding agents aligned with modern Web Baseline practices.",
+      "overview": "Maintained by the GoogleChrome team, Modern Web Guidance supplies curated rules and baseline web-platform APIs so coding agents prefer modern native features over outdated polyfills or legacy workarounds.",
+      "verdictReason": "Useful as an on-demand baseline audit plugin for modern web apps, but keep it disabled by default to save context tokens unless auditing web platform usage.",
+      "capabilities": [
+        "Guides agents toward Web Baseline features across CSS, HTML, DOM APIs, and loading performance.",
+        "Reduces legacy polyfills and outdated browser-compat hacks in generated frontend code.",
+        "Provides Google Chrome-backed recommendations for Core Web Vitals and modern web standards."
+      ],
+      "bestFor": [
+        "Auditing frontend codebases for modern browser standards and Baseline feature adoption."
+      ],
+      "watchOutFor": [
+        "Always-on guidance adds context overhead; enable on demand when reviewing web standards.",
+        "Check target browser support requirements if your project must support older enterprise browsers."
+      ]
+    },
+    "si": {
+      "tagline": "Coding agents නවීන Web Baseline ප්‍රමිතීන්ට අනුකූලව තබන Google Chrome skill එකක්.",
+      "overview": "GoogleChrome කණ්ඩායම විසින් නඩත්තු කරන Modern Web Guidance මඟින් coding agents වලට නවීන web-platform APIs සහ rules ලබා දෙන අතර, පැරණි polyfills හෝ legacy workarounds වෙනුවට native features භාවිත කිරීමට මඟ පෙන්වනවා.",
+      "verdictReason": "Modern web apps audit කිරීම සඳහා on-demand plugin එකක් ලෙස ඉතා ප්‍රයෝජනවත්. නමුත් context tokens ඉතිරි කර ගැනීමට සාමාන්‍යයෙන් disable කර තබා අවශ්‍ය විට පමණක් භාවිත කරන්න.",
+      "capabilities": [
+        "CSS, HTML, DOM APIs, සහ loading performance හරහා Web Baseline features වෙත agents යොමු කරනවා.",
+        "නිපදවන frontend code එකේ පැරණි polyfills සහ අනවශ්‍ය browser-compat hacks අඩු කරනවා.",
+        "Core Web Vitals සහ නවීන web standards සඳහා Google Chrome නිර්දේශ ලබා දෙනවා."
+      ],
+      "bestFor": [
+        "Frontend codebases නවීන browser standards සහ Baseline features වලට අනුකූලදැයි audit කිරීමට සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "නිරන්තරයෙන් enable කර තැබීමෙන් context overhead එක වැඩි වේ; web standards review කරන විට පමණක් enable කරන්න.",
+        "ඔබේ project එකට පැරණි enterprise browsers සඳහා සහාය අවශ්‍ය නම් target browser support පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/GoogleChrome/modern-web-guidance.git"],
+      "notes": {
+        "en": "Install as an on-demand plugin/skill and enable it when running modern web baseline audits.",
+        "si": "On-demand plugin/skill එකක් ලෙස ස්ථාපනය කර modern web baseline audits කරන විට පමණක් enable කරන්න."
+      }
+    }
+  ]
+}

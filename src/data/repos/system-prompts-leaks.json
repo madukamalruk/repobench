@@ -1,0 +1,51 @@
+{
+  "id": "system-prompts-leaks",
+  "name": "System Prompts Leaks",
+  "repoUrl": "https://github.com/asgeirtj/system_prompts_leaks",
+  "sourceDiscovered": "https://github.com/asgeirtj/system_prompts_leaks",
+  "stars": 74041,
+  "license": "CC0-1.0",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "agent-workflows",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["system-prompts", "prompt-engineering", "ai-agents", "llm", "reference"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Public archive tracking observed system prompts across major chatbots and coding agents.",
+      "overview": "Collects and versions reported system prompts from popular AI assistants and coding harnesses (ChatGPT, Claude, Gemini, Grok, Cursor, and others) to illustrate how production agents structure tool rules, formatting, and safety boundaries.",
+      "verdictReason": "Useful purely as a prompt-engineering study reference to understand how production harnesses structure instructions, tool-use constraints, and tone. Do not copy proprietary prompts verbatim into your own products.",
+      "capabilities": [
+        "Tracks versioned text snapshots of observed system instructions across major LLM products.",
+        "Demonstrates real-world patterns for tool-call formatting, refusal boundaries, and citation rules."
+      ],
+      "bestFor": [
+        "Prompt engineers and agent builders studying instruction hierarchy and tool-use design patterns."
+      ],
+      "watchOutFor": [
+        "Leaked or extracted prompts may be incomplete, modified, or outdated—never treat them as official documentation.",
+        "Avoid copying vendor-specific prompts directly; use them only to study structural patterns."
+      ]
+    },
+    "si": {
+      "tagline": "ප්‍රධාන chatbots සහ coding agents වල නිරීක්ෂණය කළ system prompts එකතු කර ඇති public archive එක.",
+      "overview": "ChatGPT, Claude, Gemini, Grok, Cursor වැනි AI assistants සහ coding harnesses වලින් වාර්තා වූ system prompts එකතු කර, production agents වල tool rules, formatting සහ safety boundaries සකසා ඇති ආකාරය පෙන්වන archive එකකි.",
+      "verdictReason": "Production harnesses වල instructions, tool-use සීමාවන් සහ tone සකසන ආකාරය අධ්‍යයනය කිරීමට prompt-engineering reference එකක් ලෙස පමණක් භාවිත කරන්න. Proprietary prompts ඔබේ නිෂ්පාදනවලට කෙලින්ම copy කිරීමෙන් වළකින්න.",
+      "capabilities": [
+        "ප්‍රධාන LLM නිෂ්පාදනවල නිරීක්ෂණය කළ system instructions වල versioned text snapshots තබා ගනී.",
+        "Tool-call formatting, refusal boundaries සහ citation rules සඳහා සැබෑ ලෝකයේ patterns පෙන්වා දෙයි."
+      ],
+      "bestFor": [
+        "Instruction hierarchy සහ tool-use design patterns අධ්‍යයනය කරන prompt engineers සහ agent builders ලට."
+      ],
+      "watchOutFor": [
+        "Extract කළ prompts අසම්පූර්ණ, වෙනස් කළ හෝ පරණ විය හැකි බැවින් ඒවා නිල documentation ලෙස නොසලකන්න.",
+        "Vendor-specific prompts කෙලින්ම copy නොකර, structural patterns ඉගෙන ගැනීමට පමණක් භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": []
+}

@@ -1,0 +1,62 @@
+{
+  "id": "rea",
+  "name": "Reverse Engineer Anything (REA)",
+  "repoUrl": "https://github.com/morluto/rea",
+  "sourceDiscovered": "https://github.com/morluto/rea",
+  "stars": 488375,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "security-osint",
+  "platforms": ["antigravity", "claude-code", "codex", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["reverse-engineering", "decompilation", "firmware", "electron", "binaries", "mcp"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Agent skill for reverse engineering native, managed, Electron, firmware, and browser targets.",
+      "overview": "REA gives coding agents structured workflows to inspect shipped artifacts—native binaries, .NET/JVM bytecode, Electron/JS bundles, firmware images, and web apps—using evidence-backed decompilation and runtime analysis.",
+      "verdictReason": "High-value specialized skill for binary, firmware, and packaged-app analysis where standard source-repo reading does not apply.",
+      "capabilities": [
+        "Supports native, managed, Electron/JavaScript, firmware, and browser target analysis.",
+        "Uses shipped-artifact and runtime evidence to explain features, compare versions, or guide reconstruction.",
+        "Can capture and package interactive AgentEnv bundles from web or desktop targets."
+      ],
+      "bestFor": [
+        "Firmware inspection, protocol reverse engineering, and analyzing packaged or compiled artifacts."
+      ],
+      "watchOutFor": [
+        "Skip REA for ordinary source-repository architecture reviews where source code is already available.",
+        "Only analyze binaries, firmware, or applications you are authorized to inspect."
+      ]
+    },
+    "si": {
+      "tagline": "Native, managed, Electron, firmware, සහ browser targets reverse engineer කිරීමේ agent skill එකක්.",
+      "overview": "REA මඟින් native binaries, .NET/JVM bytecode, Electron/JS bundles, firmware images, සහ web apps වැනි shipped artifacts පරීක්ෂා කිරීමට evidence-backed decompilation සහ runtime analysis workflows coding agents වලට ලබා දෙනවා.",
+      "verdictReason": "සාමාන්‍ය source-repo කියවීමෙන් කළ නොහැකි binary, firmware, සහ packaged-app විශ්ලේෂණ සඳහා ඉතා වටිනා specialized skill එකක්.",
+      "capabilities": [
+        "Native, managed, Electron/JavaScript, firmware, සහ browser target analysis සඳහා සහාය දක්වනවා.",
+        "Features පැහැදිලි කිරීමට, versions සැසඳීමට, හෝ reconstruction සඳහා shipped-artifact සහ runtime evidence භාවිත කරනවා.",
+        "Web හෝ desktop targets වලින් interactive AgentEnv bundles සකස් කළ හැක."
+      ],
+      "bestFor": [
+        "Firmware inspection, protocol reverse engineering, සහ compiled artifacts විශ්ලේෂණය කිරීමට සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Source code දැනටමත් ඇති සාමාන්‍ය source-repository architecture reviews සඳහා REA භාවිත නොකරන්න.",
+        "ඔබට පරීක්ෂා කිරීමට අවසර ඇති binaries, firmware, හෝ applications පමණක් විශ්ලේෂණය කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/morluto/rea.git"],
+      "notes": {
+        "en": "Install the skill into your agent skills directory and invoke it for binary, firmware, or packaged-app targets.",
+        "si": "Skill එක ඔබේ agent skills directory එකේ ස්ථාපනය කර binary, firmware, හෝ packaged-app targets සඳහා භාවිත කරන්න."
+      }
+    }
+  ]
+}

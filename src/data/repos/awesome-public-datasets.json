@@ -1,0 +1,53 @@
+{
+  "id": "awesome-public-datasets",
+  "name": "Awesome Public Datasets",
+  "repoUrl": "https://github.com/awesomedata/awesome-public-datasets",
+  "sourceDiscovered": "https://github.com/awesomedata/awesome-public-datasets",
+  "stars": 80637,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "data-engineering",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["datasets", "opendata", "data-engineering", "machine-learning", "research"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Topic-centric directory of high-quality open and public datasets across 30+ domains.",
+      "overview": "A long-running curated index of publicly accessible datasets organized by domain—covering agriculture, climate, computer networks, economics, energy, image processing, NLP, physics, and transportation.",
+      "verdictReason": "Reliable starting point when sourcing open datasets for ML experiments, data pipelines, or academic research. Always check each dataset's upstream license before commercial or redistribution use.",
+      "capabilities": [
+        "Categorizes hundreds of public datasets across science, engineering, finance, and government domains.",
+        "Marks datasets with availability status indicators and direct source links.",
+        "Covers tabular, time-series, geospatial, image, and text corpora."
+      ],
+      "bestFor": [
+        "Data engineers, researchers, and students sourcing real-world datasets for benchmarks or projects."
+      ],
+      "watchOutFor": [
+        "Individual datasets carry their own licenses and terms of use—do not assume MIT applies to the underlying data.",
+        "Some older dataset URLs may require Wayback Machine or mirror lookups if upstream hosts moved."
+      ]
+    },
+    "si": {
+      "tagline": "ක්ෂේත්‍ර 30+ ක් හරහා උසස් තත්ත්වයේ open සහ public datasets එකතු කළ නාමාවලිය.",
+      "overview": "Agriculture, climate, computer networks, economics, energy, image processing, NLP, physics සහ transportation වැනි ක්ෂේත්‍ර අනුව public datasets වර්ගීකරණය කර ඇති දීර්ඝ කාලීන curated index එකකි.",
+      "verdictReason": "ML පරීක්ෂණ, data pipelines හෝ academic research සඳහා open datasets සොයා ගැනීමේදී විශ්වාසදායක ආරම්භක reference එකකි. භාවිතයට පෙර එක් එක් dataset එකේ upstream license එක පරීක්ෂා කරන්න.",
+      "capabilities": [
+        "විද්‍යා, ඉංජිනේරු, මූල්‍ය සහ රාජ්‍ය ක්ෂේත්‍ර හරහා public datasets සිය ගණනක් වර්ගීකරණය කරයි.",
+        "Dataset ලබා ගැනීමේ තත්ත්වය සහ සෘජු source links පෙන්වා දෙයි.",
+        "Tabular, time-series, geospatial, image සහ text corpora ආවරණය කරයි."
+      ],
+      "bestFor": [
+        "Benchmarks හෝ projects සඳහා සැබෑ datasets සොයන data engineers, researchers සහ සිසුන්ට."
+      ],
+      "watchOutFor": [
+        "එක් එක් dataset එකට වෙනම license සහ භාවිත නියමයන් ඇත—repo එකේ MIT license එක දත්තවලට අදාළ වේ යැයි නොසිතන්න.",
+        "සමහර පැරණි dataset URLs වෙනස් වී ඇත්නම් Wayback Machine හෝ mirrors හරහා සෙවීමට සිදු විය හැක."
+      ]
+    }
+  },
+  "install": []
+}

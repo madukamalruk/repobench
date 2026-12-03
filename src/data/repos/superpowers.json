@@ -1,0 +1,62 @@
+{
+  "id": "superpowers",
+  "name": "Superpowers",
+  "repoUrl": "https://github.com/obra/superpowers",
+  "sourceDiscovered": "https://github.com/obra/superpowers",
+  "stars": 332152,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "agent-workflows",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["agent-skills", "sdlc", "tdd", "debugging", "subagents", "planning"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Structured SDLC skills framework for brainstorming, planning, TDD, and verification.",
+      "overview": "Superpowers packages a disciplined software engineering workflow into composable agent skills—covering brainstorming, implementation planning, test-driven development, systematic debugging, git worktrees, and pre-completion verification.",
+      "verdictReason": "High-signal baseline workflow pack for non-trivial coding tasks. Enforces planning before coding, root-cause debugging, and real verification commands before claiming completion.",
+      "capabilities": [
+        "Guides agents through brainstorming, written implementation plans, and isolated git worktree execution.",
+        "Enforces test-driven development, systematic root-cause debugging, and subagent-driven parallel execution.",
+        "Requires running actual build or test checks via verification-before-completion before reporting success."
+      ],
+      "bestFor": [
+        "Multi-step feature development, refactors, and bug hunts where ad-hoc prompting causes skipped tests or premature edits."
+      ],
+      "watchOutFor": [
+        "Can feel heavyweight for trivial one-line edits; bypass full planning ceremonies when a quick fix is sufficient.",
+        "Review skill triggers so multiple workflow skills do not overlap unnecessarily on simple tasks."
+      ]
+    },
+    "si": {
+      "tagline": "Brainstorming, planning, TDD, සහ verification සඳහා structured SDLC skills framework එකක්.",
+      "overview": "Superpowers මඟින් software engineering workflow එකක් composable agent skills ලෙස ලබා දෙනවා—brainstorming, implementation planning, test-driven development, systematic debugging, git worktrees, සහ pre-completion verification මීට ඇතුළත්.",
+      "verdictReason": "සංකීර්ණ coding tasks සඳහා ඉතා ප්‍රයෝජනවත් baseline workflow pack එකක්. Code ලිවීමට පෙර plan කිරීම, root-cause debugging, සහ අවසන් කිරීමට පෙර සැබෑ verification commands ධාවනය කිරීම අනිවාර්ය කරනවා.",
+      "capabilities": [
+        "Brainstorming, ලිඛිත implementation plans, සහ isolated git worktree execution හරහා agents මෙහෙයවනවා.",
+        "Test-driven development, systematic root-cause debugging, සහ subagent-driven parallel execution බලාත්මක කරනවා.",
+        "සාර්ථකත්වය ප්‍රකාශ කිරීමට පෙර verification-before-completion හරහා සැබෑ build හෝ test checks ධාවනය කිරීම අවශ්‍ය කරනවා."
+      ],
+      "bestFor": [
+        "සරල prompting නිසා tests මඟ හැරෙන හෝ ඉක්මන් edits සිදු වන multi-step feature development, refactors, සහ bug hunts සඳහා වඩාත් සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "ඉතා සරල one-line edits වලදී මෙය බරපතල වැඩි විය හැක; කුඩා fixes වලදී සම්පූර්ණ planning පියවර මඟ හරින්න.",
+        "සරල කාර්යයන් වලදී workflow skills කිහිපයක් අනවශ්‍ය ලෙස overlap නොවීමට triggers පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/obra/superpowers.git"],
+      "notes": {
+        "en": "Install as a plugin or copy the skills directory into your agent skills configuration.",
+        "si": "Plugin එකක් ලෙස ස්ථාපනය කරන්න හෝ skills directory එක ඔබේ agent skills configuration එකට copy කරන්න."
+      }
+    }
+  ]
+}

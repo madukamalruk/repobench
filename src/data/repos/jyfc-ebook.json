@@ -1,0 +1,51 @@
+{
+  "id": "jyfc-ebook",
+  "name": "jyfc/ebook",
+  "repoUrl": "https://github.com/jyfc/ebook",
+  "sourceDiscovered": "https://github.com/jyfc/ebook",
+  "stars": 1841,
+  "license": "Unknown",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "productivity",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["ebooks", "computer-science", "reading-list", "reference"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "A compact GitHub collection indexing classic computer science books and study materials.",
+      "overview": "A personal-style repository cataloging classic computer science textbooks and technical reading across algorithms, systems, and software engineering.",
+      "verdictReason": "Keep as a lightweight reading-list reference for discovering classic CS titles. Always verify copyright and obtain licensed or publisher-authorized copies before downloading.",
+      "capabilities": [
+        "Indexes well-known foundational computer science book titles in one place.",
+        "Useful for building a structured CS reading syllabus."
+      ],
+      "bestFor": [
+        "Students looking for classic CS textbook recommendations across core subjects."
+      ],
+      "watchOutFor": [
+        "License is unspecified; do not mirror or redistribute copyrighted PDFs—use official publisher or university library editions.",
+        "Repository maintenance is infrequent compared to active community awesome-lists."
+      ]
+    },
+    "si": {
+      "tagline": "සම්භාව්‍ය computer science පොත් සහ අධ්‍යයන ද්‍රව්‍ය එකතු කර ඇති කුඩා GitHub එකතුවක්.",
+      "overview": "Algorithms, systems සහ software engineering යන ක්ෂේත්‍රවල classic computer science textbooks සහ තාක්ෂණික කියවීම් ලැයිස්තුගත කර ඇති repository එකක්.",
+      "verdictReason": "Classic CS පොත් හඳුනා ගැනීම සඳහා reading-list reference එකක් ලෙස තබා ගන්න. Download කිරීමට පෙර copyright සහ නිල publisher/library අවසරයන් නිතරම පරීක්ෂා කරන්න.",
+      "capabilities": [
+        "මූලික computer science පොත් නාමාවලියක් එක තැනකින් බලාගැනීමට ඉඩ සලසයි.",
+        "Structured CS reading syllabus එකක් සකස් කරගැනීමට උපකාරී වේ."
+      ],
+      "bestFor": [
+        "මූලික විෂයයන් සඳහා classic CS textbook නිර්දේශ සොයන සිසුන්ට."
+      ],
+      "watchOutFor": [
+        "License එක සඳහන් කර නැත; copyrighted PDFs නැවත බෙදාහැරීමෙන් වළකින්න—නිල publisher හෝ විශ්වවිද්‍යාල පුස්තකාල සංස්කරණ භාවිත කරන්න.",
+        "සක්‍රීය community awesome-lists හා සසඳන විට යාවත්කාලීන වීම අඩුය."
+      ]
+    }
+  },
+  "install": []
+}

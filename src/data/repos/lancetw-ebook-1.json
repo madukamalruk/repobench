@@ -1,0 +1,51 @@
+{
+  "id": "lancetw-ebook-1",
+  "name": "lancetw/ebook-1",
+  "repoUrl": "https://github.com/lancetw/ebook-1",
+  "sourceDiscovered": "https://github.com/lancetw/ebook-1",
+  "stars": 4216,
+  "license": "Unknown",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "productivity",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["ebooks", "computer-science", "algorithms", "systems", "reading-list"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Curated archive of classic computer science reading references gathered from the web.",
+      "overview": "A GitHub repository indexing classic computer science and programming books spanning algorithms, operating systems, compilers, and software architecture.",
+      "verdictReason": "Useful as a bibliography and reading-list reference for core CS topics. Prefer official open-access editions or authorized library copies when reading.",
+      "capabilities": [
+        "Collects classic software engineering and computer science book references in a single repo.",
+        "Helps identify foundational texts across systems, algorithms, and programming languages."
+      ],
+      "bestFor": [
+        "CS undergraduates and engineers curating a foundational technical reading list."
+      ],
+      "watchOutFor": [
+        "No explicit open-source license; verify copyright status and prefer official publisher or author-released editions.",
+        "Contains large binary files if cloned directly—browse the file tree online instead of cloning."
+      ]
+    },
+    "si": {
+      "tagline": "අන්තර්ජාලයෙන් එකතු කරගත් සම්භාව්‍ය computer science පොත් පිළිබඳ curated එකතුවක්.",
+      "overview": "Algorithms, operating systems, compilers සහ software architecture ආවරණය කරන classic computer science සහ programming පොත් ලැයිස්තුගත කර ඇති GitHub repository එකක්.",
+      "verdictReason": "මූලික CS මාතෘකා සඳහා bibliography සහ reading-list reference එකක් ලෙස ප්‍රයෝජනවත්. කියවීමේදී නිල open-access සංස්කරණ හෝ අවසර ලත් පුස්තකාල පිටපත් භාවිත කරන්න.",
+      "capabilities": [
+        "Classic software engineering සහ computer science පොත් references එක තැනකට ගොනු කරයි.",
+        "Systems, algorithms සහ programming languages සඳහා මූලික ග්‍රන්ථ හඳුනා ගැනීමට උදව් වේ."
+      ],
+      "bestFor": [
+        "මූලික තාක්ෂණික කියවීම් ලැයිස්තුවක් හදාගන්නා CS උපාධි අපේක්ෂකයන්ට සහ ඉංජිනේරුවන්ට."
+      ],
+      "watchOutFor": [
+        "නිශ්චිත open-source license එකක් නොමැත; copyright තත්ත්වය පරීක්ෂා කර නිල publisher හෝ කර්තෘ විසින් නිකුත් කළ සංස්කරණ තෝරා ගන්න.",
+        "කෙලින්ම clone කළහොත් විශාල binary files බාගත විය හැකි බැවින් online file tree එක බැලීම වඩාත් සුදුසුයි."
+      ]
+    }
+  },
+  "install": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "voicestudio",
+  "name": "VoiceStudio",
+  "repoUrl": "https://github.com/debpalash/VoiceStudio",
+  "sourceDiscovered": "https://github.com/debpalash/VoiceStudio",
+  "stars": 122212,
+  "license": "AGPL-3.0",
+  "version": "latest",
+  "entryType": "tool",
+  "category": "audio-speech",
+  "platforms": ["cli", "web-library"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["tts", "voice-cloning", "stt", "local-first", "audio", "agpl"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Local-first open-source voice cloning, dubbing, TTS, and transcription suite.",
+      "overview": "VoiceStudio is an open-source, fully local audio workstation offering voice cloning, voice design, video dubbing, dictation, transcription, and audiobook generation across hundreds of languages using CUDA or MLX.",
+      "verdictReason": "Skip for constrained laptops: multi-model TTS/cloning stacks require large model weights and dedicated GPU/VRAM, making them impractical on thin ultrabooks without discrete GPUs.",
+      "capabilities": [
+        "Local text-to-speech, zero-shot voice cloning, and multilingual video dubbing.",
+        "Integrated speech-to-text transcription and long-form audiobook synthesis."
+      ],
+      "bestFor": [
+        "Workstations with discrete NVIDIA CUDA GPUs or high-memory Apple Silicon machines doing local audio production."
+      ],
+      "watchOutFor": [
+        "Heavy multi-gigabyte model downloads and high VRAM/RAM requirements.",
+        "AGPL-3.0 license; verify ethical and consent requirements before cloning any real person's voice."
+      ]
+    },
+    "si": {
+      "tagline": "Local-first open-source voice cloning, dubbing, TTS, සහ transcription suite එකක්.",
+      "overview": "VoiceStudio කියන්නේ CUDA හෝ MLX භාවිතයෙන් voice cloning, voice design, video dubbing, transcription, සහ audiobook creation සිදු කරන සම්පූර්ණයෙන්ම local open-source audio workstation එකක්.",
+      "verdictReason": "සීමිත storage සහ discrete GPU නැති laptops සඳහා මඟ හරින්න: multi-model TTS/cloning stacks සඳහා විශාල model weights සහ dedicated GPU/VRAM අවශ්‍ය වෙනවා.",
+      "capabilities": [
+        "Local text-to-speech, zero-shot voice cloning, සහ multilingual video dubbing පහසුකම් ලබා දෙනවා.",
+        "Speech-to-text transcription සහ long-form audiobook synthesis එකම තැනකින් කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Discrete NVIDIA CUDA GPUs හෝ high-memory Apple Silicon තියෙන workstations වල local audio production කරන අයට ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "Gigabytes ගණනක විශාල model downloads සහ ඉහළ VRAM/RAM අවශ්‍යතා තියෙනවා.",
+        "AGPL-3.0 license එක ගැන සැලකිලිමත් වෙන්න; සැබෑ පුද්ගලයෙකුගේ හඬක් clone කරන්න කලින් අනුමැතිය සහ ආචාරධර්ම පිළිපදින්න."
+      ]
+    }
+  },
+  "install": []
+}

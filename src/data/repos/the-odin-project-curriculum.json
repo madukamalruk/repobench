@@ -1,0 +1,55 @@
+{
+  "id": "the-odin-project-curriculum",
+  "name": "The Odin Project Curriculum",
+  "repoUrl": "https://github.com/TheOdinProject/curriculum",
+  "sourceDiscovered": "https://github.com/TheOdinProject/curriculum",
+  "stars": 13312,
+  "license": "NOASSERTION",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["curriculum", "web-development", "javascript", "nodejs", "ruby-on-rails", "projects"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "The open-source Markdown curriculum powering The Odin Project's full-stack web development tracks.",
+      "overview": "Contains the complete Markdown lesson source for The Odin Project, spanning Foundations (Git, HTML, CSS, JavaScript) and full-stack paths in JavaScript/Node.js and Ruby on Rails, built around real project milestones.",
+      "verdictReason": "Excellent open-source curriculum reference for full-stack web engineering and project-driven learning. Best consumed via the main website or read directly as Markdown.",
+      "capabilities": [
+        "Provides structured Foundations, Full Stack JavaScript (Node.js/React), and Full Stack Ruby on Rails tracks.",
+        "Emphasizes real local tooling setup (Git, terminal, linters, testing) rather than toy in-browser sandboxes.",
+        "Includes project specifications and curated external reading for every module."
+      ],
+      "bestFor": [
+        "Self-taught developers wanting a rigorous, project-based full-stack roadmap.",
+        "Educators referencing well-tested lesson structure and project prompts."
+      ],
+      "watchOutFor": [
+        "This repository holds the raw Markdown lesson files; the interactive learning experience lives on theodinproject.com.",
+        "Completion requires significant self-directed coding time and reading external documentation."
+      ]
+    },
+    "si": {
+      "tagline": "The Odin Project හි full-stack web development tracks සඳහා පදනම වන open-source Markdown curriculum එක.",
+      "overview": "Foundations (Git, HTML, CSS, JavaScript) සහ JavaScript/Node.js හා Ruby on Rails full-stack paths ආවරණය කරන The Odin Project හි සම්පූර්ණ Markdown පාඩම් මූලාශ්‍ර මෙහි අඩංගු වේ.",
+      "verdictReason": "Full-stack web engineering සහ project-driven ඉගෙනීම සඳහා විශිෂ්ට open-source curriculum reference එකක්. ප්‍රධාන වෙබ් අඩවිය හරහා හෝ Markdown ලෙස කියවීම වඩාත් සුදුසුයි.",
+      "capabilities": [
+        "Foundations, Full Stack JavaScript (Node.js/React) සහ Full Stack Ruby on Rails tracks පිළිවෙළින් ලබා දෙයි.",
+        "Browser sandboxes වෙනුවට Git, terminal, linters සහ testing වැනි සැබෑ local tooling භාවිතයට හුරු කරයි.",
+        "සෑම module එකක් සඳහාම project specifications සහ තෝරාගත් අමතර කියවීම් ඇතුළත් වේ."
+      ],
+      "bestFor": [
+        "Project-based full-stack roadmap එකක් අනුගමනය කරමින් තනිව ඉගෙන ගන්නා developers ලට.",
+        "හොඳින් පරීක්ෂා කළ පාඩම් ව්‍යුහයන් සහ project prompts සොයන ගුරුවරුන්ට."
+      ],
+      "watchOutFor": [
+        "මෙම repository එකේ ඇත්තේ raw Markdown පාඩම් ගොනු පමණි; interactive අත්දැකීම theodinproject.com හි ඇත.",
+        "සම්පූර්ණ කිරීමට සැලකිය යුතු කාලයක් තනිව code කිරීමට සහ external documentation කියවීමට අවශ්‍ය වේ."
+      ]
+    }
+  },
+  "install": []
+}

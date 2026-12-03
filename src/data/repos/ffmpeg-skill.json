@@ -1,0 +1,62 @@
+{
+  "id": "ffmpeg-skill",
+  "name": "FFmpeg Skill",
+  "repoUrl": "https://github.com/kajisho5/ffmpeg-skill",
+  "sourceDiscovered": "https://github.com/kajisho5/ffmpeg-skill",
+  "stars": 13969,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "image-video",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "cli"],
+  "verdict": "conditional",
+  "status": "active",
+  "tags": ["ffmpeg", "video-editing", "audio-processing", "python", "local-first"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Local-first video and audio editing skill wrapping 41 FFmpeg tools.",
+      "overview": "FFmpeg Skill exposes 41 structured FFmpeg operations—cutting, joining, 9:16 reframing, captions, silence removal, -14 LUFS loudness normalization, and platform exports—so agents can edit media locally without cloud APIs.",
+      "verdictReason": "Very useful for local media automation, provided you run it via Python tools on demand and avoid unnecessary persistent MCP server bloat.",
+      "capabilities": [
+        "Handles trimming, concatenation, aspect-ratio reframing, and automated silence removal.",
+        "Supports subtitle burn-in, -14 LUFS loudness normalization, and YouTube/social export presets.",
+        "Runs 100% locally with no cloud uploads or API keys required."
+      ],
+      "bestFor": [
+        "Automated demo video assembly, lecture/podcast cleanup, and batch media transcoding."
+      ],
+      "watchOutFor": [
+        "Requires FFmpeg installed locally on PATH; large video renders can consume significant disk space.",
+        "Prefer invoking the Python scripts directly on demand instead of keeping an idle MCP server running."
+      ]
+    },
+    "si": {
+      "tagline": "FFmpeg මෙවලම් 41ක් භාවිත කරන local-first video සහ audio editing skill එකක්.",
+      "overview": "FFmpeg Skill මඟින් cutting, joining, 9:16 reframing, captions, silence removal, -14 LUFS loudness normalization, සහ platform exports වැනි FFmpeg මෙහෙයුම් 41ක් ලබා දෙන අතර, cloud APIs නොමැතිව local ලෙස media edit කිරීමට ඉඩ සලසනවා.",
+      "verdictReason": "Local media automation සඳහා ඉතා ප්‍රයෝජනවත්. නමුත් අනවශ්‍ය persistent MCP server bloat නොමැතිව අවශ්‍ය විට Python tools හරහා ධාවනය කිරීම වඩා හොඳයි.",
+      "capabilities": [
+        "Trimming, concatenation, aspect-ratio reframing, සහ automated silence removal සිදු කරනවා.",
+        "Subtitle burn-in, -14 LUFS loudness normalization, සහ YouTube/social export presets සඳහා සහාය දක්වනවා.",
+        "Cloud uploads හෝ API keys නොමැතිව 100% local ලෙස ක්‍රියාත්මක වේ."
+      ],
+      "bestFor": [
+        "Automated demo video assembly, lecture/podcast cleanup, සහ batch media transcoding සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Local පද්ධතියේ PATH එකේ FFmpeg ස්ථාපනය කර තිබීම අවශ්‍ය වේ; විශාල video renders සඳහා වැඩි disk space වැය විය හැක.",
+        "නිරන්තරයෙන් ක්‍රියාත්මක වන MCP server එකක් වෙනුවට අවශ්‍ය විට Python scripts කෙලින්ම ධාවනය කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/kajisho5/ffmpeg-skill.git"],
+      "notes": {
+        "en": "Ensure ffmpeg and ffprobe are on PATH, then invoke the Python tools via the skill on demand.",
+        "si": "ffmpeg සහ ffprobe PATH එකේ ඇති බව තහවුරු කරගෙන, අවශ්‍ය විට skill එක හරහා Python tools ධාවනය කරන්න."
+      }
+    }
+  ]
+}

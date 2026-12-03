@@ -1,0 +1,62 @@
+{
+  "id": "comsol-multiphysics-mcp",
+  "name": "COMSOL Multiphysics MCP",
+  "repoUrl": "https://github.com/wjc9011/COMSOL_Multiphysics_MCP",
+  "sourceDiscovered": "https://github.com/wjc9011/COMSOL_Multiphysics_MCP",
+  "stars": 1035,
+  "license": "MIT",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["comsol", "fea", "multiphysics", "simulation", "mcp", "engineering"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "MCP server for building, meshing, solving, and post-processing COMSOL Multiphysics models.",
+      "overview": "Connects AI coding agents to a local COMSOL Multiphysics installation so agents can parameterize geometry, assign materials and physics boundaries, build meshes, run studies, and extract numerical results.",
+      "verdictReason": "High-leverage engineering MCP for electromagnetic, thermal, and structural FEA workflows—turning repetitive COMSOL GUI setup and parametric sweeps into reproducible agent-driven steps.",
+      "capabilities": [
+        "Create and inspect COMSOL models, parameters, geometry primitives, and selections.",
+        "Configure physics interfaces, generate meshes, solve studies, and export plots or numerical data."
+      ],
+      "bestFor": [
+        "Electrical, thermal, acoustic, and mechanical FEA simulations using a licensed local COMSOL installation."
+      ],
+      "watchOutFor": [
+        "Requires a licensed local COMSOL Multiphysics installation and compatible Java/Python bridge.",
+        "Always validate boundary conditions, mesh convergence, and units before trusting simulation outputs."
+      ]
+    },
+    "si": {
+      "tagline": "COMSOL Multiphysics models හදන්න, mesh කරන්න, solve කරන්න සහ results ගන්න MCP server එක.",
+      "overview": "Local COMSOL Multiphysics installation එක AI coding agents එක්ක සම්බන්ධ කරලා geometry parameters, materials, physics boundaries, meshing, studies සහ numerical results ස්වයංක්‍රීයව හසුරුවන්න ඉඩ දෙනවා.",
+      "verdictReason": "Electromagnetic, thermal සහ structural FEA workflows වලට ඉතා ප්‍රයෝජනවත් engineering MCP එකක්. නිතර කරන COMSOL GUI setup සහ parametric sweeps reproducible steps බවට පත් කරනවා.",
+      "capabilities": [
+        "COMSOL models, parameters, geometry primitives සහ selections නිර්මාණය සහ පරීක්ෂා කිරීම.",
+        "Physics interfaces configure කිරීම, meshes සෑදීම, studies solve කිරීම සහ plots හෝ numerical data export කිරීම."
+      ],
+      "bestFor": [
+        "Licensed local COMSOL installation එකක් භාවිත කරන electrical, thermal, acoustic සහ mechanical FEA simulations සඳහා."
+      ],
+      "watchOutFor": [
+        "Licensed local COMSOL Multiphysics installation එකක් සහ ගැළපෙන Java/Python bridge එකක් අවශ්‍යයි.",
+        "Simulation outputs විශ්වාස කරන්න කලින් boundary conditions, mesh convergence සහ units අනිවාර්යයෙන්ම validate කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": [
+        "git clone https://github.com/wjc9011/COMSOL_Multiphysics_MCP.git"
+      ],
+      "notes": {
+        "en": "Clone the repository and configure your local COMSOL installation path in the MCP server settings.",
+        "si": "Repository එක clone කරලා MCP server settings වල ඔබේ local COMSOL installation path එක configure කරන්න."
+      }
+    }
+  ]
+}

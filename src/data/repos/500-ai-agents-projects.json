@@ -1,0 +1,55 @@
+{
+  "id": "500-ai-agents-projects",
+  "name": "500 AI Agents Projects",
+  "repoUrl": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+  "sourceDiscovered": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+  "stars": 40953,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "agent-workflows",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["ai-agents", "genai", "use-cases", "awesome-list", "workflows"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Curated catalog of 500+ AI agent use cases and open-source implementations across industries.",
+      "overview": "Maps industry-specific AI agent use cases—across healthcare, finance, education, legal, retail, and software engineering—to open-source repositories, frameworks, and implementation references.",
+      "verdictReason": "Useful as an ideation and landscape reference when scoping new agent use cases or finding domain-specific open-source examples.",
+      "capabilities": [
+        "Indexes 500+ AI agent use cases grouped by industry vertical and agent framework.",
+        "Links each use case to corresponding open-source repositories and implementation guides.",
+        "Covers CrewAI, AutoGen, LangGraph, Agno, and custom multi-agent patterns."
+      ],
+      "bestFor": [
+        "Scoping hackathon ideas, client demos, or domain-specific agent architectures.",
+        "Surveying how multi-agent frameworks are applied in real-world verticals."
+      ],
+      "watchOutFor": [
+        "Acts as a directory of external repos—quality, maintenance, and license terms depend on each linked project.",
+        "Verify security and prompt-injection defenses before adopting any linked example in production."
+      ]
+    },
+    "si": {
+      "tagline": "විවිධ කර්මාන්ත හරහා AI agent use cases 500+ ක් සහ open-source implementations එකතු කළ නාමාවලිය.",
+      "overview": "Healthcare, finance, education, legal, retail සහ software engineering වැනි ක්ෂේත්‍රවල AI agent use cases, අදාළ open-source repositories සහ frameworks සමඟ සම්බන්ධ කර දක්වන එකතුවකි.",
+      "verdictReason": "නව agent use cases සැලසුම් කිරීමේදී හෝ ක්ෂේත්‍රයට අදාළ open-source උදාහරණ සොයා ගැනීමේදී ideation සහ landscape reference එකක් ලෙස ප්‍රයෝජනවත්.",
+      "capabilities": [
+        "කර්මාන්ත ක්ෂේත්‍රය සහ agent framework එක අනුව AI agent use cases 500+ ක් වර්ගීකරණය කර ඇත.",
+        "සෑම use case එකක්ම අදාළ open-source repositories සහ implementation guides වෙත සම්බන්ධ කරයි.",
+        "CrewAI, AutoGen, LangGraph, Agno සහ custom multi-agent patterns ආවරණය කරයි."
+      ],
+      "bestFor": [
+        "Hackathon අදහස්, client demos හෝ domain-specific agent architectures සැලසුම් කිරීමට.",
+        "Multi-agent frameworks සැබෑ ලෝකයේ ක්ෂේත්‍රවල භාවිත වන ආකාරය සමීක්ෂණය කිරීමට."
+      ],
+      "watchOutFor": [
+        "මෙය බාහිර repos වල directory එකක් බැවින් code quality, නඩත්තුව සහ license කොන්දේසි එක් එක් project එක මත රඳා පවතී.",
+        "Production සඳහා ඕනෑම උදාහරණයක් ගැනීමට පෙර security සහ prompt-injection ආරක්ෂාව පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": []
+}

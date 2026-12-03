@@ -1,0 +1,51 @@
+{
+  "id": "ardupilot",
+  "name": "ArduPilot",
+  "repoUrl": "https://github.com/ArduPilot/ardupilot",
+  "sourceDiscovered": "https://github.com/ArduPilot/ardupilot",
+  "stars": 16479,
+  "license": "GPL-3.0",
+  "version": "latest",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["cli"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["robotics", "autopilot", "stm32", "ekf", "pid", "mavlink", "embedded"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Production-grade open-source autopilot firmware for drones, rovers, planes, and submersibles.",
+      "overview": "ArduPilot is one of the most mature open-source autonomous vehicle firmware codebases in existence, featuring industrial-grade EKF sensor fusion, PID/attitude control loops, ChibiOS RTOS hardware abstraction for STM32 MCUs, and MAVLink telemetry.",
+      "verdictReason": "Keep as an engineering reference: its STM32 HAL, sensor driver patterns, EKF state estimation, and failsafe architectures are gold-standard learning material for autonomous robotics.",
+      "capabilities": [
+        "Implements real-time EKF sensor fusion, PID control, path planning, and hardware failsafes on STM32 targets.",
+        "Includes SITL (Software-In-The-Loop) simulation and MAVLink protocol tooling for testing control loops."
+      ],
+      "bestFor": [
+        "Robotics and embedded engineers studying production STM32 RTOS architecture, IMU fusion, and control-loop design."
+      ],
+      "watchOutFor": [
+        "Massive codebase with steep build setup; study specific libraries (`AP_HAL_ChibiOS`, `AP_NavEKF3`, `AC_PID`) rather than cloning blindly.",
+        "GPL-3.0 license applies if you directly incorporate ArduPilot source code into another firmware project."
+      ]
+    },
+    "si": {
+      "tagline": "Drones, rovers, planes, සහ submersibles සඳහා වන production-grade open-source autopilot firmware එක.",
+      "overview": "ArduPilot කියන්නේ industrial-grade EKF sensor fusion, PID/attitude control loops, STM32 MCUs සඳහා ChibiOS RTOS hardware abstraction, සහ MAVLink telemetry අඩංගු ඉතා පරිණත open-source autonomous vehicle firmware codebase එකක්.",
+      "verdictReason": "Engineering reference එකක් ලෙස තියාගන්න: මෙහි ඇති STM32 HAL, sensor driver patterns, EKF state estimation, සහ failsafe architectures autonomous robotics ඉගෙන ගන්න හොඳම මූලාශ්‍රයක්.",
+      "capabilities": [
+        "STM32 targets මත real-time EKF sensor fusion, PID control, path planning, සහ hardware failsafes ක්‍රියාත්මක කරනවා.",
+        "Control loops test කරන්න SITL (Software-In-The-Loop) simulation සහ MAVLink protocol tooling අඩංගුයි."
+      ],
+      "bestFor": [
+        "Production STM32 RTOS architecture, IMU fusion, සහ control-loop design අධ්‍යයනය කරන robotics සහ embedded engineers සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "ඉතා විශාල codebase එකක් නිසා සම්පූර්ණයෙන් build කරනවාට වඩා අදාළ libraries (`AP_HAL_ChibiOS`, `AP_NavEKF3`, `AC_PID`) වෙන් කරගෙන අධ්‍යයනය කරන්න.",
+        "ArduPilot source code කෙලින්ම වෙනත් firmware එකකට ගන්නවා නම් GPL-3.0 license නීති බලපානවා."
+      ]
+    }
+  },
+  "install": []
+}

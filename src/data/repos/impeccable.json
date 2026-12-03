@@ -1,0 +1,62 @@
+{
+  "id": "impeccable",
+  "name": "Impeccable",
+  "repoUrl": "https://github.com/pbakaus/impeccable",
+  "sourceDiscovered": "https://github.com/pbakaus/impeccable",
+  "stars": 121454,
+  "license": "Apache-2.0",
+  "version": "main",
+  "entryType": "skill",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["design", "ui-ux", "anti-slop", "frontend", "audit", "polish"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Design vocabulary and anti-slop critique/polish skill for frontend coding agents.",
+      "overview": "Impeccable equips coding agents with concrete UI/UX critique, hierarchy, typography, color, spacing, and polish commands so generated interfaces avoid generic AI-slop templates.",
+      "verdictReason": "Essential for frontend and dashboard work. Gives agents actionable critique, audit, and polish passes instead of vague visual feedback.",
+      "capabilities": [
+        "Provides structured design critique, audit, polish, simplify, and harden workflows for web UIs.",
+        "Checks typography, visual hierarchy, color contrast, responsive behavior, and edge-case states.",
+        "Helps extract and document consistent design tokens and system guidelines."
+      ],
+      "bestFor": [
+        "Websites, product dashboards, and component libraries where visual craft and UX clarity matter."
+      ],
+      "watchOutFor": [
+        "Not intended for backend-only or non-UI repositories.",
+        "Combine with real browser inspection rather than relying on static code review alone."
+      ]
+    },
+    "si": {
+      "tagline": "Frontend coding agents සඳහා design vocabulary සහ anti-slop critique/polish skill එකක්.",
+      "overview": "Impeccable මඟින් coding agents වලට නිශ්චිත UI/UX critique, hierarchy, typography, color, spacing, සහ polish commands ලබා දෙන අතර, එමඟින් සාමාන්‍ය AI-slop templates වලින් මිදුණු interfaces නිර්මාණය කිරීමට උදව් වෙනවා.",
+      "verdictReason": "Frontend සහ dashboard වැඩ සඳහා අත්‍යවශ්‍යයි. අපැහැදිලි visual feedback වෙනුවට agents වලට ක්‍රියාත්මක කළ හැකි critique, audit, සහ polish පියවර ලබා දෙනවා.",
+      "capabilities": [
+        "Web UIs සඳහා structured design critique, audit, polish, simplify, සහ harden workflows සපයනවා.",
+        "Typography, visual hierarchy, color contrast, responsive behavior, සහ edge-case states පරීක්ෂා කරනවා.",
+        "ස්ථාවර design tokens සහ system guidelines ලේඛනගත කිරීමට උදව් වෙනවා."
+      ],
+      "bestFor": [
+        "Visual craft සහ UX පැහැදිලි බව වැදගත් වන websites, product dashboards, සහ component libraries සඳහා වඩාත් සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Backend-only හෝ UI නොමැති repositories සඳහා සුදුසු නැහැ.",
+        "Static code review මත පමණක් රඳා නොසිට සැබෑ browser inspection සමඟ භාවිත කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/pbakaus/impeccable.git"],
+      "notes": {
+        "en": "Install the skill pack into your agent skills folder and invoke critique or polish passes on UI changes.",
+        "si": "Skill pack එක ඔබේ agent skills folder එකට ස්ථාපනය කර UI වෙනස්කම් වලදී critique හෝ polish passes භාවිත කරන්න."
+      }
+    }
+  ]
+}

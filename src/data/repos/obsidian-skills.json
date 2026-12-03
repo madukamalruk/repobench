@@ -1,0 +1,60 @@
+{
+  "id": "obsidian-skills",
+  "name": "Obsidian Skills",
+  "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
+  "sourceDiscovered": "https://github.com/obsidianmd/obsidian-skills",
+  "stars": 56058,
+  "license": "MIT",
+  "version": "main",
+  "entryType": "skill",
+  "category": "productivity",
+  "platforms": ["antigravity", "claude-code", "codex", "cli"],
+  "verdict": "install",
+  "status": "saved",
+  "tags": ["obsidian", "markdown", "json-canvas", "bases", "knowledge-management"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Obsidian agent skills for Markdown, Bases, and JSON Canvas files.",
+      "overview": "Published by the official Obsidian team, this skill pack teaches coding agents the exact syntax and conventions for Obsidian Flavored Markdown, Obsidian Bases, and JSON Canvas (.canvas) files.",
+      "verdictReason": "Clean, official reference and skill pack for any workflow that reads or generates Obsidian vault notes, wikilinks, callouts, Bases, or Canvas diagrams.",
+      "capabilities": [
+        "Teaches agents Obsidian Flavored Markdown conventions including wikilinks, embeds, properties, and callouts.",
+        "Supports creating and editing Obsidian Bases (.base) and JSON Canvas (.canvas) files.",
+        "Includes CLI and open-format guidance directly maintained by Obsidian."
+      ],
+      "bestFor": [
+        "Automating structured study notes, knowledge-base organization, and Obsidian vault maintenance."
+      ],
+      "watchOutFor": [
+        "Keep agent edits scoped to intended vault folders and back up your vault with git before bulk note generation."
+      ]
+    },
+    "si": {
+      "tagline": "Markdown, Bases, සහ JSON Canvas files සඳහා නිල Obsidian agent skills එකතුව.",
+      "overview": "නිල Obsidian කණ්ඩායම විසින් ප්‍රකාශයට පත් කළ මෙම skill pack එක මඟින් Obsidian Flavored Markdown, Obsidian Bases, සහ JSON Canvas (.canvas) files නිවැරදිව භාවිත කිරීමට coding agents වලට උගන්වනවා.",
+      "verdictReason": "Obsidian vault notes, wikilinks, callouts, Bases, හෝ Canvas diagrams කියවන හෝ නිර්මාණය කරන ඕනෑම workflow එකක් සඳහා පිරිසිදු නිල skill pack එකක්.",
+      "capabilities": [
+        "Wikilinks, embeds, properties, සහ callouts ඇතුළු Obsidian Flavored Markdown සම්මුතීන් agents වලට උගන්වනවා.",
+        "Obsidian Bases (.base) සහ JSON Canvas (.canvas) files නිර්මාණය සහ edit කිරීමට සහාය දක්වනවා.",
+        "Obsidian විසින්ම නඩත්තු කරන CLI සහ open-format මඟපෙන්වීම් ඇතුළත්."
+      ],
+      "bestFor": [
+        "Structured study notes, knowledge-base organization, සහ Obsidian vault නඩත්තුව ස්වයංක්‍රීය කිරීමට සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Agent edits අදාළ vault folders වලට පමණක් සීමා කර, bulk note generation කිරීමට පෙර vault එක git මඟින් backup කරගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["git clone https://github.com/obsidianmd/obsidian-skills.git"],
+      "notes": {
+        "en": "Install into your agent skills directory when working with Obsidian vaults, Bases, or JSON Canvas.",
+        "si": "Obsidian vaults, Bases, හෝ JSON Canvas සමඟ වැඩ කරන විට ඔබේ agent skills directory එකට ස්ථාපනය කරන්න."
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "repoUrl": "https://github.com/firecrawl/firecrawl",
+  "sourceDiscovered": "https://github.com/firecrawl/firecrawl",
+  "stars": 216125,
+  "license": "AGPL-3.0",
+  "version": "latest",
+  "entryType": "tool",
+  "category": "web-research",
+  "platforms": ["cli", "web-library"],
+  "verdict": "skip",
+  "status": "archived",
+  "tags": ["scraping", "crawling", "markdown", "web-data", "agpl"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Heavyweight web crawling and scraping infrastructure turning websites into LLM-ready Markdown.",
+      "overview": "Firecrawl provides hosted APIs and a self-hosted crawling stack (Playwright/workers/queues) to scrape websites, crawl subpages, and convert HTML into clean Markdown or structured data for AI agents.",
+      "verdictReason": "Skip for local lightweight setups: self-hosting requires heavy container/queue infrastructure, while the hosted service requires paid API keys—lighter built-in web search and public CLI readers already cover most research needs.",
+      "capabilities": [
+        "Crawls entire domains and converts dynamic JS-rendered pages into clean Markdown.",
+        "Extracts structured JSON schemas from web pages via hosted or self-hosted endpoints."
+      ],
+      "bestFor": [
+        "Production RAG pipelines that need large-scale scheduled web crawling with dedicated infrastructure."
+      ],
+      "watchOutFor": [
+        "Self-hosting pulls in Redis, Playwright workers, and significant RAM/disk overhead.",
+        "AGPL-3.0 license requires careful review for commercial or hosted derivative services."
+      ]
+    },
+    "si": {
+      "tagline": "Websites, LLM-ready Markdown බවට පත් කරන විශාල web crawling සහ scraping infrastructure එකක්.",
+      "overview": "Firecrawl මගින් websites scrape කරන්න, subpages crawl කරන්න, සහ HTML පිරිසිදු Markdown හෝ structured data බවට හරවන්න hosted APIs සහ self-hosted crawling stack එකක් (Playwright/workers/queues) ලබා දෙනවා.",
+      "verdictReason": "Local lightweight setups සඳහා මඟ හරින්න: self-hosting සඳහා බර containers/queues අවශ්‍ය වෙන අතර hosted service එකට paid API keys අවශ්‍යයි—සැහැල්ලු web search සහ public CLI readers දැනටමත් බොහෝ අවශ්‍යතා ආවරණය කරනවා.",
+      "capabilities": [
+        "සම්පූර්ණ domains crawl කරලා dynamic JS-rendered pages පිරිසිදු Markdown බවට පත් කරනවා.",
+        "Hosted හෝ self-hosted endpoints හරහා web pages වලින් structured JSON extract කරනවා."
+      ],
+      "bestFor": [
+        "Dedicated infrastructure එක්ක large-scale web crawling අවශ්‍ය production RAG pipelines සඳහා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Self-hosting කිරීමේදී Redis, Playwright workers, සහ සැලකිය යුතු RAM/disk ප්‍රමාණයක් වැය වෙනවා.",
+        "AGPL-3.0 license එක commercial හෝ hosted derivative services සඳහා ප්‍රවේශමෙන් සලකා බැලිය යුතුයි."
+      ]
+    }
+  },
+  "install": []
+}

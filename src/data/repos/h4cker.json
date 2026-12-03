@@ -1,0 +1,55 @@
+{
+  "id": "h4cker",
+  "name": "h4cker",
+  "repoUrl": "https://github.com/The-Art-of-Hacking/h4cker",
+  "sourceDiscovered": "https://github.com/The-Art-of-Hacking/h4cker",
+  "stars": 30489,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "security-osint",
+  "platforms": ["web-library", "cli"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["cybersecurity", "ethical-hacking", "pentesting", "dfir", "ai-security", "red-team"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Curated cybersecurity, ethical hacking, DFIR, and AI security reference library by Omar Santos.",
+      "overview": "An extensive repository maintained by Omar Santos aggregating thousands of guides, tools, labs, and cheat sheets across ethical hacking, bug bounties, digital forensics and incident response (DFIR), exploit development, reverse engineering, and AI security.",
+      "verdictReason": "Valuable as an organized security study and red-team reference index. Use strictly for authorized testing, defensive hardening, and educational labs.",
+      "capabilities": [
+        "Covers penetration testing, web/API security, network defense, DFIR, reverse engineering, and AI/LLM security.",
+        "Links to hands-on training labs, Capture The Flag (CTF) resources, and methodology guides.",
+        "Includes curated tool lists and reference notes for vulnerability assessment and incident response."
+      ],
+      "bestFor": [
+        "Security learners, CTF participants, and developers hardening applications or studying threat models.",
+        "Quickly locating vetted tools and methodologies across offensive and defensive security domains."
+      ],
+      "watchOutFor": [
+        "Only run offensive security tools or techniques against systems you own or have explicit written authorization to test.",
+        "Because the repo aggregates thousands of external links, some third-party resources may become outdated over time."
+      ]
+    },
+    "si": {
+      "tagline": "Omar Santos විසින් පවත්වාගෙන යන cybersecurity, ethical hacking, DFIR සහ AI security reference පුස්තකාලය.",
+      "overview": "Ethical hacking, bug bounties, digital forensics and incident response (DFIR), exploit development, reverse engineering සහ AI security යන ක්ෂේත්‍රවල guides, tools, labs සහ cheat sheets දහස් ගණනක් එකතු කර ඇති පුළුල් repository එකක්.",
+      "verdictReason": "Security අධ්‍යයනය සහ red-team/defensive reference index එකක් ලෙස ඉතා ප්‍රයෝජනවත්. අවසර ලත් පරීක්ෂණ, defensive hardening සහ අධ්‍යාපනික labs සඳහා පමණක් භාවිත කරන්න.",
+      "capabilities": [
+        "Penetration testing, web/API security, network defense, DFIR, reverse engineering සහ AI/LLM security ආවරණය කරයි.",
+        "Hands-on training labs, Capture The Flag (CTF) සම්පත් සහ methodology guides වෙත යොමු කරයි.",
+        "Vulnerability assessment සහ incident response සඳහා තෝරාගත් tool lists සහ reference notes අඩංගු වේ."
+      ],
+      "bestFor": [
+        "Security ඉගෙන ගන්නන්ට, CTF තරඟකරුවන්ට සහ තමන්ගේ applications ආරක්ෂිත කරගැනීමට කැමති developers ලට.",
+        "Offensive සහ defensive security ක්ෂේත්‍රවල විශ්වාසදායක tools සහ ක්‍රමවේද ඉක්මනින් සොයා ගැනීමට."
+      ],
+      "watchOutFor": [
+        "Offensive security tools හෝ ක්‍රමවේද භාවිත කළ යුත්තේ ඔබට අයිති හෝ ලිඛිත අවසරය ඇති පද්ධති මත පමණි.",
+        "External links දහස් ගණනක් අඩංගු බැවින් සමහර third-party සම්පත් කාලයත් සමඟ පරණ විය හැක."
+      ]
+    }
+  },
+  "install": []
+}

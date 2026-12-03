@@ -1,0 +1,55 @@
+{
+  "id": "project-based-learning",
+  "name": "Project-Based Learning",
+  "repoUrl": "https://github.com/practical-tutorials/project-based-learning",
+  "sourceDiscovered": "https://github.com/practical-tutorials/project-based-learning",
+  "stars": 290964,
+  "license": "MIT",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["tutorials", "projects", "python", "cpp", "golang", "javascript", "rust"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Curated index of build-it-yourself programming tutorials organized by language.",
+      "overview": "A massive, language-organized directory of tutorials where learners build real systems from scratch—interpreters, compilers, databases, game engines, neural networks, and web servers—across C/C++, Python, Rust, Go, JavaScript, and more.",
+      "verdictReason": "Keep as a high-signal reference index when picking hands-on build-from-scratch projects to deepen systems or language skills.",
+      "capabilities": [
+        "Indexes hundreds of hands-on build-from-scratch tutorials across 20+ programming languages.",
+        "Covers systems programming, web scraping, bots, compilers, OS kernels, and ML projects.",
+        "Organized cleanly by language and project domain for fast browsing."
+      ],
+      "bestFor": [
+        "Developers learning a new language by building a non-trivial project from scratch.",
+        "Students looking for weekend or portfolio project ideas with step-by-step guides."
+      ],
+      "watchOutFor": [
+        "External tutorial links vary in age; check language/runtime versions before following older guides.",
+        "This is a curated link index rather than a self-contained codebase."
+      ]
+    },
+    "si": {
+      "tagline": "භාෂාව අනුව වර්ගීකරණය කළ build-it-yourself programming tutorials එකතුව.",
+      "overview": "C/C++, Python, Rust, Go, JavaScript ඇතුළු භාෂා ගණනාවකින් interpreters, compilers, databases, game engines, neural networks සහ web servers මුල සිටම ගොඩනඟන ආකාරය උගන්වන tutorials එකතුවක්.",
+      "verdictReason": "Systems හෝ programming language කුසලතා වැඩිදියුණු කර ගැනීමට ප්‍රායෝගික build-from-scratch projects තෝරා ගැනීමේදී ප්‍රධාන reference index එකක් ලෙස තබා ගන්න.",
+      "capabilities": [
+        "Programming languages 20+ ක් හරහා build-from-scratch tutorials සිය ගණනක් පෙළගස්වා ඇත.",
+        "Systems programming, web scraping, bots, compilers, OS kernels සහ ML projects ආවරණය කරයි.",
+        "පහසුවෙන් සොයා ගැනීමට හැකි වන පරිදි භාෂාව සහ ක්ෂේත්‍රය අනුව සංවිධානය කර ඇත."
+      ],
+      "bestFor": [
+        "මුල සිටම සැබෑ project එකක් ගොඩනඟමින් නව භාෂාවක් ඉගෙන ගන්නා developers ලට.",
+        "Step-by-step මඟපෙන්වීම් සමඟ portfolio project අදහස් සොයන සිසුන්ට."
+      ],
+      "watchOutFor": [
+        "බාහිර tutorial links වල පැරණි බව වෙනස් විය හැකි බැවින්, පැරණි guides අනුගමනය කිරීමට පෙර language/runtime versions පරීක්ෂා කරන්න.",
+        "මෙය ස්වාධීන codebase එකක් නොව curated link index එකකි."
+      ]
+    }
+  },
+  "install": []
+}

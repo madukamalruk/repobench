@@ -1,0 +1,60 @@
+{
+  "id": "chrome-devtools-mcp",
+  "name": "Chrome DevTools MCP",
+  "repoUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "sourceDiscovered": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "stars": 60344,
+  "license": "Apache-2.0",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "codex", "cursor", "windsurf"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["browser", "chrome-devtools", "debugging", "mcp", "performance", "a11y"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official Chrome DevTools MCP server giving coding agents direct browser inspection and debugging.",
+      "overview": "Built by the ChromeDevTools team, this MCP server exposes live browser inspection—console logs, network requests, DOM snapshots, performance traces (LCP/CWV), cookie checks, and memory heap diagnostics—directly to AI coding agents.",
+      "verdictReason": "A core frontend debugging essential. Instead of guessing why a page is slow or failing a network call, the agent can inspect real DevTools telemetry and verify fixes live.",
+      "capabilities": [
+        "Inspect console errors, network requests, cookies, and live DOM state.",
+        "Capture performance traces, analyze Core Web Vitals (LCP), and debug memory leaks."
+      ],
+      "bestFor": [
+        "Frontend debugging, performance auditing, accessibility checks, and verifying live web UI behavior."
+      ],
+      "watchOutFor": [
+        "Requires a local Chrome/Chromium instance with remote debugging enabled or managed by the MCP.",
+        "Keep browser sessions isolated from personal logged-in profiles when testing untrusted pages."
+      ]
+    },
+    "si": {
+      "tagline": "Coding agents වලට සෘජුවම browser inspection සහ debugging කරන්න ඉඩ දෙන නිල Chrome DevTools MCP server එක.",
+      "overview": "ChromeDevTools කණ්ඩායම විසින් හදපු මේ MCP server එකෙන් console logs, network requests, DOM snapshots, performance traces (LCP/CWV), cookies සහ memory diagnostics සෘජුවම AI coding agents වලට ලබා දෙනවා.",
+      "verdictReason": "Frontend debugging වලට අත්‍යවශ්‍ය මූලික මෙවලමක්. Page එකක් slow වෙන්නේ ඇයි හෝ network request එකක් fail වෙන්නේ ඇයි කියලා අනුමාන කරනවා වෙනුවට, ඇත්ත DevTools data බලලාම fix කරන්න පුළුවන්.",
+      "capabilities": [
+        "Console errors, network requests, cookies සහ live DOM state එක පරීක්ෂා කරන්න පුළුවන්.",
+        "Performance traces අරගෙන Core Web Vitals (LCP) analyze කරන්න සහ memory leaks debug කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Frontend debugging, performance auditing, accessibility checks සහ live web UI verify කිරීම සඳහා."
+      ],
+      "watchOutFor": [
+        "Local Chrome/Chromium instance එකක් remote debugging සමඟ හෝ MCP මඟින් manage වෙන්න අවශ්‍යයි.",
+        "Untrusted pages test කරද්දී ඔබේ පුද්ගලික logged-in Chrome profile එකෙන් වෙන්ව browser session එක තියාගන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["npx -y chrome-devtools-mcp@latest"],
+      "notes": {
+        "en": "Configure chrome-devtools-mcp in your MCP server list; ensure Chrome is installed locally.",
+        "si": "ඔබේ MCP server list එකේ chrome-devtools-mcp configure කරන්න; Chrome local machine එකේ install කර තිබිය යුතුයි."
+      }
+    }
+  ]
+}

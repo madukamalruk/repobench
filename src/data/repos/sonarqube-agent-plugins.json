@@ -1,0 +1,60 @@
+{
+  "id": "sonarqube-agent-plugins",
+  "name": "SonarQube Agent Plugins",
+  "repoUrl": "https://github.com/SonarSource/sonarqube-agent-plugins",
+  "sourceDiscovered": "https://github.com/SonarSource/sonarqube-agent-plugins",
+  "stars": 119,
+  "license": "NOASSERTION",
+  "version": "latest",
+  "entryType": "skill",
+  "category": "security-osint",
+  "platforms": ["antigravity", "claude-code", "cursor"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["sonarqube", "sast", "static-analysis", "code-quality", "security"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official SonarSource plugins enabling AI agents to run SAST and quality-gate checks.",
+      "overview": "Provides AI coding agents with SonarQube / SonarCloud integration so they can inspect static application security testing (SAST) issues, code smells, and quality-gate statuses directly.",
+      "verdictReason": "Enable on demand when working in repositories connected to SonarCloud or a local SonarQube instance. Unnecessary overhead when no SonarQube server is active.",
+      "capabilities": [
+        "Query SonarQube / SonarCloud quality gates, vulnerabilities, and reliability issues.",
+        "Guide remediation of SAST findings and maintainability hotspots."
+      ],
+      "bestFor": [
+        "Teams and repositories enforcing SonarQube or SonarCloud quality gates."
+      ],
+      "watchOutFor": [
+        "Requires an active SonarQube server or authenticated SonarCloud project.",
+        "Store Sonar tokens in environment variables, never in repository files."
+      ]
+    },
+    "si": {
+      "tagline": "AI agents වලට SAST සහ quality-gate checks ධාවනය කරන්න ඉඩ දෙන නිල SonarSource plugins.",
+      "overview": "AI coding agents වලට SonarQube හෝ SonarCloud සමඟ සම්බන්ධ වී static application security testing (SAST) ගැටලු, code smells සහ quality-gate තත්ත්වයන් සෘජුවම පරීක්ෂා කරන්න මේකෙන් පහසුකම් සලසනවා.",
+      "verdictReason": "SonarCloud හෝ local SonarQube server එකක් සක්‍රියව තියෙන repositories වලදී විතරක් on-demand enable කරන්න. නැත්නම් අනවශ්‍ය බරක් වෙනවා.",
+      "capabilities": [
+        "SonarQube / SonarCloud quality gates, vulnerabilities සහ reliability issues query කරන්න.",
+        "SAST findings සහ maintainability ගැටලු නිවැරදි කරන්න මඟ පෙන්වන්න."
+      ],
+      "bestFor": [
+        "SonarQube හෝ SonarCloud quality gates භාවිත කරන teams සහ repositories."
+      ],
+      "watchOutFor": [
+        "සක්‍රිය SonarQube server එකක් හෝ authenticated SonarCloud project එකක් අවශ්‍යයි.",
+        "Sonar tokens environment variables වල තියාගන්න; repository files වල දාන්න එපා."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "claude-code",
+      "commands": ["claude plugin install sonarqube"],
+      "notes": {
+        "en": "Enable only when a SonarQube instance or SonarCloud project is configured.",
+        "si": "SonarQube instance එකක් හෝ SonarCloud project එකක් configure කරලා තියෙන වෙලාවට විතරක් enable කරන්න."
+      }
+    }
+  ]
+}

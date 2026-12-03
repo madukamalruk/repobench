@@ -1,0 +1,60 @@
+{
+  "id": "matlab-mcp-server",
+  "name": "MATLAB MCP Server",
+  "repoUrl": "https://github.com/matlab/matlab-mcp-server",
+  "sourceDiscovered": "https://github.com/matlab/matlab-mcp-server",
+  "stars": 1911,
+  "license": "NOASSERTION",
+  "version": "latest",
+  "entryType": "mcp",
+  "category": "developer-tooling",
+  "platforms": ["antigravity", "claude-code", "cursor", "cli"],
+  "verdict": "install",
+  "status": "active",
+  "tags": ["matlab", "mathworks", "mcp", "simulation", "engineering", "testing"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Official MathWorks MCP server for running and testing MATLAB code from AI agents.",
+      "overview": "MATLAB MCP Server (`matlab/matlab-mcp-server`) is the official MathWorks Model Context Protocol server enabling coding agents to evaluate MATLAB expressions, run `.m` scripts and test suites, check code quality, and inspect available toolboxes.",
+      "verdictReason": "Official MathWorks-backed integration that lets agents run real MATLAB execution and unit tests instead of guessing numerical or Simulink/DSP behavior.",
+      "capabilities": [
+        "Evaluate MATLAB expressions, execute `.m` files, and run MATLAB test files with structured output.",
+        "Run static code checks (`checkcode`) and detect installed MATLAB toolboxes."
+      ],
+      "bestFor": [
+        "Control systems, DSP, power systems, and academic engineering workflows using licensed local MATLAB installations."
+      ],
+      "watchOutFor": [
+        "Requires a licensed local MATLAB installation on the host machine.",
+        "Review MathWorks' custom repository license terms (`NOASSERTION` on GitHub) before redistributing."
+      ]
+    },
+    "si": {
+      "tagline": "AI agents වලින් MATLAB code run සහ test කරන්න MathWorks වෙතින් දෙන නිල MCP server එක.",
+      "overview": "MATLAB MCP Server (`matlab/matlab-mcp-server`) කියන්නේ MathWorks සමාගමේ නිල Model Context Protocol server එකයි. Coding agents වලට MATLAB expressions evaluate කරන්න, `.m` scripts සහ test suites run කරන්න, code check කරන්න, සහ toolboxes හඳුනාගන්න මෙය ඉඩ දෙනවා.",
+      "verdictReason": "Numerical හෝ control/DSP ප්‍රතිඵල අනුමාන කරනවා වෙනුවට සැබෑ MATLAB execution සහ unit tests run කරන්න පුළුවන් නිල MathWorks integration එකක්.",
+      "capabilities": [
+        "MATLAB expressions evaluate කරන්න, `.m` files execute කරන්න, සහ MATLAB test files run කරන්න පුළුවන්.",
+        "Static code checks (`checkcode`) සහ install කරලා තියෙන MATLAB toolboxes detect කරන්න පුළුවන්."
+      ],
+      "bestFor": [
+        "Licensed local MATLAB installation එකක් භාවිත කරන control systems, DSP, power systems, සහ academic engineering workflows සඳහා ඉතා සුදුසුයි."
+      ],
+      "watchOutFor": [
+        "Host machine එකේ licensed local MATLAB installation එකක් තිබීම අනිවාර්යයි.",
+        "Redistribute කරන්න කලින් MathWorks repository එකේ custom license terms (`NOASSERTION`) පරීක්ෂා කරන්න."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/matlab/matlab-mcp-server.git"],
+      "notes": {
+        "en": "Follow the official setup instructions in the MathWorks repository to point the MCP server to your local MATLAB executable.",
+        "si": "MathWorks repository එකේ නිල setup instructions අනුගමනය කරලා ඔබේ local MATLAB executable එකට MCP server එක connect කරන්න."
+      }
+    }
+  ]
+}

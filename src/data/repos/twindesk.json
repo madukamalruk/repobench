@@ -1,0 +1,60 @@
+{
+  "id": "twindesk",
+  "name": "TwinDesk",
+  "repoUrl": "https://github.com/InukaAsith/TwinDesk",
+  "sourceDiscovered": "https://github.com/InukaAsith/TwinDesk",
+  "stars": 5377,
+  "license": "GPL-3.0",
+  "version": "latest",
+  "entryType": "tool",
+  "category": "productivity",
+  "platforms": ["cli"],
+  "verdict": "conditional",
+  "status": "saved",
+  "tags": ["cross-device", "kvm", "file-sharing", "clipboard", "screen-sharing", "electron"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Open-source, cloud-free cross-device workspace sharing screens, clipboard, files, and input.",
+      "overview": "TwinDesk connects computers and phones (Windows, macOS, Linux, Android, iOS) without cloud accounts, enabling shared mouse/keyboard (KVM), clipboard sync, file transfer, screen sharing, and phone notifications/calls.",
+      "verdictReason": "Promising local-first alternative to Phone Link and KDE Connect for multi-device setups (laptop + phone + tablet), but review release binaries, permissions, and firewall behavior before trusting it on primary machines.",
+      "capabilities": [
+        "Shares mouse, keyboard, clipboard, and files across desktop and mobile devices without cloud accounts.",
+        "Supports screen sharing and phone notifications/calls bridging across Windows, Linux, macOS, Android, and iOS."
+      ],
+      "bestFor": [
+        "Developers working across a Windows/Linux laptop, Android phone, and tablet who want local-only continuity."
+      ],
+      "watchOutFor": [
+        "Grants broad input/clipboard/screen permissions across devices; audit network encryption and pairing security first.",
+        "Electron-based desktop app may consume noticeable idle memory compared to lighter native tools like KDE Connect."
+      ]
+    },
+    "si": {
+      "tagline": "Cloud හෝ account නැතුව devices අතර screens, clipboard, files, සහ input share කරන open-source tool එකක්.",
+      "overview": "TwinDesk මගින් Windows, macOS, Linux, Android, සහ iOS උපාංග cloud accounts නැතුව සම්බන්ධ කරලා shared mouse/keyboard (KVM), clipboard sync, file transfer, screen sharing, සහ notifications පහසුකම් ලබා දෙනවා.",
+      "verdictReason": "Laptop, phone, සහ tablet එකට භාවිත කරන අයට Phone Link හෝ KDE Connect වෙනුවට හොඳ local-first විකල්පයක්; නමුත් ප්‍රධාන උපාංගවල භාවිත කරන්න කලින් release binaries, permissions, සහ pairing security පරීක්ෂා කරන්න.",
+      "capabilities": [
+        "Cloud accounts නැතුව desktop සහ mobile devices අතර mouse, keyboard, clipboard, සහ files share කරනවා.",
+        "Windows, Linux, macOS, Android, සහ iOS අතර screen sharing සහ phone notifications/calls සම්බන්ධ කරනවා."
+      ],
+      "bestFor": [
+        "Windows/Linux laptop එකක් එක්ක Android phone සහ tablet එකට local-only continuity හොයන developers සඳහා ගැළපෙනවා."
+      ],
+      "watchOutFor": [
+        "Devices අතර input, clipboard, සහ screen permissions ලබා දෙන නිසා network encryption සහ pairing security මුලින් පරීක්ෂා කරන්න.",
+        "Electron-based desktop app එකක් නිසා KDE Connect වැනි native tools වලට වඩා වැඩි idle RAM ප්‍රමාණයක් වැය වෙන්න පුළුවන්."
+      ]
+    }
+  },
+  "install": [
+    {
+      "platform": "cli",
+      "commands": ["git clone https://github.com/InukaAsith/TwinDesk.git"],
+      "notes": {
+        "en": "Check the official GitHub Releases page for signed installers or inspect and build from source before pairing devices.",
+        "si": "Devices pair කරන්න කලින් නිල GitHub Releases පිටුවෙන් installers පරීක්ෂා කරන්න හෝ source code එක audit කර build කරගන්න."
+      }
+    }
+  ]
+}

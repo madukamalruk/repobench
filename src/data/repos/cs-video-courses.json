@@ -1,0 +1,55 @@
+{
+  "id": "cs-video-courses",
+  "name": "CS Video Courses",
+  "repoUrl": "https://github.com/Developer-Y/cs-video-courses",
+  "sourceDiscovered": "https://github.com/Developer-Y/cs-video-courses",
+  "stars": 85117,
+  "license": "Unknown",
+  "version": "rolling",
+  "entryType": "repo",
+  "category": "developer-tooling",
+  "platforms": ["web-library"],
+  "verdict": "reference",
+  "status": "saved",
+  "tags": ["computer-science", "video-courses", "algorithms", "systems", "machine-learning", "robotics"],
+  "addedAt": "2026-12-04",
+  "bilingual": {
+    "en": {
+      "tagline": "Comprehensive directory of free university computer science courses with video lectures.",
+      "overview": "A well-structured index of university-level computer science video lecture series (MIT, Stanford, CMU, Berkeley, etc.) covering algorithms, systems, computer architecture, embedded systems, robotics, ML, and security.",
+      "verdictReason": "High-value academic reference for supplementing university coursework or deep-diving into foundational CS and engineering topics.",
+      "capabilities": [
+        "Organizes full university lecture series by topic, from Intro to CS and Algorithms to Distributed Systems and Quantum Computing.",
+        "Includes courses on Embedded Systems, Robotics, Computer Vision, and Security.",
+        "Provides direct links to official course pages, YouTube playlists, and lecture notes where available."
+      ],
+      "bestFor": [
+        "Engineering and CS undergraduates reinforcing core theory with top university lectures.",
+        "Self-learners looking for rigorous, semester-length academic courses."
+      ],
+      "watchOutFor": [
+        "License is unspecified for the repo metadata; individual courses retain their respective university terms.",
+        "Some older YouTube playlists or university course portals may occasionally go offline."
+      ]
+    },
+    "si": {
+      "tagline": "නොමිලේ නැරඹිය හැකි විශ්වවිද්‍යාල computer science වීඩියෝ දේශන මාලා එකතුව.",
+      "overview": "MIT, Stanford, CMU, Berkeley වැනි විශ්වවිද්‍යාලවල algorithms, systems, computer architecture, embedded systems, robotics, ML සහ security පිළිබඳ වීඩියෝ දේශන මාලා පෙළගස්වා ඇති නාමාවලියකි.",
+      "verdictReason": "විශ්වවිද්‍යාල අධ්‍යයන කටයුතු ශක්තිමත් කර ගැනීමට සහ මූලික CS/engineering විෂයයන් ගැඹුරින් ඉගෙන ගැනීමට ඉතා වටිනා academic reference එකකි.",
+      "capabilities": [
+        "Intro to CS සහ Algorithms සිට Distributed Systems සහ Quantum Computing දක්වා මාතෘකා අනුව දේශන මාලා සංවිධානය කරයි.",
+        "Embedded Systems, Robotics, Computer Vision සහ Security පිළිබඳ පාඨමාලා ඇතුළත් වේ.",
+        "නිල course pages, YouTube playlists සහ lecture notes වෙත සෘජු links ලබා දෙයි."
+      ],
+      "bestFor": [
+        "ප්‍රමුඛ විශ්වවිද්‍යාල දේශන ඇසුරෙන් මූලික සිද්ධාන්ත ශක්තිමත් කරගන්නා engineering සහ CS සිසුන්ට.",
+        "විධිමත්, semester-length academic පාඨමාලා සොයන self-learners ලට."
+      ],
+      "watchOutFor": [
+        "Repo එකේ license එක සඳහන් කර නොමැති අතර, එක් එක් පාඨමාලාව අදාළ විශ්වවිද්‍යාලයේ නියමයන්ට යටත් වේ.",
+        "සමහර පැරණි YouTube playlists හෝ course portals කාලයත් සමඟ අක්‍රිය වී තිබිය හැක."
+      ]
+    }
+  },
+  "install": []
+}
