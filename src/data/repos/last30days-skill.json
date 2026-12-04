@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cli"],
   "verdict": "conditional",
   "status": "active",
+  "domain": "research",
   "tags": ["research", "trends", "hacker-news", "reddit", "github", "youtube", "keyless"],
   "addedAt": "2026-12-04",
   "bilingual": {

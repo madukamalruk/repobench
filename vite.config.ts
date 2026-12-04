@@ -2,7 +2,7 @@ import { readdir, readFile } from 'node:fs/promises'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
-import { parseRepoEntry } from './src/data/schema'
+import { parseRepoEntry, validateCatalogLinks, type RepoEntry } from './src/data/schema'
 
 function validateCatalog(): Plugin {
   return {
@@ -13,6 +13,7 @@ function validateCatalog(): Plugin {
       const files = (await readdir(directory, { withFileTypes: true }))
         .filter((file) => file.isFile() && file.name.endsWith('.json'))
 
+      const entries: RepoEntry[] = []
       for (const { name } of files) {
         const path = `src/data/repos/${name}`
         const source = await readFile(new URL(name, directory), 'utf8')
@@ -24,8 +25,9 @@ function validateCatalog(): Plugin {
           throw new Error(`Invalid JSON in ${path}: ${String(error)}`, { cause: error })
         }
 
-        parseRepoEntry(path, data)
+        entries.push(parseRepoEntry(path, data))
       }
+      validateCatalogLinks(entries)
     },
   }
 }

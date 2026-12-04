@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor"],
   "verdict": "conditional",
   "status": "active",
+  "domain": "ui-design",
   "tags": ["svg", "isometric", "visualization", "webgl", "technical-diagrams"],
   "addedAt": "2026-12-04",
   "bilingual": {

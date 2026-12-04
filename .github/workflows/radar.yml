@@ -1,0 +1,43 @@
+name: Radar (trending candidates)
+
+# Weekly scan for new agent-tooling repos. Output is an Actions artifact for a human to review.
+# It never commits, pushes, opens pull requests or touches the published site.
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radar
+  cancel-in-progress: true
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Find candidates
+        run: node scripts/radar.ts radar-out/trending-candidates.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload candidates
+        uses: actions/upload-artifact@v4
+        with:
+          name: trending-candidates
+          path: radar-out/trending-candidates.json
+          retention-days: 30

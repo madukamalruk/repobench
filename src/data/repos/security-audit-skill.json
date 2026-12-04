@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor"],
   "verdict": "install",
   "status": "active",
+  "domain": "security",
   "tags": ["security", "audit", "vulnerability-research", "cloudflare", "trust-boundaries"],
   "addedAt": "2026-12-04",
   "bilingual": {

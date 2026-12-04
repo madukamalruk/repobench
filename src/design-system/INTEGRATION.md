@@ -1,163 +1,59 @@
-# RepoBench design system
+# RepoBench design system: Bench
 
-## Install and preview
+Bench is a quiet, data-first system: hairline borders instead of shadows, one cobalt accent, system fonts, and verdicts that use shape as well as colour.
 
-Copy this directory into `src/design-system/` and copy `public/favicon.svg` into your Vite app's `public/` directory. React and Tailwind CSS v4 provide the existing runtime and build tooling. The design system adds no packages or network-loaded assets.
+## Files
 
-Use this order at the top of `src/index.css`. Import `index.css` once from `src/main.tsx`.
+| File | Holds |
+| --- | --- |
+| `tokens.css` | Colour, radius, spacing, type and motion tokens for light (`:root`) and dark (`:root[data-theme="dark"]`), plus `:lang(si)` type rules |
+| `bench.css` | Every component style, the responsive rules, forced-colours support and all motion |
+| `BrandAssets.tsx` | `RepoBenchLogo` and the `RepoBenchIcon` set |
+
+`src/index.css` imports them in this order and is imported once from `src/main.tsx`:
 
 ```css
 @import "tailwindcss";
 @import "./design-system/tokens.css";
-@import "./design-system/backgrounds.css";
-@import "./design-system/components.css";
-@import "./design-system/animations.css";
-
-body {
-  background: var(--rb-bg-canvas);
-  color: var(--rb-text-primary);
-  font-family: var(--rb-font-body);
-  line-height: var(--rb-leading-body);
-}
-
-:where([lang]) { font-family: var(--rb-font-body); }
-:where(code, pre, kbd, samp) { font-family: var(--rb-font-mono); }
-:focus-visible { outline: 2px solid var(--rb-border-focus); outline-offset: 3px; }
+@import "./design-system/bench.css";
 ```
 
-Add the favicon inside the document head. Vite resolves `%BASE_URL%` for local development and the `/repobench/` GitHub Pages deployment. The favicon follows the browser's color scheme.
+No fonts, images or scripts load from the network, so the strict CSP in `index.html` (`style-src 'self'`) stays as it is. Bar widths are set through React's `style` prop, which writes through the CSSOM and is allowed by that CSP.
 
-```html
-<link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
-```
+## Tokens
 
-Run `npm run dev` to see the design system in the live catalog. Use `npm run build` to produce the static site.
+| Role | Light | Dark |
+| --- | --- | --- |
+| Canvas / surface / elevated | `#F7F7F5` / `#FFFFFF` / `#F1F1EE` | `#0B0B0C` / `#121214` / `#19191C` |
+| Border subtle / strong | `#E3E3DE` / `#8A8A83` | `#26262A` / `#6C6C75` |
+| Text 1 / 2 / 3 | `#141412` / `#4A4A45` / `#63635C` | `#EDEDEE` / `#B6B6BC` / `#8F8F97` |
+| Accent / accent soft | `#2457C5` / `#EAF0FC` | `#7AA2FF` / `#172036` |
 
-## Theme and type
+Radii are 5, 8, 12 and 999 px. The only shadow is `--rb-shadow-overlay`, used by overlays (drawer, palette, compare tray).
 
-Set `data-theme` on `<html>`. RepoBench's `ThemeToggle` reads the system preference and persists a manual choice in `localStorage`.
+## Verdicts
 
-```ts
-export function applyTheme(theme: 'light' | 'dark') {
-  document.documentElement.dataset.theme = theme
-}
-```
+Put `data-verdict="install" | "conditional" | "reference" | "skip"` on an element and use `--verdict-bg`, `--verdict-border` and `--verdict-text` inside it. `VerdictGlyph` draws the shape: install is filled, conditional is half, reference is a ring, skip is a cross. `FitMarks` shows AG / CC / CX, filled when the entry lists that platform.
 
-Set `document.documentElement.lang` to `'en'` or `'si'` when the language changes. Use `lang="en"` on English-only fragments in Sinhala mode. `:lang(si)` applies the Sinhala-first fallback stack, looser tracking, and taller line heights. On an offline device, Sinhala text uses the installed fonts and the browser's script fallback. Give labels room to wrap and use `min-height` on controls with bilingual text.
+## Type
 
-| Use | Tokens and classes |
-| --- | --- |
-| Canvas, card, raised control, translucent header | `bg-rb-canvas`, `bg-rb-surface`, `bg-rb-elevated`, `bg-rb-glass` |
-| Dividers and borders | `border-rb-line`, `--rb-border-strong`, `--rb-border-focus` |
-| Body, quiet copy, code | `font-rb-body`, `text-rb-secondary`, `text-rb-muted`, `font-rb-mono` |
-| Section and display type | `--rb-text-section`, `--rb-text-hero`, `--rb-leading-heading` |
-| Verdict | Add `data-verdict="install"`, `"conditional"`, `"skip"`, or `"reference"`. Use `--rb-verdict-bg`, `--rb-verdict-border`, and `--rb-verdict-text` on that element or its children. |
+System sans for text and system mono for identifiers, counts and slugs. Sinhala text uses 15 px with a 1.8 line height, no letter-spacing and no uppercase. Keep technical terms in English inside Sinhala strings.
 
-## Component recipes
+## Targets and focus
 
-### Header and hero
+Controls are 40 px tall on desktop and 44 px on coarse pointers; pills are 32 px (40 px on touch, 44 px on small screens). Focus is a 2 px accent ring with a 2 px offset.
 
-```tsx
-import { RepoBenchLogo } from '../design-system/BrandAssets'
-import { EditorialHero } from '../design-system/EditorialHero'
+## Motion
 
-export function CatalogMasthead() {
-  return (
-    <>
-      <header className="site-header" id="top">
-        <div className="page-width header-inner">
-          <a className="brand" href="#top"><RepoBenchLogo variant="full" size={30} /></a>
-          <nav className="header-nav"><a href="#catalog-heading">Catalog</a></nav>
-        </div>
-      </header>
-      <main className="page-width catalog-main">
-        <EditorialHero
-          eyebrow="The open-source field guide"
-          title="Find the tools"
-          emphasis="worth running."
-          description="A bilingual guide to AI repositories, agent skills, MCP servers, and personas."
-          action="Explore the catalog"
-          href="#catalog-heading"
-        />
-        <section className="catalog" aria-labelledby="catalog-heading">
-          <h2 id="catalog-heading" tabIndex={-1}>Catalog</h2>
-        </section>
-      </main>
-    </>
-  )
-}
-```
+All motion is native CSS and sits inside `@media (prefers-reduced-motion: no-preference)`:
 
-Use `variant="mark"` for a logo without the wordmark. `RepoBenchIcon` provides the matching control and catalog icons. `EditorialHero` includes the wallpaper and SVG artwork. To build your own composition, place `.rb-bg-grid` and `.rb-bg-spotlight` on separate decorative layers and apply `.rb-bg-noise` to the parent. The grid and spotlight are both `background-image` utilities.
+- Dialogs enter with `@starting-style` and leave with an `rb-out-*` animation that `Modal` waits for before closing. With reduced motion there is no animation, so it closes at once.
+- Tab, view and sort changes run inside `document.startViewTransition` (see `useAppState`), with `main` named `rb-content`.
+- The header hairline fades in with a scroll-driven animation where `animation-timeline` is supported.
+- Coverage bars, the compare tray and disclosure panels use `@starting-style` entries.
 
-### FilterBar and RepoCard
+No JavaScript animation library is used.
 
-Use `aria-pressed` for quick filters and share the value with the associated select. Use `.rb-card-enter` and `.rb-card-interactive` on the card and retain the native button for keyboard interaction. In RepoBench, the existing `useRepoFilters` hook drives both controls and preserves query-string deep links.
+## Small screens
 
-```tsx
-export function InstallQuickFilter({ active, toggle }: { active: boolean; toggle: () => void }) {
-  return (
-    <button className="rb-story-pill" type="button" data-verdict="install" aria-pressed={active} onClick={toggle}>
-      <span className="verdict-dot" aria-hidden="true" /> Install
-    </button>
-  )
-}
-
-export function CatalogCard({ name, tagline, open }: { name: string; tagline: string; open: () => void }) {
-  return (
-    <article className="repo-card rb-card-enter rb-card-interactive">
-      <h3><button className="card-button" type="button" aria-haspopup="dialog" onClick={open}>{name}</button></h3>
-      <p className="card-tagline">{tagline}</p>
-    </article>
-  )
-}
-```
-
-The first eight `.repo-card` siblings get a capped stagger. For another group, set `--rb-stagger-index` in CSS on the relevant children. Add `.rb-copy-pop` to the confirmation label only after copying succeeds. Give that label a new React key on each successful copy to replay it while keeping focus on the button.
-
-### RepoDetailModal
-
-RepoBench uses both motion classes on its shared native dialog. `showModal()` places it in the top layer and makes the page underneath inert. The modal wrapper restores focus on close. The CSS uses a centered panel above `36rem` and a bottom sheet at smaller sizes.
-
-```tsx
-import { useEffect, useId, useRef, type ReactNode } from 'react'
-
-export function RepositoryDialog({ title, children, onDismiss }: {
-  title: string
-  children: ReactNode
-  onDismiss: () => void
-}) {
-  const dialog = useRef<HTMLDialogElement>(null)
-  const heading = useRef<HTMLHeadingElement>(null)
-  const titleId = useId()
-
-  useEffect(() => {
-    const element = dialog.current!
-    const opener = document.activeElement
-    element.showModal()
-    heading.current?.focus()
-    return () => {
-      element.close()
-      if (opener instanceof HTMLElement && opener.isConnected) opener.focus()
-    }
-  }, [])
-
-  return (
-    <dialog
-      ref={dialog}
-      className="repo-dialog rb-modal-backdrop rb-modal-panel"
-      aria-labelledby={titleId}
-      onCancel={(event) => { event.preventDefault(); onDismiss() }}
-      onClick={(event) => { if (event.target === event.currentTarget) onDismiss() }}
-    >
-      <div className="dialog-content">
-        <div className="dialog-controls"><button className="secondary-button" type="button" onClick={onDismiss}>Close</button></div>
-        <h2 className="dialog-title" id={titleId} ref={heading} tabIndex={-1}>{title}</h2>
-        {children}
-      </div>
-    </dialog>
-  )
-}
-```
-
-Mount the dialog when selected and unmount it in `onDismiss`. Motion uses opacity and transforms, and `prefers-reduced-motion: reduce` disables both entry and exit effects. The production CSP permits the compiled CSS and SVG favicon via `'self'` and the embedded grain via `img-src 'self' data:`. The bundled catalog and design render from a local copy of the build without an internet connection.
+Under 720 px the detail drawer becomes a bottom sheet, filter pills become one horizontally scrolling strip, and the Library matrix hides the stars and description columns (the drawer carries them).

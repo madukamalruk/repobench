@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor", "windsurf"],
   "verdict": "install",
   "status": "active",
+  "domain": "platform-media",
   "tags": ["browser", "chrome-devtools", "debugging", "mcp", "performance", "a11y"],
   "addedAt": "2026-12-04",
   "bilingual": {

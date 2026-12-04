@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "cursor", "cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "platform-media",
   "tags": ["blender", "3d", "mcp", "python", "rendering", "assets"],
   "addedAt": "2026-12-04",
   "bilingual": {

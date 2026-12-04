@@ -10,6 +10,18 @@
 
 All 5 slices are complete and verified. `.agents/skills/analyze-and-add-repo/SKILL.md` is placed in the workspace skills directory.
 
+## Bench redesign (branch `feat/bench-redesign`)
+
+- [x] Schema: `domain`, `overlapsWith` and bilingual `overlap`, with cross-entry link validation in tests and the build
+- [x] Library: Matrix, Buckets and Cards views, multi-select pills, sort, compare tray
+- [x] Detail drawer (J/K stepping, overlaps, add to compare), Compare page, command palette
+- [x] My Setup home: platform coverage, domain coverage map, overlap watch, conditional and ready-to-adopt panels
+- [x] Bench tokens and stylesheet, mobile bottom sheet, native motion behind `prefers-reduced-motion`
+- [x] Radar: `scripts/radar.ts` and a weekly workflow that uploads an artifact only
+- [ ] Owner review of the overlap backfill (three pairs) before merge
+
+Decisions are recorded in [`decisions.md`](decisions.md).
+
 ## Slice 1 — Repo, Safety & Tooling Setup
 - **Goal:** Initialize git, security/privacy `.gitignore`, Vite + React + TypeScript + Tailwind CSS v4 + Vitest + Zod, and verify a passing smoke test + build.
 - **Files:** `.gitignore`, `.env.example`, `package.json`, `vite.config.ts`, `tsconfig.json`, `index.html`, `src/main.tsx`, `src/App.tsx`, `src/index.css`, `src/__tests__/smoke.test.ts`

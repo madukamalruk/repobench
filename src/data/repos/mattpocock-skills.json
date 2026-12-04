@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor"],
   "verdict": "reference",
   "status": "saved",
+  "overlapsWith": [{"id": "superpowers", "kind": "partial"}],
   "tags": ["agent-skills", "engineering-workflows", "grilling", "architecture", "prd", "tdd"],
   "addedAt": "2026-12-04",
   "bilingual": {
@@ -18,6 +19,7 @@
       "tagline": "Battle-tested engineering skills curated from Matt Pocock's personal .agents setup.",
       "overview": "A widely adopted collection of practical coding-agent skills—including deep-module codebase design, architecture improvement, grilling through design decisions, PRD/planning workflows, and interface design.",
       "verdictReason": "Saved as a top-tier reference collection. Cherry-pick individual skills you need rather than installing every workflow wholesale to avoid overlapping triggers.",
+      "overlap": "Some workflows (planning, TDD, debugging) overlap with superpowers. Cherry-pick single skills instead of installing both packs wholesale, or their triggers collide.",
       "capabilities": [
         "Covers architectural grilling, deep-module design, API/interface design, and PRD-to-plan workflows.",
         "Demonstrates concise, high-signal skill authoring patterns for real software engineering.",
@@ -35,6 +37,7 @@
       "tagline": "Matt Pocock ගේ පෞද්ගලික .agents setup එකෙන් ලබාගත් ප්‍රායෝගික engineering skills එකතුවක්.",
       "overview": "Deep-module codebase design, architecture improvement, design decisions පරීක්ෂා කිරීමේ grilling, PRD/planning workflows, සහ interface design ඇතුළු ප්‍රායෝගික coding-agent skills එකතුවකි.",
       "verdictReason": "ඉහළ මට්ටමේ reference collection එකක් ලෙස සුරැකි. Triggers overlap වීම වැළැක්වීමට සියලුම skills එකවර ස්ථාපනය නොකර අවශ්‍ය skills පමණක් තෝරාගෙන භාවිත කරන්න.",
+      "overlap": "Planning, TDD, debugging වගේ workflows සමහරක් superpowers එක්ක overlap වෙනවා. Packs දෙකම මුළුමනින්ම දාන්නේ නැතුව ඕන skills ටික විතරක් cherry-pick කරන්න, නැත්නම් triggers clash වෙනවා.",
       "capabilities": [
         "Architectural grilling, deep-module design, API/interface design, සහ PRD-to-plan workflows ආවරණය කරනවා.",
         "සැබෑ software engineering සඳහා සංක්ෂිප්ත, high-signal skill authoring patterns පෙන්වා දෙනවා.",

@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "cursor"],
   "verdict": "install",
   "status": "active",
+  "domain": "hardware-ee",
   "tags": ["kicad", "pcb", "eda", "hardware", "mcp", "electronics"],
   "addedAt": "2026-12-04",
   "bilingual": {
