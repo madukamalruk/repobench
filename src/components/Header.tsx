@@ -48,7 +48,7 @@ export function Header({ state, onOpenPalette }: { state: AppState; onOpenPalett
   return (
     <header className="site-header" id="top">
       <div className="page-width header-inner">
-        <a className="brand" href="#top"><RepoBenchLogo size={26} variant="full" /></a>
+        <a className="brand" href="#top" aria-label="RepoBench"><RepoBenchLogo size={26} variant="full" /></a>
         <nav className="primary-nav" aria-label={labels.primaryNav}>
           <TabLink tab="setup" current={tab} onNavigate={setTab}>{labels.setup}</TabLink>
           <TabLink tab="library" current={tab} onNavigate={setTab}>
