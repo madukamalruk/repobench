@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "security",
   "tags": ["reverse-engineering", "decompilation", "firmware", "electron", "binaries", "mcp"],
   "addedAt": "2026-12-04",
   "bilingual": {

@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor"],
   "verdict": "install",
   "status": "active",
+  "domain": "agent-workflows",
   "tags": ["agent-skills", "sdlc", "tdd", "debugging", "subagents", "planning"],
   "addedAt": "2026-12-04",
   "bilingual": {

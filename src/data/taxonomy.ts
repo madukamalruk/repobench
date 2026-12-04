@@ -1,4 +1,4 @@
-import type { Category, EntryType, Platform, Status, Verdict } from './schema'
+import type { Category, Domain, EntryType, Platform, Status, Verdict } from './schema'
 
 type TaxonomyItem = {
   en: string
@@ -50,3 +50,12 @@ export const statuses = {
   saved: { en: 'Saved', si: 'සුරැකි', color: '#075985' },
   archived: { en: 'Archived', si: 'සංරක්ෂිත', color: '#475569' },
 } satisfies Record<Status, TaxonomyItem>
+
+export const domains = {
+  'agent-workflows': { en: 'Agent workflows', si: 'Agent workflows' },
+  'ui-design': { en: 'UI & design', si: 'UI සහ design' },
+  security: { en: 'Security & RE', si: 'Security සහ RE' },
+  'hardware-ee': { en: 'Hardware & EE', si: 'Hardware සහ EE' },
+  research: { en: 'Research', si: 'Research' },
+  'platform-media': { en: 'Platform & media', si: 'Platform සහ media' },
+} satisfies Record<Domain, Record<'en' | 'si', string>>

@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "cursor", "cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "hardware-ee",
   "tags": ["stm32", "embedded", "mcp", "firmware", "debugging"],
   "addedAt": "2026-12-04",
   "bilingual": {

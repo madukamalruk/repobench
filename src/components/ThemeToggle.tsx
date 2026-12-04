@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useState } from 'react'
-import type { Language } from '../strings'
+import { strings, type Language } from '../strings'
 import { RepoBenchIcon } from '../design-system/BrandAssets'
 
 type Theme = 'light' | 'dark'
@@ -22,7 +22,7 @@ export function ThemeToggle({ language }: { language: Language }) {
     return () => media?.removeEventListener('change', sync)
   }, [])
   useLayoutEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
-  return <button type="button" className="theme-switch" aria-label={language === 'en' ? 'Dark mode' : 'අඳුරු පෙනුම'} aria-pressed={theme === 'dark'} onClick={() => {
+  return <button type="button" className="icon-button bordered theme-switch" aria-label={strings[language].darkMode} aria-pressed={theme === 'dark'} onClick={() => {
     const next = theme === 'dark' ? 'light' : 'dark'
     setPreference(next)
     try { localStorage.setItem('repobench-theme', next) } catch { /* Session preference still applies. */ }

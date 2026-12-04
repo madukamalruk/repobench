@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor", "cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "ui-design",
   "tags": ["design", "ui-ux", "anti-slop", "frontend", "audit", "polish"],
   "addedAt": "2026-12-04",
   "bilingual": {

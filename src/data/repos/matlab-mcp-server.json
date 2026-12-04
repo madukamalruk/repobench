@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "cursor", "cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "hardware-ee",
   "tags": ["matlab", "mathworks", "mcp", "simulation", "engineering", "testing"],
   "addedAt": "2026-12-04",
   "bilingual": {

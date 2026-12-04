@@ -11,6 +11,7 @@
   "platforms": ["antigravity", "claude-code", "codex", "cursor", "cli"],
   "verdict": "conditional",
   "status": "active",
+  "domain": "platform-media",
   "tags": ["ffmpeg", "video-editing", "audio-processing", "python", "local-first"],
   "addedAt": "2026-12-04",
   "bilingual": {

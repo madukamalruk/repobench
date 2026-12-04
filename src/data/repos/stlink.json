@@ -11,6 +11,7 @@
   "platforms": ["cli"],
   "verdict": "install",
   "status": "active",
+  "domain": "hardware-ee",
   "tags": ["stm32", "stlink", "arm", "cortex-m", "gdb", "embedded", "cli"],
   "addedAt": "2026-12-04",
   "bilingual": {

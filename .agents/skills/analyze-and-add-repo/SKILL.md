@@ -15,6 +15,8 @@ description: Analyze an AI repository, skill, MCP server, tool, or character aga
 
 ## 2. Classify & Write Bilingual Content (`en` + Natural `si`)
 - Assign `category`, `entryType` (`skill`, `repo`, `mcp`, `character`, `tool`), `verdict` (`install`, `conditional`, `skip`, `reference`), and `status` (`active`, `tried`, `saved`, `archived`).
+- An `active` entry also needs a `domain` (`agent-workflows`, `ui-design`, `security`, `hardware-ee`, `research`, `platform-media`); the My Setup page groups coverage by it.
+- When the entry duplicates or overlaps something already in the catalog, add `overlapsWith: [{ "id": "<other-id>", "kind": "duplicate" | "overlap" | "partial" }]` and write `overlap` in both `en` and `si` saying which one to keep. The id must exist; tests reject unknown or self links.
 - **`bilingual.en`:** Crisp, no-BS engineering verdict grounded in workflow fit, overlap, resource cost, and security.
 - **`bilingual.si`:** Write **natural, conversational Sinhala + English technical mix** (matching how Sri Lankan engineers speak — NOT stiff machine-translated Sinhala). Keep all technical terms, CLI commands, identifiers, and concepts in English (e.g., *"දැනටමත් security-audit skill එක තියෙන නිසා මේක duplicate bloat එකක් — skip කරන්න"*, *"සම්පූර්ණ repo එකම දාන්න එපා, වැදගත් pattern ටික විතරක් ගත්තම ඇති"*).
 - Complete `tagline`, `overview`, `verdictReason`, `capabilities`, `bestFor`, and `watchOutFor` in both `en` and `si`, plus `install` blocks only when actually recommended.
