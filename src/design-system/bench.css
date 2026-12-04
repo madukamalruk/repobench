@@ -82,7 +82,7 @@ h1 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.15; font-weight: 650; l
 .secondary-button { padding-inline: var(--rb-space-3); background: var(--rb-surface); border-color: var(--rb-border-subtle); }
 .secondary-button:hover:not(:disabled) { border-color: var(--rb-border-strong); }
 .secondary-button[aria-pressed="true"] { background: var(--rb-accent-soft); border-color: var(--rb-accent); color: var(--rb-accent); }
-.text-button { padding-inline: var(--rb-space-2); background: none; color: var(--rb-accent); }
+.text-button { padding-inline: var(--rb-space-2); background: none; color: var(--rb-accent); white-space: normal; text-align: left; max-width: 100%; }
 .text-button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .icon-button { width: var(--rb-target); padding: 0; background: none; color: var(--rb-text-2); }
 .icon-button:hover { background: var(--rb-elevated); color: var(--rb-text); }
@@ -497,8 +497,8 @@ button.id-chip:hover { border-color: var(--rb-border-strong); color: var(--rb-te
 
   .toolbar .segmented { flex: 1; }
   .toolbar .segmented button { flex: 1; }
-  .sort-field { flex: 1; }
-  .sort-field select { flex: 1; }
+  .sort-field { flex: 1 0 100%; }
+  .sort-field select { flex: 1; min-width: 0; }
 
   /* One horizontally scrolling strip of pills instead of a tall wall. */
   .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--rb-page-gutter) * -1); padding-inline: var(--rb-page-gutter); padding-block-end: var(--rb-space-1); scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: var(--rb-page-gutter); }
