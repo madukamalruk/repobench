@@ -2,7 +2,14 @@ export type Language = 'en' | 'si'
 
 export const strings = {
   en: {
-    subtitle: 'Practical verdicts on AI tools, repositories, skills and MCP servers.',
+    heroEyebrow: 'The open-source field guide',
+    heroTitle: 'Find the tools',
+    heroEmphasis: 'worth running.',
+    heroDescription: 'A bilingual guide to AI repositories, agent skills, MCP servers, and personas. See what fits your workflow before you install.',
+    browse: 'Explore the catalog',
+    quickFilters: 'Quick filters',
+    skipToCatalog: 'Skip to catalog',
+    backToTop: 'Back to top',
     language: 'Language',
     summary: 'Catalog summary',
     total: 'Total analyzed',
@@ -40,7 +47,14 @@ export const strings = {
     copyError: 'Copy failed. Select and copy the commands manually.',
   },
   si: {
-    subtitle: 'AI tools, repositories, skills සහ MCP servers ගැන ප්‍රායෝගික නිර්දේශ.',
+    heroEyebrow: 'Open-source මෙවලම් මාර්ගෝපදේශය',
+    heroTitle: 'වැඩට ගැළපෙන',
+    heroEmphasis: 'AI tools හොයමු.',
+    heroDescription: 'AI repositories, agent skills, MCP servers සහ personas ගැන ද්විභාෂා මාර්ගෝපදේශයක්. Install කරන්න කලින් ඔබේ workflow එකට ගැළපෙන දේ බලන්න.',
+    browse: 'නාමාවලිය බලන්න',
+    quickFilters: 'ඉක්මන් පෙරහන්',
+    skipToCatalog: 'නාමාවලියට යන්න',
+    backToTop: 'ඉහළට යන්න',
     language: 'භාෂාව',
     summary: 'නාමාවලියේ සාරාංශය',
     total: 'විශ්ලේෂණය කළ මුළු ගණන',

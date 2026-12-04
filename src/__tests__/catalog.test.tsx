@@ -5,6 +5,8 @@ import { act, cleanup, fireEvent, render, screen, within } from '@testing-librar
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { App } from '../App'
 import { repos } from '../data'
+import { legalCopy, topics } from '../components/legalCopy'
+import { RepoDetailModal } from '../components/RepoDetailModal'
 
 const agentReach = repos.find((repo) => repo.id === 'agent-reach')!
 
@@ -32,12 +34,13 @@ afterEach(() => {
 
 test('switches labels and catalog text, records the language in the URL, and remembers the choice', () => {
   const view = render(<App />)
-  const sinhala = screen.getByRole('button', { name: 'සිංහල + EN' })
+  const header = () => within(screen.getByRole('banner'))
+  const sinhala = header().getByRole('button', { name: 'සිංහල + EN' })
 
   fireEvent.click(sinhala)
 
   expect(sinhala).toHaveAttribute('aria-pressed', 'true')
-  expect(screen.getByRole('heading', { name: 'නාමාවලිය' })).toBeVisible()
+  expect(screen.getByRole('heading', { level: 2, name: 'නාමාවලිය' })).toBeVisible()
   expect(screen.getByText(agentReach.bilingual.si.tagline)).toBeVisible()
   expect(window.location.search).toBe('?lang=si')
   expect(document.documentElement).toHaveAttribute('lang', 'si')
@@ -45,10 +48,10 @@ test('switches labels and catalog text, records the language in the URL, and rem
   view.unmount()
   window.history.replaceState(null, '', '/')
   render(<App />)
-  expect(screen.getByRole('button', { name: 'සිංහල + EN' })).toHaveAttribute('aria-pressed', 'true')
+  expect(header().getByRole('button', { name: 'සිංහල + EN' })).toHaveAttribute('aria-pressed', 'true')
 
-  fireEvent.click(screen.getByRole('button', { name: 'EN' }))
-  expect(screen.getByRole('heading', { name: 'Catalog' })).toBeVisible()
+  fireEvent.click(header().getByRole('button', { name: 'EN' }))
+  expect(screen.getByRole('heading', { level: 2, name: 'Catalog' })).toBeVisible()
   expect(screen.getByText(agentReach.bilingual.en.tagline)).toBeVisible()
   expect(window.location.search).toBe('?lang=en')
 })
@@ -168,4 +171,85 @@ test('copies the setup commands and shows confirmation', async () => {
   expect(await dialog.findByRole('button', { name: 'Copied' })).toBeVisible()
   expect(dialog.getByRole('status')).toHaveTextContent('Copied')
   expect(writeText).toHaveBeenCalledWith(agentReach.install[0].commands.join('\n'))
+})
+
+test('follows the system theme until a user preference is saved', () => {
+  let dark = true
+  const listeners = new Set<() => void>()
+  vi.stubGlobal('matchMedia', () => ({
+    matches: dark,
+    addEventListener: (_: string, fn: () => void) => listeners.add(fn),
+    removeEventListener: (_: string, fn: () => void) => listeners.delete(fn),
+  }))
+  const view = render(<App />)
+  const toggle = screen.getByRole('button', { name: 'Dark mode' })
+  expect(toggle).toHaveAttribute('aria-pressed', 'true')
+  act(() => { dark = false; listeners.forEach(fn => fn()) })
+  expect(document.documentElement.dataset.theme).toBe('light')
+  fireEvent.click(toggle)
+  expect(localStorage.getItem('repobench-theme')).toBe('dark')
+  view.unmount()
+  render(<App />)
+  expect(document.documentElement.dataset.theme).toBe('dark')
+  fireEvent.click(screen.getByRole('button', { name: 'Dark mode' }))
+  expect(localStorage.getItem('repobench-theme')).toBe('light')
+})
+
+test('slash focuses search and respects editing and open dialogs', () => {
+  render(<App />)
+  const search = screen.getByRole('searchbox')
+  fireEvent.keyDown(document.body, { key: '/' })
+  expect(search).toHaveFocus()
+  expect(fireEvent.keyDown(search, { key: '/' })).toBe(true)
+  fireEvent.click(screen.getByRole('button', { name: 'Agent Reach' }))
+  expect(fireEvent.keyDown(screen.getByRole('dialog'), { key: '/' })).toBe(true)
+  expect(search).not.toHaveFocus()
+})
+
+test.each(topics)('opens the %s policy in either language while retaining query state', topic => {
+  window.history.replaceState(null, '', '/?q=sherlock')
+  render(<App />)
+  const opener = screen.getByRole('link', { name: legalCopy.en[topic][0] })
+  fireEvent.click(opener)
+  const dialog = within(screen.getByRole('dialog', { name: legalCopy.en[topic][0] }))
+  expect(dialog.getByText(legalCopy.en[topic][1])).toBeVisible()
+  fireEvent.click(dialog.getByRole('button', { name: 'සිංහල + EN' }))
+  expect(dialog.getByText(legalCopy.si[topic][1])).toBeVisible()
+  expect(new URLSearchParams(location.search).get('legal')).toBe(topic)
+  if (topic === 'ip') expect(dialog.getByRole('link')).toHaveAttribute('href', 'https://github.com/madukamalruk/repobench/issues/new')
+  fireEvent.click(dialog.getByRole('button', { name: 'විස්තර වසන්න' }))
+  expect(opener).toHaveFocus()
+  expect(location.search).toBe('?q=sherlock&lang=si')
+})
+
+test('legal deep link preserves the underlying repo and filters', () => {
+  window.history.replaceState(null, '', '/?legal=privacy&lang=si&repo=agent-reach&q=sherlock')
+  render(<App />)
+  const legal = screen.getByRole('dialog', { name: legalCopy.si.privacy[0] })
+  fireEvent(legal, new Event('cancel', { cancelable: true }))
+  expect(screen.getByRole('dialog', { name: 'Agent Reach' })).toBeVisible()
+  expect(location.search).toBe('?lang=si&repo=agent-reach&q=sherlock')
+})
+
+test('validates both upstream link protocols at render time', () => {
+  const props = { repo: agentReach, language: 'en' as const, onLanguageChange: vi.fn(), onClose: vi.fn(), fallbackFocus: { current: null } }
+  const view = render(<RepoDetailModal {...props} repo={{ ...agentReach, repoUrl: 'javascript:alert(1)', sourceDiscovered: 'data:text/plain,hello' }} />)
+  expect(screen.queryByRole('link')).toBeNull()
+  view.rerender(<RepoDetailModal {...props} repo={{ ...agentReach, repoUrl: '//example.org', sourceDiscovered: 'invalid' }} />)
+  expect(screen.queryByRole('link')).toBeNull()
+  view.rerender(<RepoDetailModal {...props} repo={{ ...agentReach, repoUrl: 'https://example.org/test', sourceDiscovered: 'http://example.org/source' }} />)
+  expect(screen.getAllByRole('link').map(link => link.getAttribute('href'))).toEqual(['https://example.org/test', 'http://example.org/source'])
+  for (const link of screen.getAllByRole('link')) expect(link).toHaveAttribute('rel', 'noopener noreferrer nofollow')
+})
+
+test('quick verdict filters share URL state with the facet selector', () => {
+  render(<App />)
+  const quick = within(screen.getByRole('group', { name: 'Quick filters' }))
+  const install = quick.getByRole('button', { name: /^Install / })
+  fireEvent.click(install)
+  expect(install).toHaveAttribute('aria-pressed', 'true')
+  expect(screen.getByRole('combobox', { name: 'Verdict' })).toHaveValue('install')
+  expect(location.search).toBe('?verdict=install')
+  fireEvent.click(install)
+  expect(screen.getAllByRole('article')).toHaveLength(repos.length)
 })

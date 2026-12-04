@@ -1,4 +1,6 @@
 import { strings, type Language } from '../strings'
+import { ThemeToggle } from './ThemeToggle'
+import { RepoBenchLogo } from '../design-system/BrandAssets'
 
 type LanguageProps = {
   language: Language
@@ -19,14 +21,20 @@ export function LanguageToggle({ language, onLanguageChange }: LanguageProps) {
 }
 
 export function Header({ language, onLanguageChange }: LanguageProps) {
+  const labels = strings[language]
+
   return (
-    <header className="site-header">
+    <header className="site-header" id="top">
       <div className="page-width header-inner">
-        <div className="brand">
-          <h1 lang="en"><span className="brand-mark" aria-hidden="true">R<span>/</span></span>RepoBench</h1>
-          <p>{strings[language].subtitle}</p>
+        <a className="brand" href="#top"><RepoBenchLogo size={30} variant="full" /></a>
+        <nav className="header-nav">
+          <a href="#catalog-heading">{labels.catalog}</a>
+          <a href="#verdict-filters">{labels.verdict}</a>
+        </nav>
+        <div className="header-controls">
+          <LanguageToggle language={language} onLanguageChange={onLanguageChange} />
+          <ThemeToggle language={language} />
         </div>
-        <LanguageToggle language={language} onLanguageChange={onLanguageChange} />
       </div>
     </header>
   )

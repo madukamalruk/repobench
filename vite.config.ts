@@ -32,5 +32,12 @@ function validateCatalog(): Plugin {
 
 export default defineConfig({
   base: process.env.GITHUB_PAGES === 'true' ? '/repobench/' : '/',
-  plugins: [react(), tailwindcss(), validateCatalog()],
+  plugins: [{
+    name: 'repobench-dev-csp',
+    apply: 'serve',
+    // Vite's dev client requires module fetches, a WebSocket and a refresh preamble.
+    transformIndexHtml(html) {
+      return html.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '')
+    },
+  }, react(), tailwindcss(), validateCatalog()],
 })

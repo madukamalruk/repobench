@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { RepoEntry } from '../data/schema'
 import { categories, entryTypes, platforms, statuses, verdicts } from '../data/taxonomy'
+import { topics, type LegalTopic } from '../components/legalCopy'
 import type { Language } from '../strings'
 
 const languageKey = 'repobench-language'
@@ -27,6 +28,7 @@ function readLocation() {
   return {
     language,
     repoId: params.get('repo'),
+    legal: topics.find(topic => topic === params.get('legal')),
     query: params.get('q') ?? '',
     cat: readFacet(params, 'cat', facetOptions.cat),
     platform: readFacet(params, 'platform', facetOptions.platform),
@@ -36,7 +38,7 @@ function readLocation() {
   }
 }
 
-export type RepoFilters = Omit<ReturnType<typeof readLocation>, 'language' | 'repoId'>
+export type RepoFilters = Omit<ReturnType<typeof readLocation>, 'language' | 'repoId' | 'legal'>
 type FilterParam = keyof typeof facetOptions
 
 function normalize(text: string) {
@@ -64,7 +66,7 @@ export function filterRepos(repos: RepoEntry[], filters: RepoFilters) {
 }
 
 export function useRepoFilters() {
-  const [{ language, repoId, ...filters }, setLocation] = useState(readLocation)
+  const [{ language, repoId, legal, ...filters }, setLocation] = useState(readLocation)
 
   useEffect(() => {
     function syncLocation() {
@@ -100,6 +102,9 @@ export function useRepoFilters() {
   return {
     language,
     repoId,
+    legal,
+    openLegal: (topic: LegalTopic) => updateParams({ legal: topic }, true),
+    closeLegal: () => updateParams({ legal: '' }),
     filters,
     hasFilters: Object.values(filters).some(Boolean),
     setQuery: (query: string) => updateParams({ q: query }),

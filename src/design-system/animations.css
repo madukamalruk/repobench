@@ -1,0 +1,77 @@
+@keyframes rb-card-in {
+  from { transform: translateY(8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.rb-card-enter {
+  animation: rb-card-in var(--rb-duration-enter) var(--rb-ease-exit) backwards;
+  animation-delay: calc(clamp(0, var(--rb-stagger-index, 0), 7) * 26ms);
+}
+
+.rb-card-interactive, .rb-story-pill {
+  transition: transform var(--rb-duration-press) var(--rb-ease-exit);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .rb-card-interactive:hover { transform: translateY(-2px); }
+  .rb-story-pill:hover { transform: scale(1.025); }
+}
+
+.rb-card-interactive:active { transform: scale(0.985); }
+.rb-story-pill:active { transform: scale(0.965); }
+
+.rb-story-pill[aria-pressed="true"] {
+  border-color: transparent;
+  background: linear-gradient(var(--rb-accent-soft), var(--rb-accent-soft)) padding-box,
+    var(--rb-story-ring) border-box;
+  color: var(--rb-accent);
+}
+
+@keyframes rb-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes rb-modal-in {
+  from { transform: translateY(8px) scale(0.98); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes rb-sheet-in {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.rb-modal-backdrop:not(dialog), .rb-modal-backdrop[open]::backdrop {
+  animation: rb-backdrop-in 230ms var(--rb-ease-exit);
+}
+
+.rb-modal-panel { animation: rb-modal-in 320ms var(--rb-ease-exit); }
+
+@media (max-width: 36rem) {
+  .rb-modal-panel { animation-name: rb-sheet-in; }
+}
+
+@keyframes rb-modal-out {
+  to { transform: translateY(14px); opacity: 0; }
+}
+
+.rb-modal-panel[data-closing="true"] { animation: rb-modal-out 135ms var(--rb-ease-exit) forwards; }
+.rb-modal-backdrop[data-closing="true"]::backdrop { animation: rb-backdrop-in 135ms var(--rb-ease-exit) reverse forwards; }
+
+@keyframes rb-copy-confirm {
+  0% { transform: scale(0.94); opacity: 0.75; }
+  55% { transform: scale(1.045); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.rb-copy-pop { display: inline-block; animation: rb-copy-confirm 260ms var(--rb-ease-exit); }
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-card-enter, .rb-card-interactive, .rb-story-pill, .rb-modal-backdrop,
+  .rb-modal-backdrop[open]::backdrop, .rb-modal-panel, .rb-copy-pop {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}

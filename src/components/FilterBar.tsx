@@ -1,4 +1,5 @@
-import { useRef } from 'react'
+import { RepoBenchIcon } from '../design-system/BrandAssets'
+import { useEffect, useRef } from 'react'
 import { categories, entryTypes, platforms, statuses, verdicts } from '../data/taxonomy'
 import type { useRepoFilters } from '../hooks/useRepoFilters'
 import { strings, type Language } from '../strings'
@@ -31,20 +32,33 @@ function FacetSelect<Key extends string>({ label, value, options, language, onCh
 export function FilterBar({ language, filters, hasFilters, setQuery, setFacet, clearFilters }: FilterBarProps) {
   const labels = strings[language]
   const search = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    function focusSearch(event: KeyboardEvent) {
+      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey || event.isComposing || event.defaultPrevented) return
+      if (document.querySelector('dialog[open]')) return
+      if (event.target instanceof Element && event.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[role="textbox"]')) return
+      event.preventDefault()
+      search.current?.focus()
+    }
+    window.addEventListener('keydown', focusSearch)
+    return () => window.removeEventListener('keydown', focusSearch)
+  }, [])
 
   return (
     <section className="filter-bar" aria-label={labels.filters}>
       <div className="search-row">
         <label className="search-field">
-          <span className="search-icon" aria-hidden="true" />
+          <RepoBenchIcon name="search" className="search-icon" />
           <span className="sr-only">{labels.search}</span>
           <input
             ref={search}
             type="search"
+            aria-keyshortcuts="/"
             value={filters.query}
             placeholder={labels.searchPlaceholder}
             onChange={(event) => setQuery(event.target.value)}
           />
+          <kbd aria-hidden="true">/</kbd>
         </label>
         {hasFilters && (
           <button type="button" className="secondary-button" onClick={() => {

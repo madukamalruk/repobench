@@ -1,9 +1,10 @@
-import { useEffect, useRef, type RefObject } from 'react'
+import { type RefObject } from 'react'
 import type { RepoEntry } from '../data/schema'
 import { platforms, verdicts } from '../data/taxonomy'
 import { strings, type Language } from '../strings'
 import { CopyCommandButton } from './CopyCommandButton'
-import { LanguageToggle } from './Header'
+import { Modal } from './Modal'
+import { ExternalLink } from './ExternalLink'
 import { RepoMetadata } from './RepoMetadata'
 
 export function RepoDetailModal({ repo, language, onLanguageChange, onClose, fallbackFocus }: {
@@ -13,8 +14,6 @@ export function RepoDetailModal({ repo, language, onLanguageChange, onClose, fal
   onClose: () => void
   fallbackFocus: RefObject<HTMLElement | null>
 }) {
-  const dialog = useRef<HTMLDialogElement>(null)
-  const title = useRef<HTMLHeadingElement>(null)
   const labels = strings[language]
   const content = repo.bilingual[language]
   const sections = [
@@ -23,45 +22,9 @@ export function RepoDetailModal({ repo, language, onLanguageChange, onClose, fal
     { label: labels.watchOutFor, items: content.watchOutFor },
   ]
 
-  useEffect(() => {
-    const element = dialog.current
-    if (!element) return
-    const previous = document.activeElement
-
-    element.showModal()
-    title.current?.focus()
-
-    return () => {
-      element.close()
-      if (previous instanceof HTMLElement && previous.isConnected && previous !== document.body) previous.focus()
-      else fallbackFocus.current?.focus()
-    }
-  }, [fallbackFocus])
-
   return (
-    <dialog
-      ref={dialog}
-      className="repo-dialog"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="repo-dialog-title"
-      onCancel={(event) => {
-        event.preventDefault()
-        onClose()
-      }}
-      onClick={(event) => {
-        if (event.target === event.currentTarget) onClose()
-      }}
-    >
-      <div className="dialog-content">
-        <div className="dialog-controls">
-          <LanguageToggle language={language} onLanguageChange={onLanguageChange} />
-          <button type="button" className="secondary-button close-button" aria-label={labels.close} onClick={onClose}>
-            <span aria-hidden="true">×</span>
-          </button>
-        </div>
+    <Modal title={repo.name} language={language} onLanguageChange={onLanguageChange} onClose={onClose} fallbackFocus={fallbackFocus}>
         <header className="dialog-header">
-          <h2 id="repo-dialog-title" ref={title} tabIndex={-1}>{repo.name}</h2>
           <p className="dialog-tagline">{content.tagline}</p>
           <RepoMetadata repo={repo} language={language} />
           <dl className="detail-facts">
@@ -70,13 +33,13 @@ export function RepoDetailModal({ repo, language, onLanguageChange, onClose, fal
             <div><dt>{labels.tags}</dt><dd>{repo.tags.join(', ')}</dd></div>
           </dl>
           <div className="detail-links">
-            <a href={repo.repoUrl} target="_blank" rel="noopener noreferrer">
+            <ExternalLink url={repo.repoUrl}>
               {labels.repository} <span aria-hidden="true">↗</span>
-            </a>
+            </ExternalLink>
             {repo.sourceDiscovered !== repo.repoUrl && (
-              <a href={repo.sourceDiscovered} target="_blank" rel="noopener noreferrer">
+              <ExternalLink url={repo.sourceDiscovered}>
                 {labels.source} <span aria-hidden="true">↗</span>
-              </a>
+              </ExternalLink>
             )}
           </div>
         </header>
@@ -112,7 +75,6 @@ export function RepoDetailModal({ repo, language, onLanguageChange, onClose, fal
             })}
           </section>
         )}
-      </div>
-    </dialog>
+    </Modal>
   )
 }

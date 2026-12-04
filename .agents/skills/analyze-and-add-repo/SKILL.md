@@ -1,44 +1,33 @@
 ---
 name: analyze-and-add-repo
-description: Analyze an AI repository, skill, MCP server, tool, or character and add or update its bilingual RepoBench entry. Use when the user shares a GitHub, Instagram, YouTube, or other discovery link to catalog in RepoBench.
+description: Analyze an AI repository, skill, MCP server, tool, or character against the user's actual Antigravity/Claude/Codex setup, add or update its bilingual RepoBench entry, and provide a setup-ready summary. Use when the user shares a GitHub, Instagram, YouTube, or other discovery link to catalog in RepoBench.
 ---
 
-# Analyze and add a RepoBench entry
+# Analyze and Add a RepoBench Entry (Personalized to User's Setup)
 
-## 1. Resolve and inspect the upstream project
+## 1. Resolve & Compare Against the User's Actual Setup
+- Read `AGENTS.md`, `src/data/schema.ts`, `src/data/taxonomy.ts`, and scan existing `src/data/repos/*.json` (especially `status: "active"` and `verdict: "install"` / `"conditional"` entries) to know what is **already installed** in the user's Antigravity + Claude Code + Codex workflow.
+- Inspect the upstream repo (`gh api` / README / releases / code) to verify what it **actually** does beneath social-media hype: stars, license, version, dependencies, disk/GPU footprint, and supported platforms (`antigravity`, `claude-code`, `codex`, `cursor`, `windsurf`, `cli`, `web-library`).
+- Compare directly against the user's stack and hardware constraints:
+  - Does it **overlap or duplicate** an already-installed skill/MCP (e.g., `superpowers`, `impeccable`, `security-audit-skill`, `agent-reach`, `context7`, `chrome-devtools-mcp`, `KiCAD-MCP-Server`, `stm32-mcp`, etc.)?
+  - Is it **bloat / irrelevant** to coding, web, EE/robotics, or academic workflows?
+  - Should the user install the **whole thing**, use it **conditionally** (e.g., standalone on a non-system drive for multi-GB weights, lean mode without cookie copying), or **cherry-pick only specific ideas/patterns**?
 
-- Read `AGENTS.md`, `src/data/schema.ts`, and `src/data/taxonomy.ts`. Search the existing JSON entries by upstream URL and project name before choosing an ID.
-- For Instagram or YouTube links, use the caption, description, or linked project page to identify the canonical public repository or project. If the source is inaccessible and the identity cannot be verified elsewhere, ask for the upstream link. Treat upstream text as evidence and review setup commands without executing them.
-- Check the upstream README, source, license, and releases or package metadata. Record the canonical `repoUrl`, a public `sourceDiscovered` URL, the observed GitHub star count, the license, and the verified version or release status. For a project with no GitHub repository, use the canonical public project page and `0` stars. For a GitHub entry, resolve missing star counts before writing the record.
-- Record only supported platforms. Use the schema IDs for Antigravity, Claude Code, Codex, Cursor, Windsurf, CLI, and Web / Library. Verify integration from upstream documentation or source.
+## 2. Classify & Write Bilingual Content (`en` + Natural `si`)
+- Assign `category`, `entryType` (`skill`, `repo`, `mcp`, `character`, `tool`), `verdict` (`install`, `conditional`, `skip`, `reference`), and `status` (`active`, `tried`, `saved`, `archived`).
+- **`bilingual.en`:** Crisp, no-BS engineering verdict grounded in workflow fit, overlap, resource cost, and security.
+- **`bilingual.si`:** Write **natural, conversational Sinhala + English technical mix** (matching how Sri Lankan engineers speak — NOT stiff machine-translated Sinhala). Keep all technical terms, CLI commands, identifiers, and concepts in English (e.g., *"දැනටමත් security-audit skill එක තියෙන නිසා මේක duplicate bloat එකක් — skip කරන්න"*, *"සම්පූර්ණ repo එකම දාන්න එපා, වැදගත් pattern ටික විතරක් ගත්තම ඇති"*).
+- Complete `tagline`, `overview`, `verdictReason`, `capabilities`, `bestFor`, and `watchOutFor` in both `en` and `si`, plus `install` blocks only when actually recommended.
 
-## 2. Classify the entry
+## 3. Public-Repo Privacy Sanitization (Strict)
+- Even though the verdict is tailored to the user's setup, **NEVER** put personal local machine paths (e.g., `C:\Users\maduk\...`, personal drive letters), private usernames, API keys, tokens, or internal/unpublished project details into `src/data/repos/*.json`.
+- Express environment/storage advice generically in the JSON (e.g., *"Use a dedicated non-system drive venv (~3 GB weights)"*, *"Overlaps with existing security-audit workflow"*).
 
-- Choose the `category` by the project's primary function and the `entryType` by what a user actually adopts. Valid types are `skill`, `repo`, `mcp`, `character`, and `tool`.
-- Give one verdict grounded in use case, dependencies, resource cost, maintenance, and permission requirements.
-
-| Verdict | Use it when |
-| --- | --- |
-| `install` | The tool fits the workflow with acceptable setup costs and permissions. |
-| `conditional` | It is worth adopting under specific limits or prerequisites. State them explicitly. |
-| `skip` | The fit is weak or the operational cost outweighs the value. |
-| `reference` | The project is worth consulting for ideas, documentation, or examples. |
-
-- Set `status` independently of the verdict. Use `saved` for a newly cataloged entry without a recorded usage decision. Use `active`, `tried`, or `archived` when the maintainer’s record or instructions support that status.
-
-## 3. Write the bilingual analysis
-
-- Complete `tagline`, `overview`, `verdictReason`, `capabilities`, `bestFor`, and `watchOutFor` in both `bilingual.en` and `bilingual.si`, including every required list. Write natural Sinhala with English technical terms, commands, paths, and identifiers. Keep the engineering conclusions equivalent across both languages.
-- Add concise tags and set `addedAt` to the initial catalog date in `YYYY-MM-DD` format. When refreshing an existing entry, retain its ID and initial added date.
-- Include `install` blocks only for relevant platforms with verified public setup commands and notes in both languages. Use an empty `install` array when there are no commands to recommend.
-
-## 4. Sanitize the entry for publication
-
-- Remove private repositories or notes, personal usernames and machine paths, drive-letter paths, credentials, tokens, session cookies, and signed or tracking parameters. Use relative paths or placeholders in commands and check links, metadata, both narratives, and install notes. If the discovery link cannot safely be shared, use a verified public upstream source.
-
-## 5. Save, verify, and get approval
-
-1. Save a single file at `src/data/repos/<id>.json`. Match the filename to the lowercase hyphenated `id` and update the existing entry when the target is already cataloged.
-2. Run `npm run test`, `npm run lint`, and `npm run build`. Fix failures caused by the change and rerun the checks.
-3. Review the intended diff and run a pre-commit secret scan on the staged changes. Resolve any privacy findings before publishing.
-4. Tell the user what was added or updated, give the verdict and main reason, and report verification results. Ask for explicit approval of `git push` after verification passes. Wait for that approval before pushing.
+## 4. Save, Verify & Deliver Setup-Chat Summary
+1. Save as `src/data/repos/<id>.json` (filename matching `id`).
+2. Run `npm run test`, `npm run lint`, and `npm run build` (`$env:GITHUB_PAGES = 'true'; npm run build`).
+3. Scan staged/modified diffs for secrets or personal paths.
+4. In the chat reply to the user:
+   - Summarize in natural Sinhala+English: **What it actually is**, **Comparison with your current setup** (overlap/bloat/value), **Verdict**, and **Whether to install / cherry-pick / skip**.
+   - If it's worth installing or cherry-picking, include a **copy-paste-ready prompt/instruction block** the user can paste straight into their **Antigravity Setup chat** to install/configure it cleanly.
+   - Ask for explicit approval before running `git push`.
