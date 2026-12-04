@@ -1,4 +1,5 @@
 import { useRef } from 'react'
+import { ComparisonTable } from './components/ComparisonTable'
 import { IndexHero } from './components/IndexHero'
 import { Footer } from './components/Footer'
 import { LegalModal } from './components/LegalModal'
@@ -31,7 +32,10 @@ export function App() {
         <section className="catalog" aria-labelledby="catalog-heading">
           <div className="catalog-heading">
             <h2 id="catalog-heading" ref={heading} tabIndex={-1}>{labels.catalog}</h2>
-            <p className="result-count" role="status">{labels.results(results.length, repos.length)}</p>
+            <div className="catalog-heading-meta">
+              <p className="result-count" role="status">{labels.results(results.length, repos.length)}</p>
+              <a className="jump-table-link" href="#comparison-matrix">{labels.jumpToTable}</a>
+            </div>
           </div>
           <QuickFilters {...state} />
           <FilterBar {...state} />
@@ -41,6 +45,7 @@ export function App() {
             </div>
           ) : <p className="empty-state"><RepoBenchIcon name="search" size={25} />{labels.empty}</p>}
         </section>
+        <ComparisonTable repos={results} language={language} onOpen={openRepo} />
       </main>
       <Footer language={language} open={state.openLegal} />
       {state.legal && <LegalModal topic={state.legal} language={language} onLanguageChange={setLanguage} onClose={state.closeLegal} fallbackFocus={heading} />}

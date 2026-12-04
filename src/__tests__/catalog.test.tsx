@@ -41,7 +41,7 @@ test('switches labels and catalog text, records the language in the URL, and rem
 
   expect(sinhala).toHaveAttribute('aria-pressed', 'true')
   expect(screen.getByRole('heading', { level: 2, name: 'නාමාවලිය' })).toBeVisible()
-  expect(screen.getByText(agentReach.bilingual.si.tagline)).toBeVisible()
+  expect(screen.getAllByText(agentReach.bilingual.si.tagline)[0]).toBeVisible()
   expect(window.location.search).toBe('?lang=si')
   expect(document.documentElement).toHaveAttribute('lang', 'si')
 
@@ -52,7 +52,7 @@ test('switches labels and catalog text, records the language in the URL, and rem
 
   fireEvent.click(header().getByRole('button', { name: 'EN' }))
   expect(screen.getByRole('heading', { level: 2, name: 'Catalog' })).toBeVisible()
-  expect(screen.getByText(agentReach.bilingual.en.tagline)).toBeVisible()
+  expect(screen.getAllByText(agentReach.bilingual.en.tagline)[0]).toBeVisible()
   expect(window.location.search).toBe('?lang=en')
 })
 
@@ -69,7 +69,7 @@ test('combines instant search with verdict and category and clears those filters
   expect(new URLSearchParams(window.location.search).get('q')).toBe('voice-cloning')
 
   fireEvent.change(verdict, { target: { value: 'conditional' } })
-  expect(screen.getByText('No entries match your search and filters.')).toBeVisible()
+  expect(screen.getAllByText('No entries match your search and filters.')[0]).toBeVisible()
   fireEvent.change(search, { target: { value: 'subtitles' } })
   fireEvent.change(category, { target: { value: 'web-research' } })
   expect(screen.getByRole('button', { name: 'Agent Reach' })).toBeVisible()
@@ -252,4 +252,26 @@ test('quick verdict filters share URL state with the facet selector', () => {
   expect(location.search).toBe('?verdict=install')
   fireEvent.click(install)
   expect(screen.getAllByRole('article')).toHaveLength(repos.length)
+})
+
+test('renders 6-column comparison matrix sorted by stars and opens detail modal', () => {
+  window.history.replaceState(null, '', '/?lang=en')
+  render(<App />)
+  const table = within(screen.getByRole('table'))
+  expect(table.getAllByRole('columnheader', { hidden: false }).slice(0, 6).map((th) => th.textContent)).toEqual([
+    'Repo',
+    'Stars / License',
+    'What it actually is',
+    'Verdict (Antigravity + Claude + Codex)',
+    'Full Overview',
+    'Setup Overlap / Duplicate',
+  ])
+
+  const sortSelect = screen.getByRole('combobox', { name: 'Sort by' })
+  expect(sortSelect).toHaveValue('stars-desc')
+  fireEvent.change(sortSelect, { target: { value: 'name' } })
+  expect(sortSelect).toHaveValue('name')
+
+  fireEvent.click(table.getByRole('button', { name: /Agent Reach/ }))
+  expect(screen.getByRole('dialog', { name: 'Agent Reach' })).toBeVisible()
 })

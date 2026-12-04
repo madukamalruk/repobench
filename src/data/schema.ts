@@ -34,6 +34,7 @@ const localizedEntrySchema = z.strictObject({
   tagline: text,
   overview: text,
   verdictReason: text,
+  overlap: text.optional(),
   capabilities: textList,
   bestFor: textList,
   watchOutFor: textList,
