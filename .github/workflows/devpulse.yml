@@ -1,0 +1,76 @@
+name: Dev Pulse (Telegram Bot)
+
+# Summarizes fresh clean Radar trending repos in natural Sinhala + English via Gemini
+# and posts them twice daily (9:30 AM & 7:30 PM IST) to the Dev Pulse Telegram channel.
+
+on:
+  schedule:
+    - cron: '0 4,14 * * *'
+  workflow_dispatch:
+    inputs:
+      max_posts:
+        description: 'Maximum repos to post in this run'
+        required: false
+        default: '5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: devpulse-telegram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check required secrets
+        id: check
+        env:
+          HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' }}
+          HAS_BOT: ${{ secrets.TELEGRAM_BOT_TOKEN != '' }}
+          HAS_CHAT: ${{ secrets.TELEGRAM_CHAT_ID != '' }}
+        run: |
+          if [ "$HAS_GEMINI" = "true" ] && [ "$HAS_BOT" = "true" ] && [ "$HAS_CHAT" = "true" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+              echo "::error::Add GEMINI_API_KEY, TELEGRAM_BOT_TOKEN, and TELEGRAM_CHAT_ID in Settings -> Secrets and variables -> Actions."
+              exit 1
+            fi
+            echo "Dev Pulse secrets not configured yet; skipping scheduled run."
+          fi
+
+      - name: Check out repository
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        if: steps.check.outputs.ready == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Post trending summaries to Dev Pulse
+        if: steps.check.outputs.ready == 'true'
+        run: node scripts/devpulse-bot.ts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEVPULSE_MAX_POSTS: ${{ github.event.inputs.max_posts || '5' }}
+
+      - name: Save posted history
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          if ! git diff --quiet src/data/devpulse-posted.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/devpulse-posted.json
+            git commit -m "chore(devpulse): record posted Telegram repos [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi

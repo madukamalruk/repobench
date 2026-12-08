@@ -54,6 +54,23 @@ node scripts/radar.ts src/data/radar-candidates.json
 
 ---
 
+## Dev Pulse Telegram Bot
+
+[`.github/workflows/devpulse.yml`](.github/workflows/devpulse.yml) runs [`scripts/devpulse-bot.ts`](scripts/devpulse-bot.ts) twice daily (`04:00 UTC` / 9:30 AM IST and `14:00 UTC` / 7:30 PM IST). It selects up to 5 clean, unposted trending repos from `radar-candidates.json`, fetches their README excerpts, generates a natural Sinhala + English overview and feature bullets via **Gemini 2.5 Flash**, and posts them to the **Dev Pulse** Telegram channel while recording sent IDs in [`src/data/devpulse-posted.json`](src/data/devpulse-posted.json) so duplicates never occur.
+
+Required **GitHub Repository Secrets** (**Settings → Secrets and variables → Actions**):
+- `GEMINI_API_KEY` — Google AI Studio API key
+- `TELEGRAM_BOT_TOKEN` — Telegram Bot token from `@BotFather` (bot added as Channel Admin)
+- `TELEGRAM_CHAT_ID` — Channel username (e.g. `@devpulse_channel`) or numeric `-100...` chat ID
+
+Preview locally without posting:
+
+```bash
+node scripts/devpulse-bot.ts --dry-run
+```
+
+---
+
 ## Run & Verify Locally
 
 Requires **Node.js 22+**.
