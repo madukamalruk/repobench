@@ -35,6 +35,7 @@ export const domainSchema = z.enum([
   'platform-media',
 ])
 export const overlapKindSchema = z.enum(['duplicate', 'overlap', 'partial'])
+export const tokenCostSchema = z.enum(['zero', 'on-demand', 'always-on', 'heavy'])
 
 const text = z.string().trim().min(1)
 const textList = z.array(text).min(1)
@@ -77,6 +78,7 @@ export const repoEntrySchema = z.strictObject({
   status: statusSchema,
   domain: domainSchema.optional(),
   overlapsWith: z.array(overlapLinkSchema).min(1).optional(),
+  tokenCost: tokenCostSchema.optional(),
   tags: textList,
   addedAt: z.iso.date(),
   bilingual: z.strictObject({
@@ -104,6 +106,7 @@ export type Verdict = z.infer<typeof verdictSchema>
 export type Status = z.infer<typeof statusSchema>
 export type Domain = z.infer<typeof domainSchema>
 export type OverlapKind = z.infer<typeof overlapKindSchema>
+export type TokenCost = z.infer<typeof tokenCostSchema>
 export type RepoEntry = z.infer<typeof repoEntrySchema>
 
 /** Cross-entry checks that a single-entry schema cannot express. */

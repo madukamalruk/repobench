@@ -14,7 +14,7 @@ description: Analyze an AI repository, skill, MCP server, tool, or character aga
   - Should the user install the **whole thing**, use it **conditionally** (e.g., standalone on a non-system drive for multi-GB weights, lean mode without cookie copying), or **cherry-pick only specific ideas/patterns**?
 
 ## 2. Classify & Write Bilingual Content (`en` + Natural `si`)
-- Assign `category`, `entryType` (`skill`, `repo`, `mcp`, `character`, `tool`), `verdict` (`install`, `conditional`, `skip`, `reference`), and `status` (`active`, `tried`, `saved`, `archived`).
+- Assign `category`, `entryType` (`skill`, `repo`, `mcp`, `character`, `tool`), `verdict` (`install`, `conditional`, `skip`, `reference`), `status` (`active`, `tried`, `saved`, `archived`), and optional `tokenCost` (`zero` | `on-demand` | `always-on` | `heavy`) to track context-window and bloat impact.
 - An `active` entry also needs a `domain` (`agent-workflows`, `ui-design`, `security`, `hardware-ee`, `research`, `platform-media`); the My Setup page groups coverage by it.
 - When the entry duplicates or overlaps something already in the catalog, add `overlapsWith: [{ "id": "<other-id>", "kind": "duplicate" | "overlap" | "partial" }]` and write `overlap` in both `en` and `si` saying which one to keep. The id must exist; tests reject unknown or self links.
 - **`bilingual.en`:** Crisp, no-BS engineering verdict grounded in workflow fit, overlap, resource cost, and security.

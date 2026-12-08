@@ -4,7 +4,7 @@ import type { Domain } from '../data/schema'
 import { domains, platforms } from '../data/taxonomy'
 import type { AppState } from '../hooks/useAppState'
 import { emptyFilters } from '../lib/filters'
-import { activeStack, conditionalActive, domainCoverage, overlapPairs, platformCoverage, readyToAdopt, stackPlatforms } from '../lib/setup'
+import { activeStack, conditionalActive, domainCoverage, overlapPairs, platformCoverage, readyToAdopt, stackPlatforms, tokenBudgetSummary } from '../lib/setup'
 import { strings } from '../strings'
 import { CopyCommandButton } from './CopyCommandButton'
 import { openFrom, VerdictBadge, VerdictGlyph } from './Marks'
@@ -15,6 +15,7 @@ const meters = platformCoverage(repos)
 const pairs = overlapPairs(repos)
 const conditional = conditionalActive(repos)
 const adopt = readyToAdopt(repos)
+const budget = tokenBudgetSummary(repos)
 const firstGap = coverage.find((row) => row.platforms.some(({ count }) => count < row.tools.length))?.domain ?? ''
 
 function percent(count: number, total: number) {
@@ -169,6 +170,20 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
                 )}
               </div>
             ))}
+          </section>
+
+          <section className="panel" aria-labelledby="budget-heading">
+            <div className="panel-head">
+              <h2 id="budget-heading">{labels.tokenBudgetTitle}</h2>
+              <span className="mono-note">{active.length}</span>
+            </div>
+            <p className="panel-note">{labels.tokenBudgetNote}</p>
+            <dl className="budget-list">
+              <div><dt>{labels.tokenCosts['on-demand']}</dt><dd>{budget.activeOnDemand}</dd></div>
+              <div><dt>{labels.tokenCosts.zero}</dt><dd>{budget.activeZero}</dd></div>
+              <div><dt>{labels.tokenCosts['always-on']}</dt><dd>{budget.activeAlwaysOn}</dd></div>
+              <div><dt>{labels.skippedBloatLabel}</dt><dd>{budget.skippedBloat}</dd></div>
+            </dl>
           </section>
         </aside>
       </div>

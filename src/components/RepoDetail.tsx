@@ -3,7 +3,7 @@ import { repos } from '../data'
 import type { RepoEntry } from '../data/schema'
 import { categories, entryTypes, platforms, statuses } from '../data/taxonomy'
 import { RepoBenchIcon } from '../design-system/BrandAssets'
-import { overlapsFor } from '../lib/setup'
+import { overlapsFor, tokenCostOf } from '../lib/setup'
 import { strings, type Language } from '../strings'
 import { CopyCommandButton } from './CopyCommandButton'
 import { ExternalLink } from './ExternalLink'
@@ -30,6 +30,7 @@ export function RepoDetail({ repo, language, onLanguageChange, onClose, fallback
   const labels = strings[language]
   const content = repo.bilingual[language]
   const overlaps = overlapsFor(repos, repo.id)
+  const tokenCost = tokenCostOf(repo)
   const lists = [
     { label: labels.capabilities, items: content.capabilities },
     { label: labels.bestFor, items: content.bestFor },
@@ -66,6 +67,7 @@ export function RepoDetail({ repo, language, onLanguageChange, onClose, fallback
       <div className="detail-marks">
         <VerdictBadge verdict={repo.verdict} language={language} />
         <FitMarks repo={repo} language={language} />
+        <span className="token-chip" data-cost={tokenCost}>{labels.tokenCosts[tokenCost]}</span>
         <span className="mono-note">{compactStars.format(repo.stars)} / {repo.license}</span>
       </div>
 
