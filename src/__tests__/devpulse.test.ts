@@ -72,5 +72,7 @@ test('formatTelegramPost escapes HTML and formats Sinhala+EN card cleanly', () =
   expect(text).toContain('Agents සඳහා &lt;fast&gt; &amp; clean MCP server එකක්.')
   expect(text).toContain('#mcp #claude_code #ai_agents')
   expect(text).toContain('https://www.madukamalruk.com.lk/repobench/?tab=radar')
-  expect(buildGeminiPrompt(item, 'README content')).toContain('Dev Pulse')
+  const prompt = buildGeminiPrompt(item, 'README content')
+  expect(prompt).toContain('Dev Pulse')
+  expect(prompt).toContain('Sinhala Unicode script')
 })

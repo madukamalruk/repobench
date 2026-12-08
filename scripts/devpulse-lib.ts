@@ -46,9 +46,13 @@ export function buildGeminiPrompt(candidate: ArchivedCandidate, readmeSnippet: s
   const snippet = readmeSnippet.trim().slice(0, 3500)
   return [
     'You write concise, high-signal posts for "Dev Pulse", a Sri Lankan developer Telegram channel.',
-    'Write in natural, conversational Sinhala mixed with accurate English technical terms (like Sri Lankan software engineers speak — NOT stiff textbook Sinhala).',
-    'Keep all library names, CLI commands, protocols, and technical identifiers in English.',
+    'STRICT LANGUAGE RULE: Write all Sinhala words in **Sinhala Unicode script (සිංහල අකුරු)** mixed with English technical terms — NEVER write Romanized Singlish (do NOT write Latin-script Sinhala like "ekak", "karanna", "kiyanne", "puluwan").',
+    'Keep library names, CLI commands, protocols, and technical identifiers in English.',
+    'Keep the Sinhala tone natural and conversational (like Sri Lankan developers talk — NOT stiff formal textbook Sinhala).',
     'Do NOT add hype or unverified claims; ground everything strictly in the metadata and README below.',
+    '',
+    'Example output style (follow this exact script and tone):',
+    '{"overview": "Sculta කියන්නේ AI agents ලට headless Blender වලට alternative එකක් විදිහට භාවිතා කරන්න පුළුවන් lightweight pure-Rust 3D modeling engine එකක්. Binary size එක පොඩි වුණත් high-performance rendering සහ CAD workflows සපයනවා.", "features": ["Declarative language එකක් use කරලා primitives සහ operations clean විදිහට chain කරන්න පුළුවන්.", "Watertight pure-Rust kernel එක නිසා booleans සහ bevels වගේ operations ගොඩක් fast.", "CLI tool, WASM, සහ MCP server support එකත් එක්ක එන නිසා AI agents ලට ලේසියෙන් connect වෙන්න පුළුවන්."]}',
     '',
     'Return valid JSON matching this exact shape:',
     '{"overview": "1-2 clear sentences explaining what this repo actually does and who it helps.", "features": ["short feature bullet 1", "short feature bullet 2", "short feature bullet 3"]}',
