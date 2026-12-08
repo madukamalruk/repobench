@@ -219,6 +219,34 @@ button.id-chip:hover { border-color: var(--rb-border-strong); color: var(--rb-te
 .budget-list dt { color: var(--rb-text-2); font-size: 12px; }
 .budget-list dd { margin: 0; font-family: var(--rb-font-mono); font-size: 13px; font-weight: 650; }
 
+/* ---------- Radar ---------- */
+
+.radar-header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--rb-space-3); }
+.radar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--rb-space-4); margin-block-start: var(--rb-space-4); }
+.radar-card {
+  display: flex; flex-direction: column; gap: var(--rb-space-3); padding: var(--rb-space-4);
+  border: 1px solid var(--rb-border-subtle); border-radius: var(--rb-radius-lg); background: var(--rb-surface);
+  transition: border-color var(--rb-duration-fast);
+}
+.radar-card:hover { border-color: var(--rb-border-strong); }
+.radar-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--rb-space-2); }
+.radar-title { margin: 0; font-size: 15px; font-weight: 650; min-width: 0; overflow-wrap: anywhere; }
+.radar-title a { color: var(--rb-text); text-decoration: none; }
+.radar-title a:hover { color: var(--rb-accent); text-decoration: underline; text-underline-offset: 3px; }
+.radar-stats { display: inline-flex; align-items: center; gap: 4px; flex: none; font-family: var(--rb-font-mono); font-size: 12px; color: var(--rb-text); }
+.radar-vel { color: var(--rb-install-text); font-weight: 600; }
+.radar-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.flag-tag {
+  padding: 1px 6px; border: 1px solid var(--rb-conditional-border); border-radius: var(--rb-radius-sm);
+  background: var(--rb-conditional-bg); color: var(--rb-conditional-text); font-size: 11px; font-weight: 600; white-space: nowrap;
+}
+.flag-tag[data-flag="no-license"] { border-color: var(--rb-skip-border); background: var(--rb-skip-bg); color: var(--rb-skip-text); }
+.radar-desc { flex: 1; margin: 0; color: var(--rb-text-2); font-size: 13px; }
+.radar-card .id-chip[aria-pressed="true"] { border-color: var(--rb-accent); background: var(--rb-accent-soft); color: var(--rb-accent); }
+.radar-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--rb-space-2); padding-block-start: var(--rb-space-2); border-block-start: 1px solid var(--rb-border-subtle); }
+.radar-link a { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 550; color: var(--rb-accent); text-decoration: none; }
+.radar-link a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
 .bar { display: block; height: 4px; margin: 0; border-radius: 2px; background: var(--rb-elevated); overflow: hidden; }
 .bar > span { display: block; height: 100%; border-radius: inherit; background: var(--rb-ink); }
 
@@ -548,7 +576,7 @@ button.id-chip:hover { border-color: var(--rb-border-strong); color: var(--rb-te
 /* ---------- Forced colours ---------- */
 
 @media (forced-colors: active) {
-  .verdict-badge, .fit-mark, .gap-chip, .token-chip, .kind-tag, .id-chip, .pill, .segmented button[aria-pressed="true"] { border: 1px solid CanvasText; forced-color-adjust: none; background: Canvas; color: CanvasText; }
+  .verdict-badge, .fit-mark, .gap-chip, .token-chip, .flag-tag, .kind-tag, .id-chip, .pill, .segmented button[aria-pressed="true"] { border: 1px solid CanvasText; forced-color-adjust: none; background: Canvas; color: CanvasText; }
   .pill[aria-pressed="true"], .fit-mark[data-on="true"], .segmented button[aria-pressed="true"] { background: Highlight; color: HighlightText; border-color: Highlight; }
   .tab-link[aria-current="page"]::after, .bar > span, .distribution > span { background: Highlight; forced-color-adjust: none; }
   .palette-option[aria-selected="true"], .matrix-row:has(input:checked) { outline: 2px solid Highlight; outline-offset: -2px; }

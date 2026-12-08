@@ -1,40 +1,61 @@
 # RepoBench
 
-> **Cut through social-media hype with high-signal engineering verdicts.**  
-> A curated, bilingual (**EN** | **සිංහල + EN**) catalog of AI repositories, agent skills, MCP servers, tools, and personas — built for **Antigravity**, **Claude Code**, **Codex**, **Cursor**, **Windsurf**, and CLI workflows.
+> **Personal AI Tooling Bench & Bilingual Setup Radar (`EN` | `සිංහල + EN`)**  
+> A lean, schema-validated workbench for auditing AI repositories, agent skills, MCP servers, and hardware/EE tools against a real **Antigravity + Claude Code + Codex** setup — cutting through social-media hype before anything bloats context windows or disk space.
 
-🌐 **Live Catalog:** [madukamalruk.github.io/repobench](https://madukamalruk.github.io/repobench/)
+🌐 **Live Site:** [www.madukamalruk.com.lk/repobench](https://www.madukamalruk.com.lk/repobench) · **GitHub Pages Mirror:** [madukamalruk.github.io/repobench](https://madukamalruk.github.io/repobench/)
 
-RepoBench එකෙන් Instagram, YouTube, සහ GitHub හරහා හමුවෙන AI tools, skills, සහ repos ඇත්තටම කරන දේ, ගැළපෙන platforms, සහ install කරන්න කලින් සැලකිලිමත් විය යුතු කරුණු **English** හෝ **සිංහල + EN** වලින් බලන්න පුළුවන්.
-
----
-
-## Key Features
-
-- **My Setup (home):** What is active across Antigravity, Claude Code and Codex: platform coverage, a domain-by-platform coverage map with gaps, an overlap watch, conditional tools to run on demand, and Install verdicts not yet adopted.
-- **Library:** Matrix (grouped by verdict, with AG/CC/CX fit marks and overlap notes), Buckets (by category, with a verdict distribution) and Cards. Multi-select pills, instant search and three sort orders, all synced to the URL.
-- **Detail drawer:** Verdict reasoning, setup commands, recorded overlaps, J/K to step through the list, and Add to compare. Becomes a bottom sheet on phones.
-- **Compare:** Two entries side by side with differing rows marked, an Only differences toggle, and Copy as Markdown.
-- **Command palette (`Ctrl K` or `/`):** Jump to any entry, or narrow with tokens such as `verdict:install on:cx cat:security-osint status:active` and apply them to the Library.
-- **Bilingual Toggle (`EN` ↔ `සිංහල + EN`):** Instant client-side language switching persisted in `localStorage` and shareable via `?lang=si`.
-- **High-Signal Verdicts:** Every entry gets a clear engineering verdict (`Install`, `Conditional`, `Skip`, or `Reference`) with practical caveats (disk usage, hardware requirements, cookie/security risks).
-- **Shareable Deep Links:** Open any entry directly in either language (e.g., `?repo=agent-reach&lang=si`); older filter-only links still land in the Library.
-- **Schema-Validated Catalog:** Every entry in `src/data/repos/*.json` is validated at test and build time via [Zod](src/data/schema.ts), including cross-entry checks on `overlapsWith` links.
+RepoBench එකෙන් Instagram, YouTube, සහ GitHub හරහා හමුවෙන AI tools, skills, සහ MCP servers ඇත්තටම කරන දේ, **Token / Bloat cost** එක, දැනට තියෙන tools එක්ක overlap වෙනවද කියන එක, සහ install කරන්න කලින් පරිස්සම් වෙන්න ඕන කරුණු **English** හෝ **සිංහල + EN** වලින් බලාගන්න පුළුවන්.
 
 ---
 
-## Verdict System
+## Core Views
+
+- **Setup (Home):** Platform coverage across **Antigravity**, **Claude Code**, and **Codex**, a 6-domain coverage map highlighting gaps, **Overlap watch** pairs, **Token & bloat budget** (`On-demand`, `Zero context`, `Always-on`, `Skipped bloat`), conditional on-demand tools, and **Ready to adopt** commands.
+- **Library:** Switch cleanly between **Matrix** (verdict-grouped with AG/CC/CX fit marks, token cost, and overlap notes), **Buckets** (by category with verdict distribution bars), and **Cards**, powered by multi-select pills and URL-synced search/sorting.
+- **Detail Drawer:** Verdict rationale, full overview, capabilities, best-fit, caveats, token-cost chip, recorded overlaps, `J`/`K` keyboard stepping, and 1-click **Add to compare** (renders as a bottom sheet on mobile).
+- **Compare:** Side-by-side comparison of any two entries with differing rows highlighted, an **Only differences** toggle, and **Copy as Markdown**.
+- **Radar (Daily Automated Feed):** Dedicated unreviewed trending feed populated automatically by GitHub Actions ([`radar.yml`](.github/workflows/radar.yml)) with `stars/day` velocity, license/spike/thin-description flags, topic filters, and 1-click **Copy audit prompt** to vet candidates before adding them to the Library.
+- **Command Palette (`Ctrl K` or `/`):** Instant jump to any entry or tab, plus token filters (`verdict:install on:cx cat:security-osint status:active`).
+
+---
+
+## Verdict & Token Budget System
 
 | Verdict | Meaning |
 | --- | --- |
-| **Install** | Fits the agent/dev workflow cleanly with acceptable setup cost and permissions. |
-| **Conditional** | Useful under explicit constraints (e.g., standalone venv, lean mode, no cookie copying). |
-| **Skip** | High bloat, weak workflow fit, or mismatched hardware/cluster requirements. |
-| **Reference** | Worth bookmarking for patterns, architecture ideas, or documentation. |
+| **Install** | Fits the workflow cleanly with acceptable setup/token cost and permissions. |
+| **Conditional** | Useful under explicit limits (e.g., on-demand only, isolated non-system drive venv, no cookie copying). |
+| **Skip** | Context bloat, duplicate overlap, weak fit, or mismatched cluster/hardware requirements. |
+| **Reference** | Zero-context study or architecture reference — do not install into agent config. |
+
+| Token Cost | Context Impact |
+| --- | --- |
+| **Zero context** | Standalone CLI, external binary, or reference repo (0 agent prompt tokens). |
+| **On-demand** | Lazy-loaded skill or disabled-by-default plugin triggered only when needed. |
+| **Always-on** | Loaded on every turn (kept strictly minimal). |
+| **Heavy bloat** | Large multi-skill bundle or noisy schema footprint (intentionally skipped). |
 
 ---
 
-## Run Locally
+## Automated Daily Radar
+
+[`.github/workflows/radar.yml`](.github/workflows/radar.yml) runs [`scripts/radar.ts`](scripts/radar.ts) daily at `03:00 UTC` (and on manual `workflow_dispatch`):
+
+1. Searches GitHub for fast-moving repos across agent-tooling topics (`mcp`, `mcp-server`, `claude-code`, `claude-skills`, `agent-skills`, `codex`, `ai-agents`).
+2. Filters out forks, archived, stale, and already-catalogued entries (`src/data/repos/*.json`).
+3. Flags `star-spike`, `no-license`, and `thin-description` noise, caps the feed at the top 40 candidates, and updates [`src/data/radar-candidates.json`](src/data/radar-candidates.json).
+4. Runs `npm ci`, tests, lint, and `GITHUB_PAGES=true npm run build` to deploy the refreshed **Radar** tab to GitHub Pages automatically — without ever polluting curated `src/data/repos/` entries.
+
+Run Radar manually with Node 22.18+:
+
+```bash
+node scripts/radar.ts src/data/radar-candidates.json
+```
+
+---
+
+## Run & Verify Locally
 
 Requires **Node.js 22+**.
 
@@ -45,43 +66,18 @@ npm run dev
 
 | Command | Purpose |
 | --- | --- |
-| `npm run dev` | Start the local Vite development server. |
-| `npm run test` | Run Vitest unit tests + Zod schema validation on all `src/data/repos/*.json`. |
+| `npm run dev` | Start local Vite dev server. |
+| `npm run test` | Run Vitest unit & UI integration tests + Zod schema validation across all `src/data/repos/*.json` and `radar-candidates.json`. |
 | `npm run lint` | Run ESLint across the codebase. |
-| `npm run build` | Type-check (`tsc --noEmit`) and build the production bundle into `dist/`. |
+| `npm run build` | Type-check (`tsc --noEmit`) and build the static bundle into `dist/`. |
 
 ---
 
-## Adding or Updating an Entry
+## Adding or Updating a Curated Entry
 
-Each catalog entry is a single JSON file at `src/data/repos/<id>.json` (filename must match `id`), auto-loaded by Vite and validated against [the Zod schema](src/data/schema.ts) and [the taxonomy](src/data/taxonomy.ts).
+Each vetted entry lives at `src/data/repos/<id>.json` (filename must match `id`) and is validated against [the Zod schema](src/data/schema.ts) and [the taxonomy](src/data/taxonomy.ts). Use the workspace skill [`.agents/skills/analyze-and-add-repo/SKILL.md`](.agents/skills/analyze-and-add-repo/SKILL.md) (or copy an audit prompt directly from the **Radar** tab):
 
-This workspace includes an Antigravity skill at [`.agents/skills/analyze-and-add-repo/SKILL.md`](.agents/skills/analyze-and-add-repo/SKILL.md):
-
-1. Share an Instagram, YouTube, or GitHub link in chat.
-2. Inspect the upstream project (actual purpose, stars, license, version, supported platforms, and security/resource caveats).
-3. Write complete `bilingual.en` and `bilingual.si` sections (keeping CLI commands, paths, and technical identifiers in English).
-4. Keep entries safe for a public repository (no personal machine paths, no secrets or tokens).
-5. Run `npm run test`, `npm run lint`, and `npm run build`, then push to `main` to trigger automatic deployment.
-
----
-
-## GitHub Pages Deployment
-
-The workflow at [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) automatically tests, lints, builds (`GITHUB_PAGES=true`), and deploys `dist/` on every push to `main`.
-
-In the GitHub repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
-
----
-
-## Radar (trending candidates)
-
-[`.github/workflows/radar.yml`](.github/workflows/radar.yml) runs [`scripts/radar.ts`](scripts/radar.ts) every Monday (or on demand). It searches GitHub for young, recently pushed repos on agent-tooling topics, drops forks, archived, stale and already-catalogued repos, flags thin descriptions, missing licenses and star spikes, and uploads `trending-candidates.json` as an Actions artifact. Every candidate is `"status": "unreviewed"`. The workflow never commits, opens pull requests or changes the site; adding an entry stays a human step.
-
-Run it locally with Node 22.18 or newer (no install needed):
-
-```bash
-node scripts/radar.ts
-```
-
-The output goes to `radar-out/`, which is gitignored. Set `GITHUB_TOKEN` in your environment only if you hit the API rate limit.
+1. Inspect the upstream repo for actual capability, token/disk cost, and setup overlap.
+2. Write complete `bilingual.en` and natural conversational `bilingual.si` sections (keeping CLI commands and identifiers in English).
+3. Never commit personal local machine paths, secrets, or tokens.
+4. Verify with `npm run test`, `npm run lint`, and `$env:GITHUB_PAGES = 'true'; npm run build`.

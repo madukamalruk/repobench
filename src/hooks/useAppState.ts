@@ -5,10 +5,10 @@ import { topics, type LegalTopic } from '../components/legalCopy'
 import { emptyFilters, hasFilters, readFilters, sortKeys, writeFilters, type FacetKey, type RepoFilters, type SortKey } from '../lib/filters'
 import type { Language } from '../strings'
 
-export type Tab = 'setup' | 'library' | 'compare'
+export type Tab = 'setup' | 'library' | 'compare' | 'radar'
 export type View = 'matrix' | 'buckets' | 'cards'
 
-export const tabs: Tab[] = ['setup', 'library', 'compare']
+export const tabs: Tab[] = ['setup', 'library', 'compare', 'radar']
 export const views: View[] = ['matrix', 'buckets', 'cards']
 
 const languageKey = 'repobench-language'

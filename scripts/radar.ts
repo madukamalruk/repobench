@@ -17,6 +17,7 @@ const settings = {
   staleDays: 30,
   spikeStarsPerDay: 150,
   perQuery: 50,
+  maxCandidates: 40,
 }
 
 const root = new URL('../', import.meta.url)
@@ -53,7 +54,7 @@ async function main() {
     if (index > 0) await pause(process.env.GITHUB_TOKEN ? 2_500 : 7_000)
     found.push(...(await search(query)).map(normalizeItem))
   }
-  const candidates = screenCandidates(found, { knownUrls: await catalogueUrls(), now, staleDays: settings.staleDays, spikeStarsPerDay: settings.spikeStarsPerDay })
+  const candidates = screenCandidates(found, { knownUrls: await catalogueUrls(), now, staleDays: settings.staleDays, spikeStarsPerDay: settings.spikeStarsPerDay }).slice(0, settings.maxCandidates)
   const report = { generatedAt: now.toISOString(), settings, queries, count: candidates.length, candidates }
   const target = resolve(process.cwd(), output)
   await mkdir(dirname(target), { recursive: true })

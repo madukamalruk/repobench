@@ -1,5 +1,6 @@
 import type { MouseEvent } from 'react'
 import { repos } from '../data'
+import { radarFeed } from '../data/radar'
 import { RepoBenchIcon, RepoBenchLogo } from '../design-system/BrandAssets'
 import type { AppState, Tab } from '../hooks/useAppState'
 import { strings, type Language } from '../strings'
@@ -56,6 +57,9 @@ export function Header({ state, onOpenPalette }: { state: AppState; onOpenPalett
           </TabLink>
           <TabLink tab="compare" current={tab} onNavigate={setTab}>
             {labels.compare}{compare.length > 0 && <span className="tab-badge" aria-hidden="true">{compare.length}</span>}
+          </TabLink>
+          <TabLink tab="radar" current={tab} onNavigate={setTab}>
+            {labels.radar}<span className="tab-count" aria-hidden="true">{radarFeed.count}</span>
           </TabLink>
         </nav>
         <button type="button" className="palette-trigger" aria-label={labels.searchOrJumpAria} aria-keyshortcuts="Control+K" onClick={onOpenPalette}>

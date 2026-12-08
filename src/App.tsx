@@ -5,6 +5,7 @@ import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { LegalModal } from './components/LegalModal'
 import { LibraryView } from './components/LibraryView'
+import { RadarView } from './components/RadarView'
 import { RepoDetail } from './components/RepoDetail'
 import { SetupView } from './components/SetupView'
 import { repos } from './data'
@@ -67,6 +68,7 @@ export function App() {
       {tab === 'setup' && <SetupView state={state} heading={heading} />}
       {tab === 'library' && <LibraryView state={state} results={results} heading={heading} search={search} notice={notice} />}
       {tab === 'compare' && <CompareView state={state} heading={heading} />}
+      {tab === 'radar' && <RadarView state={state} heading={heading} />}
       <Footer language={language} open={state.openLegal} />
 
       {paletteOpen && <CommandPalette state={state} onClose={() => setPaletteOpen(false)} />}

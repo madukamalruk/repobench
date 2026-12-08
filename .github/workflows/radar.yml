@@ -1,43 +1,88 @@
-name: Radar (trending candidates)
+name: Radar (daily trending sync & deploy)
 
-# Weekly scan for new agent-tooling repos. Output is an Actions artifact for a human to review.
-# It never commits, pushes, opens pull requests or touches the published site.
+# Daily scan for new agent-tooling repos. Updates `src/data/radar-candidates.json`
+# and refreshes the GitHub Pages Radar tab without touching curated `src/data/repos/`.
 
 on:
   schedule:
-    - cron: '0 3 * * 1'
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: radar
-  cancel-in-progress: true
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    outputs:
+      deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-        with:
-          persist-credentials: false
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '24'
+          cache: npm
 
-      - name: Find candidates
-        run: node scripts/radar.ts radar-out/trending-candidates.json
+      - name: Fetch trending candidates
+        run: node scripts/radar.ts src/data/radar-candidates.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Upload candidates
-        uses: actions/upload-artifact@v4
+      - name: Commit updated Radar feed if changed
+        id: commit
+        run: |
+          if git diff --quiet src/data/radar-candidates.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/radar-candidates.json
+            git commit -m "chore(radar): refresh daily trending candidates"
+            git pull --rebase origin main
+            git push origin main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install dependencies
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: npm ci
+
+      - name: Verify tests and lint
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          npm run test
+          npm run lint
+
+      - name: Build for GitHub Pages
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: npm run build
+        env:
+          GITHUB_PAGES: 'true'
+
+      - name: Upload site
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v4
         with:
-          name: trending-candidates
-          path: radar-out/trending-candidates.json
-          retention-days: 30
+          path: dist
+
+  deploy:
+    if: needs.radar.outputs.deploy == 'true'
+    needs: radar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy site
+        id: deployment
+        uses: actions/deploy-pages@v4

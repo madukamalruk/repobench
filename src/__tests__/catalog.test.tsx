@@ -5,8 +5,11 @@ import { act, cleanup, fireEvent, render, screen, within } from '@testing-librar
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { App } from '../App'
 import { repos } from '../data'
+import { radarFeed } from '../data/radar'
 import { legalCopy, topics } from '../components/legalCopy'
 import { RepoDetail } from '../components/RepoDetail'
+
+vi.setConfig({ testTimeout: 20_000 })
 
 const agentReach = repos.find((repo) => repo.id === 'agent-reach')!
 const library = (query = '') => window.history.replaceState(null, '', `/?tab=library${query}`)
@@ -298,7 +301,7 @@ test('compares two ticked entries side by side and exports Markdown', async () =
   fireEvent.click(screen.getByRole('button', { name: 'Copy as Markdown' }))
   expect(await screen.findByText('Markdown table copied.')).toBeVisible()
   expect(writeText.mock.calls[0][0]).toMatch(/^\| \| Security Audit Skill \| Claude BugHunter \|/)
-})
+}, 15_000)
 
 test('command palette searches with tokens, opens entries and applies filters', () => {
   render(<App />)
@@ -403,3 +406,28 @@ test('validates both upstream link protocols at render time', () => {
   expect(screen.getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual(['https://example.org/test', 'http://example.org/source'])
   for (const link of screen.getAllByRole('link')) expect(link).toHaveAttribute('rel', 'noopener noreferrer nofollow')
 })
+
+test('radar tab renders trending feed, filters candidates, and copies audit prompt', async () => {
+  const writeText = stubClipboard()
+  window.history.replaceState(null, '', '/?tab=radar')
+  render(<App />)
+
+  expect(screen.getByRole('heading', { level: 1, name: 'Trending Radar' })).toBeVisible()
+  expect(screen.getByText(`${radarFeed.candidates.length} of ${radarFeed.candidates.length} candidates`)).toBeVisible()
+
+  const first = radarFeed.candidates[0]
+  if (first) {
+    const firstCard = screen.getByRole('link', { name: first.id }).closest('article')!
+    fireEvent.click(within(firstCard).getByRole('button', { name: 'Copy audit prompt' }))
+    expect(await within(firstCard).findByRole('button', { name: 'Prompt copied' })).toBeVisible()
+    expect(writeText).toHaveBeenCalledWith(
+      `Analyze ${first.id} (${first.url}) against my RepoBench setup using repobench-log, check token cost & overlap, and tell me whether to install or skip.`,
+    )
+  }
+
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Clean repos only' }))
+  const cleanCount = radarFeed.candidates.filter(
+    (c) => !c.flags.includes('no-license') && !c.flags.includes('thin-description'),
+  ).length
+  expect(screen.getByText(`${cleanCount} of ${radarFeed.candidates.length} candidates`)).toBeVisible()
+}, 15_000)

@@ -8,6 +8,7 @@ const en = {
   setup: 'Setup',
   library: 'Library',
   compare: 'Compare',
+  radar: 'Radar',
   searchOrJump: 'Search or jump to',
   searchOrJumpAria: 'Search or jump to, Control K',
   language: 'Language',
@@ -130,6 +131,26 @@ const en = {
   paletteApply: (n: number) => `Show ${n} matches in the Library`,
   paletteEmpty: 'No entries match.',
   closePalette: 'Close search',
+
+  radarEyebrow: 'Daily GitHub discovery / Unreviewed feed',
+  radarTitle: 'Trending Radar',
+  radarIntro: 'Young, fast-moving agent-tooling repos fetched automatically from GitHub. Already-catalogued tools are excluded so hype never bloats your active setup.',
+  radarUpdated: (date: string) => `Last scan ${date}`,
+  radarCount: (shown: number, total: number) => `${shown} of ${total} candidates`,
+  radarSearchPlaceholder: 'Filter by repo, description or topic',
+  radarTopic: 'Topic',
+  radarAllTopics: 'All topics',
+  radarCleanOnly: 'Clean repos only',
+  radarEmpty: 'No trending candidates match these filters.',
+  radarPerDay: (n: number) => `+${n}/day`,
+  radarNoDescription: 'No description provided upstream.',
+  radarAuditPrompt: 'Copy audit prompt',
+  radarPromptCopied: 'Prompt copied',
+  radarFlags: {
+    'star-spike': 'Star spike',
+    'no-license': 'No license',
+    'thin-description': 'Thin description',
+  },
 }
 
 type Strings = typeof en
@@ -140,6 +161,7 @@ const si: Strings = {
   setup: 'Setup',
   library: 'Library',
   compare: 'Compare',
+  radar: 'Radar',
   searchOrJump: 'හොයන්න, නැත්නම් කෙලින්ම යන්න',
   searchOrJumpAria: 'හොයන්න, නැත්නම් කෙලින්ම යන්න, Control K',
   language: 'භාෂාව',
@@ -262,6 +284,26 @@ const si: Strings = {
   paletteApply: (n: number) => `ගැළපෙන ${n} Library එකේ පෙන්නන්න`,
   paletteEmpty: 'ගැළපෙන entries නෑ.',
   closePalette: 'Search එක වහන්න',
+
+  radarEyebrow: 'දිනපතා GitHub discovery / තාම review නොකරපු feed එක',
+  radarTitle: 'Trending Radar',
+  radarIntro: 'GitHub එකෙන් දිනපතා auto-fetch වෙන අලුත් agent-tooling repos. දැනටමත් Library එකේ තියෙන tools අයින් කරලා එන නිසා ඔයාගේ active setup එක bloat වෙන්නේ නෑ.',
+  radarUpdated: (date: string) => `අන්තිම scan එක ${date}`,
+  radarCount: (shown: number, total: number) => `Candidates ${total}න් ${shown}ක්`,
+  radarSearchPlaceholder: 'Repo නම, description හෝ topic එකෙන් හොයන්න',
+  radarTopic: 'Topic',
+  radarAllTopics: 'Topics ඔක්කොම',
+  radarCleanOnly: 'Clean repos විතරක්',
+  radarEmpty: 'මේ filters වලට ගැළපෙන trending repos නෑ.',
+  radarPerDay: (n: number) => `+${n}/day`,
+  radarNoDescription: 'Upstream description එකක් දාලා නෑ.',
+  radarAuditPrompt: 'Audit prompt copy',
+  radarPromptCopied: 'Prompt copy වුණා',
+  radarFlags: {
+    'star-spike': 'Star spike',
+    'no-license': 'License නෑ',
+    'thin-description': 'Description මදි',
+  },
 }
 
 export const strings: Record<Language, Strings> = { en, si }

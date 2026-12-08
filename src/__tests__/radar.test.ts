@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest'
 import { buildQueries, normalizeItem, screenCandidates, type GitHubSearchItem } from '../../scripts/radar-lib'
+import { radarFeed, radarFeedSchema } from '../data/radar'
 
 const now = new Date('2026-12-04T00:00:00Z')
 
@@ -66,4 +67,10 @@ test('drops forks, archived, stale, catalogued and duplicate repos, and flags th
   expect(result.find((candidate) => candidate.id === 'acme/thin')?.flags).toEqual(['thin-description', 'no-license'])
   expect(result.find((candidate) => candidate.id === 'acme/spike')?.flags).toEqual(['star-spike'])
   expect(result.find((candidate) => candidate.id === 'acme/fresh-mcp')?.flags).toEqual([])
+})
+
+test('bundled radar feed satisfies the schema and count matches candidates', () => {
+  const parsed = radarFeedSchema.parse(radarFeed)
+  expect(parsed.count).toBe(parsed.candidates.length)
+  expect(parsed.candidates.every((candidate) => candidate.status === 'unreviewed')).toBe(true)
 })
