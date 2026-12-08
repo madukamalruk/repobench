@@ -1,4 +1,4 @@
-import type { OverlapKind } from './data/schema'
+import type { OverlapKind, TokenCost } from './data/schema'
 
 export type Language = 'en' | 'si'
 
@@ -37,6 +37,16 @@ const en = {
   adoptTitle: 'Ready to adopt',
   adoptNote: 'Saved with an Install verdict but not switched on yet.',
   noneReady: 'Nothing is waiting. Every Install verdict is already active.',
+  tokenBudgetTitle: 'Token & bloat budget',
+  tokenBudgetNote: 'Personal setup guard to keep agent context, chat memory and disk lean.',
+  tokenCostLabel: 'Token cost',
+  tokenCosts: {
+    zero: 'Zero context',
+    'on-demand': 'On-demand',
+    'always-on': 'Always-on',
+    heavy: 'Heavy bloat',
+  } satisfies Record<TokenCost, string>,
+  skippedBloatLabel: 'Skipped bloat',
 
   libraryTitle: 'Library',
   results: (shown: number, total: number) => `${shown} of ${total} entries`,
@@ -159,6 +169,16 @@ const si: Strings = {
   adoptTitle: 'දාන්න ready',
   adoptNote: 'Install verdict එකක් එක්ක save කරලා තියෙනවා, ඒත් තාම on කරලා නෑ.',
   noneReady: 'බලාගෙන ඉන්න එකක් නෑ. Install verdict තියෙන හැම එකක්ම දැනටමත් active.',
+  tokenBudgetTitle: 'Token සහ bloat budget එක',
+  tokenBudgetNote: 'Chat memory, context window සහ disk space අනවශ්‍ය විදිහට පිරෙන්නේ නැතිව තියාගන්න personal guard එක.',
+  tokenCostLabel: 'Token cost',
+  tokenCosts: {
+    zero: 'Zero context',
+    'on-demand': 'On-demand',
+    'always-on': 'Always-on',
+    heavy: 'Heavy bloat',
+  },
+  skippedBloatLabel: 'Skip කරපු bloat',
 
   libraryTitle: 'Library',
   results: (shown: number, total: number) => `Entries ${total}න් ${shown}ක්`,

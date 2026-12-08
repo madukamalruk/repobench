@@ -1,7 +1,7 @@
 import type { RepoEntry } from '../data/schema'
 import { categories, entryTypes, platforms, statuses, verdicts } from '../data/taxonomy'
 import { strings, type Language } from '../strings'
-import { overlapsFor } from './setup'
+import { overlapsFor, tokenCostOf } from './setup'
 
 export type CompareRow = {
   key: string
@@ -29,6 +29,7 @@ export function compareRows(repos: RepoEntry[], a: RepoEntry, b: RepoEntry, lang
     ['category', labels.category, (repo) => categories[repo.category][language]],
     ['platforms', labels.platform, (repo) => repo.platforms.map((p) => platforms[p][language]).join(', ')],
     ['status', labels.status, (repo) => statuses[repo.status][language]],
+    ['tokenCost', labels.tokenCostLabel, (repo) => labels.tokenCosts[tokenCostOf(repo)]],
     ['tagline', labels.colActual, (repo) => repo.bilingual[language].tagline],
     ['verdictReason', labels.why, (repo) => repo.bilingual[language].verdictReason],
     ['overview', labels.overview, (repo) => repo.bilingual[language].overview],

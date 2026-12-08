@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { repos } from '../data'
-import { activeStack, domainCoverage, overlapPairs, overlapsFor, platformCoverage, readyToAdopt, stackPlatforms } from '../lib/setup'
+import { activeStack, domainCoverage, overlapPairs, overlapsFor, platformCoverage, readyToAdopt, stackPlatforms, tokenBudgetSummary, tokenCostOf } from '../lib/setup'
 
 test('active stack lists every active entry', () => {
   const active = activeStack(repos)
@@ -49,4 +49,19 @@ test('overlap pairs are symmetric and carry the linking note', () => {
 
 test('ready to adopt lists install verdicts that are not active yet', () => {
   expect(readyToAdopt(repos).map((repo) => repo.id)).toEqual(['obsidian-skills'])
+})
+
+test('tokenCostOf and tokenBudgetSummary classify catalog cost and bloat', () => {
+  const byId = new Map(repos.map((repo) => [repo.id, repo]))
+  expect(tokenCostOf(byId.get('superpowers')!)).toBe('on-demand')
+  expect(tokenCostOf(byId.get('stlink')!)).toBe('zero')
+  expect(tokenCostOf(byId.get('ardupilot')!)).toBe('zero')
+  expect(tokenCostOf(byId.get('claude-bughunter')!)).toBe('heavy')
+
+  const customAlwaysOn = { ...byId.get('context7')!, tokenCost: 'always-on' as const }
+  expect(tokenCostOf(customAlwaysOn)).toBe('always-on')
+
+  const budget = tokenBudgetSummary(repos)
+  expect(budget.activeOnDemand + budget.activeZero + budget.activeAlwaysOn).toBe(activeStack(repos).length)
+  expect(budget.skippedBloat).toBe(repos.filter((repo) => repo.verdict === 'skip').length)
 })

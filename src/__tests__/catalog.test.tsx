@@ -64,6 +64,9 @@ test('opens on My Setup with platform coverage, domain gaps, overlaps and adopti
 
   expect(within(screen.getByRole('region', { name: 'Ready to adopt' })).getByText('Obsidian Skills')).toBeVisible()
   expect(within(screen.getByRole('region', { name: 'Active, but conditional' })).getAllByRole('button')).toHaveLength(5)
+  const budget = within(screen.getByRole('region', { name: 'Token & bloat budget' }))
+  expect(budget.getByText('On-demand')).toBeVisible()
+  expect(budget.getByText('Skipped bloat')).toBeVisible()
 })
 
 test('switches labels and catalog text, records the language in the URL, and remembers the choice', () => {
@@ -220,6 +223,7 @@ test('drawer shows setup overlap, steps with J and K, and adds to compare', () =
   library('&repo=security-audit-skill')
   render(<App />)
   const dialog = within(screen.getByRole('dialog', { name: 'Security Audit Skill' }))
+  expect(dialog.getByText('On-demand')).toBeVisible()
   const overlap = within(dialog.getByRole('region', { name: 'Setup overlap' }))
   expect(overlap.getByRole('button', { name: 'claude-bughunter' })).toBeVisible()
 
@@ -283,6 +287,7 @@ test('compares two ticked entries side by side and exports Markdown', async () =
   const table = within(screen.getByRole('table'))
   expect(table.getAllByRole('columnheader').map((th) => th.textContent)).toEqual(['', 'Claude BugHunter', 'Security Audit Skill'])
   expect(table.getByRole('rowheader', { name: /Verdict/ }).closest('tr')).toHaveAttribute('data-differs', 'true')
+  expect(table.getByRole('rowheader', { name: /Token cost/ }).closest('tr')).toHaveAttribute('data-differs', 'true')
 
   fireEvent.click(screen.getByRole('button', { name: 'Swap' }))
   expect(params().compare).toBe('security-audit-skill,claude-bughunter')

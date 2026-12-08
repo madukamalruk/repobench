@@ -1,4 +1,4 @@
-import { domainSchema, type Domain, type OverlapKind, type Platform, type RepoEntry } from '../data/schema'
+import { domainSchema, type Domain, type OverlapKind, type Platform, type RepoEntry, type TokenCost } from '../data/schema'
 
 /** The three agent platforms the personal setup runs. */
 export const stackPlatforms = ['antigravity', 'claude-code', 'codex'] as const satisfies readonly Platform[]
@@ -70,4 +70,32 @@ export function conditionalActive(repos: RepoEntry[]) {
 
 export function readyToAdopt(repos: RepoEntry[]) {
   return repos.filter((repo) => repo.verdict === 'install' && repo.status !== 'active' && repo.status !== 'archived')
+}
+
+export function tokenCostOf(entry: RepoEntry): TokenCost {
+  if (entry.tokenCost) return entry.tokenCost
+  if (entry.verdict === 'reference' || entry.entryType === 'tool') return 'zero'
+  if (entry.verdict === 'skip') return 'heavy'
+  return 'on-demand'
+}
+
+export function tokenBudgetSummary(repos: RepoEntry[]) {
+  const active = activeStack(repos)
+  let activeOnDemand = 0
+  let activeZero = 0
+  let activeAlwaysOn = 0
+
+  for (const repo of active) {
+    const cost = tokenCostOf(repo)
+    if (cost === 'zero') activeZero += 1
+    else if (cost === 'always-on') activeAlwaysOn += 1
+    else if (cost === 'on-demand') activeOnDemand += 1
+  }
+
+  return {
+    activeOnDemand,
+    activeZero,
+    activeAlwaysOn,
+    skippedBloat: repos.filter((repo) => repo.verdict === 'skip').length,
+  }
 }
