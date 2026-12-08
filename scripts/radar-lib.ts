@@ -35,6 +35,11 @@ export type ScreenedCandidate = Omit<Candidate, 'fork' | 'archived'> & {
   status: 'unreviewed'
   flags: Flag[]
   starsPerDay: number
+  discoveredDate?: string
+}
+
+export type ArchivedCandidate = Omit<ScreenedCandidate, 'discoveredDate'> & {
+  discoveredDate: string
 }
 
 const day = 24 * 60 * 60 * 1000
@@ -115,4 +120,59 @@ export function screenCandidates(candidates: Candidate[], { knownUrls, now, stal
   }
 
   return kept.sort((a, b) => b.stars - a.stars)
+}
+
+/**
+ * Merges newly screened candidates into the existing multi-day Radar archive without duplicates:
+ * - Already-catalogued repos (`knownUrls`) are pruned.
+ * - Previously discovered repos keep their original `discoveredDate` and refresh live stats.
+ * - Brand-new repos up to `maxDailyNew` get today's `discoveredDate`.
+ * - Entries older than `retentionDays` are pruned; output sorts newest date first, then stars desc.
+ */
+export function mergeRadarArchive(
+  existing: ArchivedCandidate[],
+  fresh: ScreenedCandidate[],
+  {
+    knownUrls,
+    now,
+    maxDailyNew,
+    retentionDays,
+    maxTotal,
+  }: {
+    knownUrls: string[]
+    now: Date
+    maxDailyNew: number
+    retentionDays: number
+    maxTotal: number
+  },
+): ArchivedCandidate[] {
+  const today = isoDate(now)
+  const cutoff = daysBefore(now, retentionDays).getTime()
+  const known = new Set(knownUrls.map(repoKey))
+  const byKey = new Map<string, ArchivedCandidate>()
+
+  for (const entry of existing) {
+    const key = repoKey(entry.url)
+    if (known.has(key) || byKey.has(key)) continue
+    const discoveredMs = Date.parse(`${entry.discoveredDate}T00:00:00Z`)
+    if (Number.isFinite(discoveredMs) && discoveredMs < cutoff) continue
+    byKey.set(key, entry)
+  }
+
+  let addedToday = 0
+  for (const candidate of fresh) {
+    const key = repoKey(candidate.url)
+    if (known.has(key)) continue
+    const prev = byKey.get(key)
+    if (prev) {
+      byKey.set(key, { ...candidate, discoveredDate: prev.discoveredDate })
+    } else if (addedToday < maxDailyNew) {
+      byKey.set(key, { ...candidate, discoveredDate: today })
+      addedToday += 1
+    }
+  }
+
+  return [...byKey.values()]
+    .sort((a, b) => b.discoveredDate.localeCompare(a.discoveredDate) || b.stars - a.stars)
+    .slice(0, maxTotal)
 }

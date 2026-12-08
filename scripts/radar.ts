@@ -7,7 +7,7 @@
  */
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
-import { buildQueries, normalizeItem, screenCandidates, type Candidate, type GitHubSearchItem } from './radar-lib.ts'
+import { buildQueries, mergeRadarArchive, normalizeItem, screenCandidates, type ArchivedCandidate, type Candidate, type GitHubSearchItem } from './radar-lib.ts'
 
 const settings = {
   topics: ['mcp', 'mcp-server', 'claude-code', 'claude-skills', 'agent-skills', 'codex', 'ai-agents'],
@@ -18,10 +18,28 @@ const settings = {
   spikeStarsPerDay: 150,
   perQuery: 50,
   maxCandidates: 40,
+  retentionDays: 30,
+  maxTotal: 400,
 }
 
 const root = new URL('../', import.meta.url)
 const output = process.argv[2] ?? 'radar-out/trending-candidates.json'
+
+async function readExistingArchive(targetPath: string, fallbackDate: string): Promise<ArchivedCandidate[]> {
+  try {
+    const raw = JSON.parse(await readFile(targetPath, 'utf8')) as {
+      generatedAt?: string
+      candidates?: Array<Omit<ArchivedCandidate, 'discoveredDate'> & { discoveredDate?: string }>
+    }
+    const defaultDate = (raw.generatedAt ?? fallbackDate).slice(0, 10)
+    return (raw.candidates ?? []).map((entry) => ({
+      ...entry,
+      discoveredDate: entry.discoveredDate ?? defaultDate,
+    }))
+  } catch {
+    return []
+  }
+}
 
 async function catalogueUrls() {
   const directory = new URL('src/data/repos/', root)
@@ -54,12 +72,21 @@ async function main() {
     if (index > 0) await pause(process.env.GITHUB_TOKEN ? 2_500 : 7_000)
     found.push(...(await search(query)).map(normalizeItem))
   }
-  const candidates = screenCandidates(found, { knownUrls: await catalogueUrls(), now, staleDays: settings.staleDays, spikeStarsPerDay: settings.spikeStarsPerDay }).slice(0, settings.maxCandidates)
-  const report = { generatedAt: now.toISOString(), settings, queries, count: candidates.length, candidates }
+  const knownUrls = await catalogueUrls()
+  const fresh = screenCandidates(found, { knownUrls, now, staleDays: settings.staleDays, spikeStarsPerDay: settings.spikeStarsPerDay })
   const target = resolve(process.cwd(), output)
+  const existing = await readExistingArchive(target, now.toISOString())
+  const candidates = mergeRadarArchive(existing, fresh, {
+    knownUrls,
+    now,
+    maxDailyNew: settings.maxCandidates,
+    retentionDays: settings.retentionDays,
+    maxTotal: settings.maxTotal,
+  })
+  const report = { generatedAt: now.toISOString(), settings, queries, count: candidates.length, candidates }
   await mkdir(dirname(target), { recursive: true })
   await writeFile(target, `${JSON.stringify(report, null, 2)}\n`)
-  console.log(`Radar wrote ${candidates.length} unreviewed candidates to ${output}`)
+  console.log(`Radar archive has ${candidates.length} unique unreviewed candidates in ${output}`)
 }
 
 main().catch((error: unknown) => {

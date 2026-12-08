@@ -1,5 +1,5 @@
 import { useState, type RefObject } from 'react'
-import { radarFeed } from '../data/radar'
+import { radarFeed, type RadarCandidate } from '../data/radar'
 import { RepoBenchIcon } from '../design-system/BrandAssets'
 import type { AppState } from '../hooks/useAppState'
 import { strings } from '../strings'
@@ -7,15 +7,32 @@ import { CopyCommandButton } from './CopyCommandButton'
 import { ExternalLink } from './ExternalLink'
 import { compactStars } from './Marks'
 
+function groupByDate(candidates: RadarCandidate[]): Array<{ date: string; items: RadarCandidate[] }> {
+  const map = new Map<string, RadarCandidate[]>()
+  for (const candidate of candidates) {
+    const bucket = map.get(candidate.discoveredDate) ?? []
+    bucket.push(candidate)
+    map.set(candidate.discoveredDate, bucket)
+  }
+  return [...map.entries()]
+    .sort(([a], [b]) => b.localeCompare(a))
+    .map(([date, items]) => ({ date, items }))
+}
+
 export function RadarView({ state, heading }: { state: AppState; heading: RefObject<HTMLHeadingElement | null> }) {
   const { language } = state
   const labels = strings[language]
   const [query, setQuery] = useState('')
   const [topic, setTopic] = useState('')
   const [cleanOnly, setCleanOnly] = useState(false)
+  const [selectedDate, setSelectedDate] = useState<string>('all')
+
+  const allGroups = groupByDate(radarFeed.candidates)
+  const latestDate = allGroups[0]?.date ?? ''
 
   const needle = query.trim().toLowerCase()
   const filtered = radarFeed.candidates.filter((candidate) => {
+    if (selectedDate !== 'all' && candidate.discoveredDate !== selectedDate) return false
     if (topic && !candidate.topics.includes(topic)) return false
     if (cleanOnly && (candidate.flags.includes('no-license') || candidate.flags.includes('thin-description'))) return false
     if (!needle) return true
@@ -26,6 +43,7 @@ export function RadarView({ state, heading }: { state: AppState; heading: RefObj
     )
   })
 
+  const visibleGroups = groupByDate(filtered)
   const scanDate = radarFeed.generatedAt.slice(0, 10)
 
   return (
@@ -68,67 +86,104 @@ export function RadarView({ state, heading }: { state: AppState; heading: RefObj
         </label>
       </div>
 
-      {filtered.length === 0 ? (
+      {allGroups.length > 0 && (
+        <div className="filters radar-dates" role="group" aria-label={labels.radarTitle}>
+          <button
+            type="button"
+            className="pill"
+            aria-pressed={selectedDate === 'all'}
+            onClick={() => setSelectedDate('all')}
+          >
+            {labels.radarAllDays} <span className="pill-count">{radarFeed.candidates.length}</span>
+          </button>
+          {allGroups.map(({ date, items }) => (
+            <button
+              key={date}
+              type="button"
+              className="pill"
+              aria-pressed={selectedDate === date}
+              onClick={() => setSelectedDate(selectedDate === date ? 'all' : date)}
+            >
+              {date === latestDate ? `${labels.radarLatestDay} · ${date}` : date}{' '}
+              <span className="pill-count">{items.length}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {visibleGroups.length === 0 ? (
         <p className="empty-state"><RepoBenchIcon name="search" size={20} />{labels.radarEmpty}</p>
       ) : (
-        <div className="radar-grid">
-          {filtered.map((candidate) => {
-            const auditPrompt = `Analyze ${candidate.id} (${candidate.url}) against my RepoBench setup using repobench-log, check token cost & overlap, and tell me whether to install or skip.`
-            return (
-              <article key={candidate.id} className="radar-card">
-                <div className="radar-card-head">
-                  <h2 className="radar-title">
-                    <ExternalLink url={candidate.url}>{candidate.id}</ExternalLink>
-                  </h2>
-                  <span className="radar-stats">
-                    <RepoBenchIcon name="star" size={13} />
-                    {compactStars.format(candidate.stars)}
-                    <span className="radar-vel">{labels.radarPerDay(candidate.starsPerDay)}</span>
-                  </span>
-                </div>
+        <div className="radar-groups">
+          {visibleGroups.map(({ date, items }) => (
+            <section key={date} className="radar-day-group" aria-labelledby={`radar-day-${date}`}>
+              <div className="radar-day-head">
+                <h2 id={`radar-day-${date}`} className="radar-day-title">
+                  {date === latestDate ? `${labels.radarLatestDay} · ${date}` : date}
+                </h2>
+                <span className="mono-note">{labels.radarDayCount(items.length)}</span>
+              </div>
+              <div className="radar-grid">
+                {items.map((candidate) => {
+                  const auditPrompt = `Analyze ${candidate.id} (${candidate.url}) against my RepoBench setup using repobench-log, check token cost & overlap, and tell me whether to install or skip.`
+                  return (
+                    <article key={candidate.id} className="radar-card">
+                      <div className="radar-card-head">
+                        <h3 className="radar-title">
+                          <ExternalLink url={candidate.url}>{candidate.id}</ExternalLink>
+                        </h3>
+                        <span className="radar-stats">
+                          <RepoBenchIcon name="star" size={13} />
+                          {compactStars.format(candidate.stars)}
+                          <span className="radar-vel">{labels.radarPerDay(candidate.starsPerDay)}</span>
+                        </span>
+                      </div>
 
-                <div className="radar-badges">
-                  <span className="kind-tag">{candidate.license ?? labels.radarFlags['no-license']}</span>
-                  {candidate.flags.map((flag) => (
-                    <span key={flag} className="flag-tag" data-flag={flag}>{labels.radarFlags[flag]}</span>
-                  ))}
-                </div>
+                      <div className="radar-badges">
+                        <span className="kind-tag">{candidate.license ?? labels.radarFlags['no-license']}</span>
+                        {candidate.flags.map((flag) => (
+                          <span key={flag} className="flag-tag" data-flag={flag}>{labels.radarFlags[flag]}</span>
+                        ))}
+                      </div>
 
-                <p className="radar-desc">{candidate.description || labels.radarNoDescription}</p>
+                      <p className="radar-desc">{candidate.description || labels.radarNoDescription}</p>
 
-                {candidate.topics.length > 0 && (
-                  <div className="chip-row">
-                    {candidate.topics.slice(0, 5).map((item) => (
-                      <button
-                        key={item}
-                        type="button"
-                        className="id-chip"
-                        aria-pressed={topic === item}
-                        onClick={() => setTopic(topic === item ? '' : item)}
-                      >
-                        {item}
-                      </button>
-                    ))}
-                  </div>
-                )}
+                      {candidate.topics.length > 0 && (
+                        <div className="chip-row">
+                          {candidate.topics.slice(0, 5).map((item) => (
+                            <button
+                              key={item}
+                              type="button"
+                              className="id-chip"
+                              aria-pressed={topic === item}
+                              onClick={() => setTopic(topic === item ? '' : item)}
+                            >
+                              {item}
+                            </button>
+                          ))}
+                        </div>
+                      )}
 
-                <div className="radar-actions">
-                  <span className="radar-link">
-                    <ExternalLink url={candidate.url}>
-                      {labels.repository}
-                      <RepoBenchIcon name="arrowUpRight" size={14} />
-                    </ExternalLink>
-                  </span>
-                  <CopyCommandButton
-                    command={auditPrompt}
-                    language={language}
-                    idleLabel={labels.radarAuditPrompt}
-                    copiedLabel={labels.radarPromptCopied}
-                  />
-                </div>
-              </article>
-            )
-          })}
+                      <div className="radar-actions">
+                        <span className="radar-link">
+                          <ExternalLink url={candidate.url}>
+                            {labels.repository}
+                            <RepoBenchIcon name="arrowUpRight" size={14} />
+                          </ExternalLink>
+                        </span>
+                        <CopyCommandButton
+                          command={auditPrompt}
+                          language={language}
+                          idleLabel={labels.radarAuditPrompt}
+                          copiedLabel={labels.radarPromptCopied}
+                        />
+                      </div>
+                    </article>
+                  )
+                })}
+              </div>
+            </section>
+          ))}
         </div>
       )}
     </main>

@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { buildQueries, normalizeItem, screenCandidates, type GitHubSearchItem } from '../../scripts/radar-lib'
+import { buildQueries, mergeRadarArchive, normalizeItem, screenCandidates, type ArchivedCandidate, type GitHubSearchItem } from '../../scripts/radar-lib'
 import { radarFeed, radarFeedSchema } from '../data/radar'
 
 const now = new Date('2026-12-04T00:00:00Z')
@@ -73,4 +73,59 @@ test('bundled radar feed satisfies the schema and count matches candidates', () 
   const parsed = radarFeedSchema.parse(radarFeed)
   expect(parsed.count).toBe(parsed.candidates.length)
   expect(parsed.candidates.every((candidate) => candidate.status === 'unreviewed')).toBe(true)
+  expect(new Set(parsed.candidates.map((c) => c.id)).size).toBe(parsed.candidates.length)
+})
+
+test('mergeRadarArchive accumulates daily repos without duplicates and prunes catalogued/expired entries', () => {
+  const day1 = new Date('2026-12-08T03:00:00Z')
+  const day2 = new Date('2026-12-09T03:00:00Z')
+
+  const existing: ArchivedCandidate[] = [
+    {
+      ...normalizeItem(item({ full_name: 'acme/day1-repo', html_url: 'https://github.com/acme/day1-repo', stargazers_count: 200 })),
+      status: 'unreviewed',
+      flags: [],
+      starsPerDay: 5,
+      discoveredDate: '2026-12-08',
+    },
+    {
+      ...normalizeItem(item({ full_name: 'acme/expired', html_url: 'https://github.com/acme/expired' })),
+      status: 'unreviewed',
+      flags: [],
+      starsPerDay: 2,
+      discoveredDate: '2026-10-01',
+    },
+    {
+      ...normalizeItem(item({ full_name: 'upstash/context7', html_url: 'https://github.com/upstash/context7' })),
+      status: 'unreviewed',
+      flags: [],
+      starsPerDay: 10,
+      discoveredDate: '2026-12-08',
+    },
+  ]
+
+  const fresh = screenCandidates([
+    item({ full_name: 'acme/day1-repo', html_url: 'https://github.com/acme/day1-repo', stargazers_count: 350 }),
+    item({ full_name: 'acme/day2-new', html_url: 'https://github.com/acme/day2-new', stargazers_count: 500 }),
+  ].map(normalizeItem), {
+    knownUrls: ['https://github.com/upstash/context7'],
+    now: day2,
+    staleDays: 30,
+    spikeStarsPerDay: 150,
+  })
+
+  const merged = mergeRadarArchive(existing, fresh, {
+    knownUrls: ['https://github.com/upstash/context7'],
+    now: day2,
+    maxDailyNew: 40,
+    retentionDays: 30,
+    maxTotal: 400,
+  })
+
+  expect(merged.map((c) => `${c.discoveredDate}:${c.id}`)).toEqual([
+    '2026-12-09:acme/day2-new',
+    '2026-12-08:acme/day1-repo',
+  ])
+  expect(merged.find((c) => c.id === 'acme/day1-repo')?.stars).toBe(350)
+  expect(day1.toISOString().slice(0, 10)).toBe('2026-12-08')
 })

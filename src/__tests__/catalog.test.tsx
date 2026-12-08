@@ -414,6 +414,7 @@ test('radar tab renders trending feed, filters candidates, and copies audit prom
 
   expect(screen.getByRole('heading', { level: 1, name: 'Trending Radar' })).toBeVisible()
   expect(screen.getByText(`${radarFeed.candidates.length} of ${radarFeed.candidates.length} candidates`)).toBeVisible()
+  expect(screen.getByRole('button', { name: new RegExp(`All days ${radarFeed.candidates.length}`) })).toHaveAttribute('aria-pressed', 'true')
 
   const first = radarFeed.candidates[0]
   if (first) {

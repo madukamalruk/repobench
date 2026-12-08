@@ -222,7 +222,12 @@ button.id-chip:hover { border-color: var(--rb-border-strong); color: var(--rb-te
 /* ---------- Radar ---------- */
 
 .radar-header-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--rb-space-3); }
-.radar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--rb-space-4); margin-block-start: var(--rb-space-4); }
+.radar-dates { margin-block-start: var(--rb-space-1); }
+.radar-groups { display: grid; gap: var(--rb-space-6); margin-block-start: var(--rb-space-4); }
+.radar-day-group { display: grid; gap: var(--rb-space-3); }
+.radar-day-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--rb-space-3); padding-block-end: var(--rb-space-2); border-block-end: 1px solid var(--rb-border-subtle); }
+.radar-day-title { margin: 0; font-family: var(--rb-font-mono); font-size: 14px; font-weight: 650; }
+.radar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--rb-space-4); }
 .radar-card {
   display: flex; flex-direction: column; gap: var(--rb-space-3); padding: var(--rb-space-4);
   border: 1px solid var(--rb-border-subtle); border-radius: var(--rb-radius-lg); background: var(--rb-surface);

@@ -146,6 +146,9 @@ const en = {
   radarNoDescription: 'No description provided upstream.',
   radarAuditPrompt: 'Copy audit prompt',
   radarPromptCopied: 'Prompt copied',
+  radarAllDays: 'All days',
+  radarLatestDay: 'Latest',
+  radarDayCount: (n: number) => `${n} new`,
   radarFlags: {
     'star-spike': 'Star spike',
     'no-license': 'No license',
@@ -299,6 +302,9 @@ const si: Strings = {
   radarNoDescription: 'Upstream description එකක් දාලා නෑ.',
   radarAuditPrompt: 'Audit prompt copy',
   radarPromptCopied: 'Prompt copy වුණා',
+  radarAllDays: 'දවස් ඔක්කොම',
+  radarLatestDay: 'අලුත්ම දවස',
+  radarDayCount: (n: number) => `අලුත් ${n}ක්`,
   radarFlags: {
     'star-spike': 'Star spike',
     'no-license': 'License නෑ',

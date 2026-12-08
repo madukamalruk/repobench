@@ -43,9 +43,8 @@ RepoBench එකෙන් Instagram, YouTube, සහ GitHub හරහා හම�
 [`.github/workflows/radar.yml`](.github/workflows/radar.yml) runs [`scripts/radar.ts`](scripts/radar.ts) daily at `03:00 UTC` (and on manual `workflow_dispatch`):
 
 1. Searches GitHub for fast-moving repos across agent-tooling topics (`mcp`, `mcp-server`, `claude-code`, `claude-skills`, `agent-skills`, `codex`, `ai-agents`).
-2. Filters out forks, archived, stale, and already-catalogued entries (`src/data/repos/*.json`).
-3. Flags `star-spike`, `no-license`, and `thin-description` noise, caps the feed at the top 40 candidates, and updates [`src/data/radar-candidates.json`](src/data/radar-candidates.json).
-4. Runs `npm ci`, tests, lint, and `GITHUB_PAGES=true npm run build` to deploy the refreshed **Radar** tab to GitHub Pages automatically — without ever polluting curated `src/data/repos/` entries.
+2. Deduplicates against both the curated Library (`src/data/repos/*.json`) and previously archived Radar dates — keeping each repo under its original `discoveredDate` while refreshing live star counts (up to 40 new discoveries per day, 30-day rolling history).
+3. Flags `star-spike`, `no-license`, and `thin-description` noise, groups candidates day-by-day in [`src/data/radar-candidates.json`](src/data/radar-candidates.json), and runs `npm ci`, tests, lint, and `GITHUB_PAGES=true npm run build` to deploy the refreshed **Radar** tab automatically.
 
 Run Radar manually with Node 22.18+:
 

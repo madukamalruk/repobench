@@ -15,6 +15,7 @@ const candidateSchema = z.strictObject({
   status: z.literal('unreviewed'),
   flags: z.array(flagSchema),
   starsPerDay: z.number().nonnegative(),
+  discoveredDate: z.iso.date(),
 })
 
 export const radarFeedSchema = z.strictObject({
@@ -28,6 +29,8 @@ export const radarFeedSchema = z.strictObject({
     spikeStarsPerDay: z.number(),
     perQuery: z.number(),
     maxCandidates: z.number().optional(),
+    retentionDays: z.number().optional(),
+    maxTotal: z.number().optional(),
   }),
   queries: z.array(z.string()),
   count: z.int().nonnegative(),
