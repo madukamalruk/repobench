@@ -54,31 +54,43 @@ async function fetchReadmeSnippet(repoId: string): Promise<string> {
 
 async function summarizeWithGemini(candidate: ArchivedCandidate, readme: string, apiKey: string): Promise<DevPulseSummary> {
   const prompt = buildGeminiPrompt(candidate, readme)
-  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': apiKey,
-    },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.3,
-      },
-    }),
-  })
+  const delaysMs = [3_000, 8_000, 15_000]
 
-  if (!response.ok) {
+  for (let attempt = 0; attempt <= delaysMs.length; attempt += 1) {
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': apiKey,
+      },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.3,
+        },
+      }),
+    })
+
+    if (response.ok) {
+      const data = (await response.json()) as {
+        candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>
+      }
+      const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text ?? ''
+      return parseGeminiSummary(rawText, candidate.description || 'Trending GitHub repository.')
+    }
+
     const errText = await response.text()
+    const retryable = response.status === 429 || response.status >= 500
+    if (retryable && attempt < delaysMs.length) {
+      console.warn(`Gemini temporary ${response.status} for ${candidate.id}; retrying in ${delaysMs[attempt] / 1000}s...`)
+      await pause(delaysMs[attempt])
+      continue
+    }
     throw new Error(`Gemini API failed (${response.status}): ${errText.slice(0, 200)}`)
   }
 
-  const data = (await response.json()) as {
-    candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>
-  }
-  const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text ?? ''
-  return parseGeminiSummary(rawText, candidate.description || 'Trending GitHub repository.')
+  throw new Error('Gemini API failed after retries.')
 }
 
 async function sendTelegramMessage(text: string, botToken: string, chatId: string): Promise<void> {
