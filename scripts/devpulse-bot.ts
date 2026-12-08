@@ -22,6 +22,7 @@ const radarPath = resolve(root, 'src/data/radar-candidates.json')
 const postedPath = resolve(root, 'src/data/devpulse-posted.json')
 const dryRun = process.argv.includes('--dry-run') || process.env.DEVPULSE_DRY_RUN === '1'
 const maxPosts = Math.max(1, Number.parseInt(process.env.DEVPULSE_MAX_POSTS ?? '5', 10) || 5)
+const geminiModel = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'
 
 const pause = (ms: number) => new Promise((done) => setTimeout(done, ms))
 
@@ -53,7 +54,7 @@ async function fetchReadmeSnippet(repoId: string): Promise<string> {
 
 async function summarizeWithGemini(candidate: ArchivedCandidate, readme: string, apiKey: string): Promise<DevPulseSummary> {
   const prompt = buildGeminiPrompt(candidate, readme)
-  const response = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${geminiModel}:generateContent`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
