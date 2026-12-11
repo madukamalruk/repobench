@@ -69,7 +69,7 @@ export function LibraryView({ state, results, heading, search, notice }: {
     <main id="content" className="page-width library">
       <div className="page-title">
         <h1 ref={heading} tabIndex={-1}>{labels.libraryTitle}</h1>
-        <p className="mono-note" role="status">{labels.results(results.length, catalog.length)}</p>
+        <p className="meta" role="status">{labels.results(results.length, catalog.length)}</p>
       </div>
 
       <div className="toolbar">
@@ -131,7 +131,7 @@ function CompareTray({ state, notice }: { state: AppState; notice: string }) {
   const labels = strings[language]
   return (
     <section className="compare-tray" aria-label={labels.compare}>
-      <span className="mono-strong">{labels.selected(compare.length)}</span>
+      <span className="meta-strong">{labels.selected(compare.length)}</span>
       {compare.map((id) => (
         <span key={id} className="tray-chip">
           {id}

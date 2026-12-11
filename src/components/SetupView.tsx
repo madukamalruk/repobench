@@ -53,7 +53,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
         <section className="panel coverage" aria-labelledby="coverage-heading">
           <div className="panel-head">
             <h2 id="coverage-heading">{labels.coverageTitle}</h2>
-            <span className="mono-note">{labels.coverageHint}</span>
+            <span className="meta">{labels.coverageHint}</span>
           </div>
           <div className="coverage-row coverage-columns" aria-hidden="true">
             <span>{labels.colDomain}</span><span>{labels.colActiveTools}</span>
@@ -69,7 +69,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
                     <svg className="chevron" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
                     <span>
                       <span className="domain-name">{domains[row.domain][language]}</span>
-                      <span className="mono-note">{labels.activeCount(row.tools.length)}</span>
+                      <span className="meta">{labels.activeCount(row.tools.length)}</span>
                     </span>
                   </button>
                   <div className="chip-row">
@@ -83,7 +83,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
                       {count === 0 && row.tools.length > 0
                         ? <span className="gap-chip">{`${count}/${row.tools.length} ${labels.gap}`}</span>
                         : <>
-                            <span className="mono-strong">{`${count}/${row.tools.length}`}</span>
+                            <span className="meta-strong">{`${count}/${row.tools.length}`}</span>
                             <span className="bar" aria-hidden="true"><span style={{ inlineSize: percent(count, row.tools.length) }} /></span>
                           </>}
                     </div>
@@ -115,7 +115,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
           <section className="panel" aria-labelledby="overlap-heading">
             <div className="panel-head">
               <h2 id="overlap-heading">{labels.overlapWatch}</h2>
-              <span className="mono-note">{labels.pairs(pairs.length)}</span>
+              <span className="meta">{labels.pairs(pairs.length)}</span>
             </div>
             <ul className="overlap-list">
               {pairs.map(({ a, b, kind, note }) => (
@@ -137,7 +137,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
           <section className="panel" aria-labelledby="conditional-heading">
             <div className="panel-head">
               <h2 id="conditional-heading">{labels.conditionalTitle}</h2>
-              <span className="mono-note">{conditional.length}</span>
+              <span className="meta">{conditional.length}</span>
             </div>
             <p className="panel-note">{labels.conditionalNote}</p>
             <div className="chip-row">
@@ -152,7 +152,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
           <section className="panel" aria-labelledby="adopt-heading">
             <div className="panel-head">
               <h2 id="adopt-heading">{labels.adoptTitle}</h2>
-              <span className="mono-note">{adopt.length}</span>
+              <span className="meta">{adopt.length}</span>
             </div>
             {adopt.length === 0 && <p className="panel-note">{labels.noneReady}</p>}
             {adopt.map((tool) => (
@@ -175,7 +175,7 @@ export function SetupView({ state, heading }: { state: AppState; heading: RefObj
           <section className="panel" aria-labelledby="budget-heading">
             <div className="panel-head">
               <h2 id="budget-heading">{labels.tokenBudgetTitle}</h2>
-              <span className="mono-note">{active.length}</span>
+              <span className="meta">{active.length}</span>
             </div>
             <p className="panel-note">{labels.tokenBudgetNote}</p>
             <dl className="budget-list">
