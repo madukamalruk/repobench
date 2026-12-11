@@ -58,7 +58,7 @@ export function CompareView({ state, heading }: { state: AppState; heading: RefO
           {labels.onlyDifferences}
         </label>
         <button type="button" className="secondary-button" disabled={!a || !b} onClick={copy}>{labels.copyMarkdown}</button>
-        <span className="mono-note" role="status">{copyStatus}</span>
+        <span className="meta" role="status">{copyStatus}</span>
       </div>
 
       {a && b ? (

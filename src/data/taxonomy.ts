@@ -1,54 +1,59 @@
 import type { Category, Domain, EntryType, Platform, Status, Verdict } from './schema'
 
+/** Labels only. Colour lives in tokens.css, never here. */
 type TaxonomyItem = {
   en: string
   si: string
-  color: `#${string}`
 }
 
 export const categories = {
-  'agent-workflows': { en: 'Agent workflows', si: 'Agent වැඩ ප්‍රවාහ', color: '#5b21b6' },
-  'web-research': { en: 'Web & research', si: 'Web සහ පර්යේෂණ', color: '#075985' },
-  'developer-tooling': { en: 'Developer tools', si: 'Developer මෙවලම්', color: '#1e40af' },
-  'data-engineering': { en: 'Data engineering', si: 'දත්ත ඉංජිනේරුකරණය', color: '#115e59' },
-  'security-osint': { en: 'Security & OSINT', si: 'ආරක්ෂාව සහ OSINT', color: '#9f1239' },
-  'model-training': { en: 'Model training & infrastructure', si: 'Model පුහුණුව සහ යටිතල පහසුකම්', color: '#92400e' },
-  'local-inference': { en: 'Local inference', si: 'උපාංගයේ inference', color: '#3730a3' },
-  'audio-speech': { en: 'Audio & speech', si: 'හඬ සහ කථනය', color: '#86198f' },
-  'image-video': { en: 'Image & video', si: 'රූප සහ වීඩියෝ', color: '#9d174d' },
-  productivity: { en: 'Productivity', si: 'කාර්යක්ෂමතාව', color: '#166534' },
+  'agent-workflows': { en: 'Agent workflows', si: 'Agent වැඩ ප්‍රවාහ' },
+  'web-research': { en: 'Web & research', si: 'Web සහ පර්යේෂණ' },
+  'developer-tooling': { en: 'Developer tools', si: 'Developer මෙවලම්' },
+  'data-engineering': { en: 'Data engineering', si: 'දත්ත ඉංජිනේරුකරණය' },
+  'security-osint': { en: 'Security & OSINT', si: 'ආරක්ෂාව සහ OSINT' },
+  'model-training': { en: 'Model training & infrastructure', si: 'Model පුහුණුව සහ යටිතල පහසුකම්' },
+  'local-inference': { en: 'Local inference', si: 'උපාංගයේ inference' },
+  'audio-speech': { en: 'Audio & speech', si: 'හඬ සහ කථනය' },
+  'image-video': { en: 'Image & video', si: 'රූප සහ වීඩියෝ' },
+  productivity: { en: 'Productivity', si: 'කාර්යක්ෂමතාව' },
 } satisfies Record<Category, TaxonomyItem>
 
 export const platforms = {
-  antigravity: { en: 'Antigravity', si: 'Antigravity', color: '#3730a3' },
-  'claude-code': { en: 'Claude Code', si: 'Claude Code', color: '#9a3412' },
-  codex: { en: 'Codex', si: 'Codex', color: '#334155' },
-  cursor: { en: 'Cursor', si: 'Cursor', color: '#3f3f46' },
-  windsurf: { en: 'Windsurf', si: 'Windsurf', color: '#115e59' },
-  cli: { en: 'CLI', si: 'CLI', color: '#166534' },
-  'web-library': { en: 'Web / Library', si: 'Web / Library', color: '#075985' },
+  antigravity: { en: 'Antigravity', si: 'Antigravity' },
+  'claude-code': { en: 'Claude Code', si: 'Claude Code' },
+  codex: { en: 'Codex', si: 'Codex' },
+  cursor: { en: 'Cursor', si: 'Cursor' },
+  windsurf: { en: 'Windsurf', si: 'Windsurf' },
+  cli: { en: 'CLI', si: 'CLI' },
+  'web-library': { en: 'Web / Library', si: 'Web / Library' },
 } satisfies Record<Platform, TaxonomyItem>
 
 export const entryTypes = {
-  skill: { en: 'Skill', si: 'Agent Skill', color: '#5b21b6' },
-  repo: { en: 'Repository', si: 'Repository', color: '#334155' },
-  mcp: { en: 'MCP server', si: 'MCP server', color: '#075985' },
-  character: { en: 'Character', si: 'චරිතය', color: '#86198f' },
-  tool: { en: 'Tool', si: 'මෙවලම', color: '#115e59' },
+  skill: { en: 'Skill', si: 'Agent Skill' },
+  repo: { en: 'Repository', si: 'Repository' },
+  mcp: { en: 'MCP server', si: 'MCP server' },
+  character: { en: 'Character', si: 'චරිතය' },
+  tool: { en: 'Tool', si: 'මෙවලම' },
 } satisfies Record<EntryType, TaxonomyItem>
 
+/**
+ * Verdicts keep their English word in both languages (Bench 2 decision): they are technical terms, they match
+ * the README and audit prompts, and badges stay the same width. `meaning` carries the Sinhala gloss for tooltips
+ * and the legend.
+ */
 export const verdicts = {
-  install: { en: 'Install', si: 'ස්ථාපනය කරන්න', color: '#166534' },
-  conditional: { en: 'Conditional', si: 'කොන්දේසි සහිතව', color: '#92400e' },
-  skip: { en: 'Skip', si: 'මඟ හරින්න', color: '#991b1b' },
-  reference: { en: 'Reference', si: 'යොමුවක් ලෙස', color: '#334155' },
-} satisfies Record<Verdict, TaxonomyItem>
+  install: { en: 'Install', si: 'Install', meaning: 'Setup එකට දාන්න' },
+  conditional: { en: 'Conditional', si: 'Conditional', meaning: 'කොන්දේසි එක්ක විතරක් දාන්න' },
+  skip: { en: 'Skip', si: 'Skip', meaning: 'දාන්න එපා' },
+  reference: { en: 'Reference', si: 'Reference', meaning: 'දාන්නේ නෑ, reference එකක් විතරයි' },
+} satisfies Record<Verdict, TaxonomyItem & { meaning: string }>
 
 export const statuses = {
-  active: { en: 'Active', si: 'භාවිතයේ', color: '#166534' },
-  tried: { en: 'Tried', si: 'අත්හදා බැලූ', color: '#5b21b6' },
-  saved: { en: 'Saved', si: 'සුරැකි', color: '#075985' },
-  archived: { en: 'Archived', si: 'සංරක්ෂිත', color: '#475569' },
+  active: { en: 'Active', si: 'භාවිතයේ' },
+  tried: { en: 'Tried', si: 'අත්හදා බැලූ' },
+  saved: { en: 'Saved', si: 'සුරැකි' },
+  archived: { en: 'Archived', si: 'සංරක්ෂිත' },
 } satisfies Record<Status, TaxonomyItem>
 
 export const domains = {
