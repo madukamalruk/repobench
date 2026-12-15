@@ -54,8 +54,8 @@ export function RadarView({ state, heading }: { state: AppState; heading: RefObj
           <h1 ref={heading} tabIndex={-1}>{labels.radarTitle}</h1>
         </div>
         <div className="radar-header-meta">
-          <span className="mono-note">{labels.radarUpdated(scanDate)}</span>
-          <span className="mono-note" role="status">{labels.radarCount(filtered.length, radarFeed.candidates.length)}</span>
+          <span className="meta">{labels.radarUpdated(scanDate)}</span>
+          <span className="meta" role="status">{labels.radarCount(filtered.length, radarFeed.candidates.length)}</span>
         </div>
         <p className="lede">{labels.radarIntro}</p>
       </div>
@@ -121,7 +121,7 @@ export function RadarView({ state, heading }: { state: AppState; heading: RefObj
                 <h2 id={`radar-day-${date}`} className="radar-day-title">
                   {date === latestDate ? `${labels.radarLatestDay} · ${date}` : date}
                 </h2>
-                <span className="mono-note">{labels.radarDayCount(items.length)}</span>
+                <span className="meta">{labels.radarDayCount(items.length)}</span>
               </div>
               <div className="radar-grid">
                 {items.map((candidate) => {

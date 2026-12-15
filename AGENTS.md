@@ -4,7 +4,7 @@ Public, bilingual (`EN` | `සිංහල + EN`) curated catalog of AI skills, 
 
 ## Tech Stack (Pinned)
 - **Build & UI:** Vite 6+ + React 19+ + TypeScript 5+
-- **Styling:** Tailwind CSS v4 (`tailwindcss` + `@tailwindcss/vite`)
+- **Styling:** Plain CSS design system in `src/design-system/` (`reset.css`, `tokens.css`, `bench.css`); no Tailwind
 - **Validation:** Zod (schema validation for `src/data/repos/*.json`)
 - **Testing:** Vitest + Testing Library (unit & data schema validation)
 - **Hosting:** GitHub Pages via GitHub Actions (static build, no Vercel)

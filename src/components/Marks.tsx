@@ -17,7 +17,12 @@ export function VerdictGlyph({ verdict }: { verdict: Verdict }) {
 
 export function VerdictBadge({ verdict, language }: { verdict: Verdict; language: Language }) {
   return (
-    <span className="verdict-badge" data-verdict={verdict}>
+    <span
+      className="verdict-badge"
+      data-verdict={verdict}
+      lang="en"
+      title={language === 'si' ? verdicts[verdict].meaning : undefined}
+    >
       <VerdictGlyph verdict={verdict} />{verdicts[verdict][language]}
     </span>
   )

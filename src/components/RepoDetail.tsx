@@ -68,7 +68,7 @@ export function RepoDetail({ repo, language, onLanguageChange, onClose, fallback
         <VerdictBadge verdict={repo.verdict} language={language} />
         <FitMarks repo={repo} language={language} />
         <span className="token-chip" data-cost={tokenCost}>{labels.tokenCosts[tokenCost]}</span>
-        <span className="mono-note">{compactStars.format(repo.stars)} / {repo.license}</span>
+        <span className="meta">{compactStars.format(repo.stars)} / {repo.license}</span>
       </div>
 
       <section className="verdict-callout" data-verdict={repo.verdict} aria-labelledby="detail-why">
@@ -141,7 +141,7 @@ export function RepoDetail({ repo, language, onLanguageChange, onClose, fallback
           <ExternalLink url={repo.sourceDiscovered}>{labels.source} <span aria-hidden="true">↗</span></ExternalLink>
         )}
       </div>
-      <p className="mono-note step-hint">{labels.stepHint}</p>
+      <p className="meta step-hint">{labels.stepHint}</p>
     </Modal>
   )
 }

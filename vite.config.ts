@@ -1,5 +1,4 @@
 import { readdir, readFile } from 'node:fs/promises'
-import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 import { parseRepoEntry, validateCatalogLinks, type RepoEntry } from './src/data/schema'
@@ -41,5 +40,5 @@ export default defineConfig({
     transformIndexHtml(html) {
       return html.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '')
     },
-  }, react(), tailwindcss(), validateCatalog()],
+  }, react(), validateCatalog()],
 })
