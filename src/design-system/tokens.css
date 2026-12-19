@@ -1,4 +1,20 @@
-/* RepoBench "Bench" tokens. Hairlines instead of shadows, one cobalt accent, system fonts only. */
+/* RepoBench "Bench 2" tokens. Hairlines instead of shadows, one cobalt accent, system Latin, self-hosted Sinhala. */
+
+/*
+  Sinhala web font: Noto Sans Sinhala (SIL OFL 1.1), variable weight 400–700, subset to the Sinhala block
+  plus ZWNJ/ZWJ. unicode-range keeps Latin in the system face, so the file loads only when Sinhala is drawn.
+  size-adjust: Noto's Sinhala body is 0.612 em against Noto's own Latin x-height of 0.536 em; the system
+  Latin faces sit near 0.50–0.52 em, so 94% keeps Noto's designed Sinhala-to-Latin balance in mixed lines.
+*/
+@font-face {
+  font-family: "RB Sinhala";
+  src: url("../assets/fonts/noto-sans-sinhala-subset.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0D80-0DFF, U+200C-200D;
+  size-adjust: 94%;
+}
 
 :root {
   color-scheme: light;
@@ -6,8 +22,9 @@
   --rb-canvas: #F7F7F5;
   --rb-surface: #FFFFFF;
   --rb-elevated: #F1F1EE;
-  --rb-border-subtle: #E3E3DE;
-  --rb-border-strong: #8A8A83;
+  --rb-border-subtle: #E3E3DE;   /* hairlines only: decorative, no contrast minimum */
+  --rb-border-control: #8A8A83;  /* inputs, off marks, checkboxes: 3.47:1 on surface */
+  --rb-border-strong: var(--rb-border-control);
   --rb-text: #141412;
   --rb-text-2: #4A4A45;
   --rb-text-3: #63635C;
@@ -24,11 +41,20 @@
   --rb-reference-bg: #EEEEEC; --rb-reference-border: #D2D2CD; --rb-reference-text: #3F3F3A;
   --rb-skip-bg: #FBE9EA; --rb-skip-border: #EFBFC3; --rb-skip-text: #8A1C2B;
 
-  --rb-radius-sm: 5px;
-  --rb-radius-md: 8px;
-  --rb-radius-lg: 12px;
-  --rb-radius-pill: 999px;
+  /* Radar: unreviewed candidates, never a verdict. Text 8.63:1, border 3.65:1. */
+  --rb-radar-bg: #F1EEFB; --rb-radar-border: #8B78D6; --rb-radar-text: #4C2C99;
 
+  /* Radius by role. The sm/md/lg names are aliases kept until every component uses roles. */
+  --rb-radius-chip: 5px;
+  --rb-radius-control: 8px;
+  --rb-radius-panel: 12px;
+  --rb-radius-sheet: 16px;
+  --rb-radius-pill: 999px;
+  --rb-radius-sm: var(--rb-radius-chip);
+  --rb-radius-md: var(--rb-radius-control);
+  --rb-radius-lg: var(--rb-radius-panel);
+
+  --rb-space-0: 2px;
   --rb-space-1: 4px;
   --rb-space-2: 8px;
   --rb-space-3: 12px;
@@ -36,6 +62,12 @@
   --rb-space-5: 24px;
   --rb-space-6: 32px;
   --rb-space-7: 48px;
+  --rb-space-8: 64px;
+
+  --rb-gap-inline: var(--rb-space-2);
+  --rb-gap-stack: var(--rb-space-3);
+  --rb-pad-panel: 20px;
+  --rb-gap-section: var(--rb-space-6);
 
   --rb-target: 40px;
   --rb-pill: 32px;
@@ -43,13 +75,10 @@
   --rb-page-gutter: clamp(16px, 4vw, 40px);
   --rb-header-height: 60px;
 
-  --rb-font-sinhala: "Noto Sans Sinhala", "Iskoola Pota", "Nirmala UI", sans-serif;
-  --rb-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, var(--rb-font-sinhala), sans-serif;
+  /* Latin stays in the system face; only Sinhala code points reach "RB Sinhala". Mono never carries Sinhala. */
+  --rb-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "RB Sinhala", "Noto Sans Sinhala", "Nirmala UI", sans-serif;
+  --rb-font-system: system-ui, -apple-system, "Segoe UI", Roboto, "Nirmala UI", "Iskoola Pota", sans-serif;
   --rb-font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Menlo, Consolas, monospace;
-  --rb-font-body: var(--rb-font-sans);
-  --rb-text-body: 14px;
-  --rb-leading-body: 1.55;
-  --rb-tracking-title: -0.015em;
 
   --rb-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --rb-ease-in: cubic-bezier(0.55, 0, 1, 0.45);
@@ -64,7 +93,7 @@
   --rb-surface: #121214;
   --rb-elevated: #19191C;
   --rb-border-subtle: #26262A;
-  --rb-border-strong: #6C6C75;
+  --rb-border-control: #6C6C75;  /* 3.60:1 on surface */
   --rb-text: #EDEDEE;
   --rb-text-2: #B6B6BC;
   --rb-text-3: #8F8F97;
@@ -80,20 +109,67 @@
   --rb-conditional-bg: #2A2112; --rb-conditional-border: #5E4A22; --rb-conditional-text: #F0CF8A;
   --rb-reference-bg: #1F1F23; --rb-reference-border: #3A3A40; --rb-reference-text: #C9C9CF;
   --rb-skip-bg: #2E171B; --rb-skip-border: #64303A; --rb-skip-text: #F3AEB6;
+
+  --rb-radar-bg: #1E1830; --rb-radar-border: #7E6BC4; --rb-radar-text: #C8B8FF;
 }
 
-/* Sinhala reads at 15px with an open line height; never letter-spaced or uppercased. */
-:lang(si) {
-  --rb-font-body: var(--rb-font-sinhala), var(--rb-font-sans);
-  --rb-text-body: 15px;
-  --rb-leading-body: 1.8;
+/*
+  Type roles. Components set `font: var(--rb-type-<role>)` and never a raw px size.
+  Each script has its own size, line height and weight; the roles are rebuilt at every [lang] boundary,
+  so an English island inside a Sinhala page (and the reverse) gets its own script's values.
+*/
+:root, [lang|="en"] {
+  --rb-size-caption: 12px;  --rb-line-caption: 16px;  --rb-weight-caption: 500;
+  --rb-size-label: 13px;    --rb-line-label: 18px;    --rb-weight-label: 550;
+  --rb-size-body-sm: 13px;  --rb-line-body-sm: 20px;  --rb-weight-body-sm: 400;
+  --rb-size-body: 14px;     --rb-line-body: 22px;     --rb-weight-body: 400;
+  --rb-size-lede: 16px;     --rb-line-lede: 26px;     --rb-weight-lede: 400;
+  --rb-size-title-sm: 15px; --rb-line-title-sm: 22px; --rb-weight-title-sm: 650;
+  --rb-size-title: 20px;    --rb-line-title: 26px;    --rb-weight-title: 650;
+  --rb-size-display: clamp(28px, 3.2vw, 36px); --rb-line-display: 1.15; --rb-weight-display: 650;
+  /* Emphasis inside a role (names, counts, badges). Sinhala caps at 600 so counters of ම and ඹ stay open. */
+  --rb-weight-strong: 650;
+  --rb-weight-semibold: 600;
+  --rb-tracking-title: -0.015em;
+}
+
+/* Sinhala: one step larger and much taller lines, because vowel signs sit above and below the base glyph. */
+[lang|="si"] {
+  --rb-size-caption: 13px;  --rb-line-caption: 22px;  --rb-weight-caption: 500;
+  --rb-size-label: 14px;    --rb-line-label: 24px;    --rb-weight-label: 550;
+  --rb-size-body-sm: 14px;  --rb-line-body-sm: 24px;  --rb-weight-body-sm: 400;
+  --rb-size-body: 15px;     --rb-line-body: 27px;     --rb-weight-body: 400;
+  --rb-size-lede: 17px;     --rb-line-lede: 30px;     --rb-weight-lede: 400;
+  --rb-size-title-sm: 16px; --rb-line-title-sm: 26px; --rb-weight-title-sm: 600;
+  --rb-size-title: 21px;    --rb-line-title: 30px;    --rb-weight-title: 600;
+  --rb-size-display: clamp(26px, 3vw, 32px); --rb-line-display: 1.4; --rb-weight-display: 600;
+  --rb-weight-strong: 600;
+  --rb-weight-semibold: 600;
+  /* Sinhala has no letter-spacing, no uppercase and no true italic (a synthetic slant breaks conjuncts). */
   --rb-tracking-title: 0;
+  font-synthesis-style: none;
 }
 
-:lang(en) {
-  --rb-font-body: var(--rb-font-sans);
+:root, [lang] {
+  --rb-type-caption: var(--rb-weight-caption) var(--rb-size-caption) / var(--rb-line-caption) var(--rb-font-sans);
+  --rb-type-label: var(--rb-weight-label) var(--rb-size-label) / var(--rb-line-label) var(--rb-font-sans);
+  --rb-type-body-sm: var(--rb-weight-body-sm) var(--rb-size-body-sm) / var(--rb-line-body-sm) var(--rb-font-sans);
+  --rb-type-body: var(--rb-weight-body) var(--rb-size-body) / var(--rb-line-body) var(--rb-font-sans);
+  --rb-type-lede: var(--rb-weight-lede) var(--rb-size-lede) / var(--rb-line-lede) var(--rb-font-sans);
+  --rb-type-title-sm: var(--rb-weight-title-sm) var(--rb-size-title-sm) / var(--rb-line-title-sm) var(--rb-font-sans);
+  --rb-type-title: var(--rb-weight-title) var(--rb-size-title) / var(--rb-line-title) var(--rb-font-sans);
+  --rb-type-display: var(--rb-weight-display) var(--rb-size-display) / var(--rb-line-display) var(--rb-font-sans);
+  /* Slugs, commands, kbd and ids: Latin identifiers only. */
+  --rb-type-mono: 500 12px / 18px var(--rb-font-mono);
 }
+
+/* A Sinhala label on an English page (the language switch) uses the system face, so EN readers never fetch the web font. */
+html:lang(en) [lang|="si"] { font-family: var(--rb-font-system); }
 
 @media (pointer: coarse) {
   :root { --rb-target: 44px; --rb-pill: 40px; }
+}
+
+@media (max-width: 720px) {
+  :root { --rb-pad-panel: var(--rb-space-4); }
 }

@@ -76,7 +76,7 @@ export function CommandPalette({ state, onClose }: { state: AppState; onClose: (
       onClick: () => choose(option),
     }
     if (option.kind === 'apply') {
-      return <li key="apply" {...props}><RepoBenchIcon name="search" size={16} /><span>{labels.paletteApply(option.count)}</span><span className="mono-note">{query.tokens.join(' ')}</span></li>
+      return <li key="apply" {...props}><RepoBenchIcon name="search" size={16} /><span>{labels.paletteApply(option.count)}</span><span className="meta">{query.tokens.join(' ')}</span></li>
     }
     if (option.kind === 'entry') {
       const { repo } = option
@@ -121,7 +121,7 @@ export function CommandPalette({ state, onClose }: { state: AppState; onClose: (
           ))}
           {options.length === 0 && <p className="palette-empty">{labels.paletteEmpty}</p>}
         </div>
-        <p className="palette-hint mono-note">{labels.paletteHint}</p>
+        <p className="palette-hint meta">{labels.paletteHint}</p>
       </div>
     </dialog>
   )

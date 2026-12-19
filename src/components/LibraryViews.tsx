@@ -51,7 +51,7 @@ export function MatrixView({ repos, language, onOpen, sort, compare, onToggleCom
           <tbody key={verdict ?? 'all'}>
             {verdict && (
               <tr className="group-row">
-                <th scope="rowgroup" colSpan={6}>{verdicts[verdict][language]} <span className="mono-note">{rows.length}</span></th>
+                <th scope="rowgroup" colSpan={6}>{verdicts[verdict][language]} <span className="meta">{rows.length}</span></th>
               </tr>
             )}
             {rows.map((repo) => {
@@ -114,7 +114,7 @@ export function BucketsView({ repos, language, onOpen }: ViewProps) {
               <button type="button" className="bucket-toggle" aria-expanded={isOpen} aria-controls={`bucket-list-${category}`}
                 onClick={() => setCollapsed(isOpen ? [...collapsed, category] : collapsed.filter((item) => item !== category))}>
                 <svg className="chevron" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-                {categories[category][language]} <span className="mono-note">{labels.bucketShare(rows.length, total)}</span>
+                {categories[category][language]} <span className="meta">{labels.bucketShare(rows.length, total)}</span>
               </button>
             </h2>
             <Distribution rows={rows} language={language} />
@@ -148,7 +148,7 @@ export function CardsView({ repos, language, onOpen }: ViewProps) {
           </h2>
           <span className="slug">{repoSlug(repo)}</span>
           <p className="card-tagline">{repo.bilingual[language].tagline}</p>
-          <p className="card-meta mono-note">{compactStars.format(repo.stars)} / {repo.license}</p>
+          <p className="card-meta meta">{compactStars.format(repo.stars)} / {repo.license}</p>
         </article>
       ))}
     </div>
