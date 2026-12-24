@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:30:46.073Z",
+  "generatedAt": "2026-12-24T09:47:51.668Z",
   "settings": {
     "topics": [
       "mcp",
@@ -21,24 +21,49 @@
     "maxTotal": 400
   },
   "queries": [
-    "topic:mcp created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:mcp-server created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:claude-code created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:claude-skills created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:agent-skills created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:codex created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false",
-    "topic:ai-agents created:>=2026-09-24 pushed:>=2026-12-02 stars:>=100 fork:false archived:false"
+    "topic:mcp created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:mcp-server created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:claude-code created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:claude-skills created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:agent-skills created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:codex created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false",
+    "topic:ai-agents created:>=2026-09-25 pushed:>=2026-12-03 stars:>=100 fork:false archived:false"
   ],
-  "count": 232,
+  "count": 233,
   "candidates": [
+    {
+      "id": "o2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 1426,
+      "license": "Apache-2.0",
+      "createdAt": "2026-12-10T21:52:25Z",
+      "pushedAt": "2026-12-23T20:01:13Z",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 105.7,
+      "discoveredDate": "2026-12-24"
+    },
     {
       "id": "nvlabs/nanolize",
       "url": "https://github.com/NVlabs/nanolize",
       "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-      "stars": 1894,
+      "stars": 2235,
       "license": "Apache-2.0",
       "createdAt": "2026-12-04T16:03:58Z",
-      "pushedAt": "2026-12-23T08:49:30Z",
+      "pushedAt": "2026-12-24T07:28:27Z",
       "topics": [
         "ai-agents",
         "claude-code",
@@ -50,17 +75,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 101.1,
+      "starsPerDay": 113.2,
       "discoveredDate": "2026-12-23"
     },
     {
       "id": "kettuai/kettu",
       "url": "https://github.com/KettuAI/Kettu",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "stars": 1855,
+      "stars": 2108,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-20T17:30:35Z",
-      "pushedAt": "2026-12-23T09:28:10Z",
+      "pushedAt": "2026-12-24T09:48:09Z",
       "topics": [
         "agent-client-protocol",
         "agentic-coding",
@@ -82,14 +107,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 29.1,
+      "starsPerDay": 32.6,
       "discoveredDate": "2026-12-23"
     },
     {
       "id": "clipy-recorder/codex-screen-recorder",
       "url": "https://github.com/clipy-recorder/codex-screen-recorder",
       "description": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
-      "stars": 745,
+      "stars": 752,
       "license": "Apache-2.0",
       "createdAt": "2026-12-06T09:08:54Z",
       "pushedAt": "2026-12-06T09:40:38Z",
@@ -117,14 +142,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 43.8,
+      "starsPerDay": 41.7,
       "discoveredDate": "2026-12-23"
     },
     {
       "id": "syphodev-yt/roblox-ai-skills",
       "url": "https://github.com/SyphoDev-yt/roblox-ai-skills",
       "description": "Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent skills to make Roblox games with AI - Luau code, UI, maps, 3D models, VFX, SFX, animation, cutscenes, game ideas, analytics. From SyphoDev on YouTube.",
-      "stars": 463,
+      "stars": 481,
       "license": "NOASSERTION",
       "createdAt": "2026-10-07T13:59:46Z",
       "pushedAt": "2026-12-10T16:52:14Z",
@@ -152,17 +177,17 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 6,
+      "starsPerDay": 6.2,
       "discoveredDate": "2026-12-23"
     },
     {
       "id": "aglose/apksim",
       "url": "https://github.com/aglose/apksim",
       "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
-      "stars": 1200,
+      "stars": 1312,
       "license": "Apache-2.0",
       "createdAt": "2026-11-03T13:30:07Z",
-      "pushedAt": "2026-12-23T09:29:30Z",
+      "pushedAt": "2026-12-24T06:27:37Z",
       "topics": [
         "android",
         "android-emulator",
@@ -182,14 +207,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 24.1,
+      "starsPerDay": 25.8,
       "discoveredDate": "2026-12-22"
     },
     {
       "id": "fahniazz/shorts-studio-skills",
       "url": "https://github.com/fahniazz/shorts-studio-skills",
       "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
-      "stars": 1050,
+      "stars": 1072,
       "license": "MIT",
       "createdAt": "2026-11-18T07:33:11Z",
       "pushedAt": "2026-12-22T04:40:22Z",
@@ -206,17 +231,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 29.9,
+      "starsPerDay": 29.7,
       "discoveredDate": "2026-12-22"
     },
     {
       "id": "stencil-hq/tern",
       "url": "https://github.com/stencil-hq/tern",
       "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "stars": 2932,
+      "stars": 3103,
       "license": "MIT",
       "createdAt": "2026-12-08T23:15:03Z",
-      "pushedAt": "2026-12-23T09:30:11Z",
+      "pushedAt": "2026-12-24T06:34:07Z",
       "topics": [
         "ai-agents",
         "cross-platform",
@@ -232,17 +257,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 203.2,
+      "starsPerDay": 201,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "tielixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 2037,
+      "stars": 2119,
       "license": "MIT",
       "createdAt": "2026-12-16T12:56:18Z",
-      "pushedAt": "2026-12-21T21:27:56Z",
+      "pushedAt": "2026-12-24T08:01:12Z",
       "topics": [
         "3d-reconstruction",
         "agent-skills",
@@ -255,17 +280,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 297.1,
+      "starsPerDay": 269.3,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "gogoymh/ontology-anything",
       "url": "https://github.com/gogoymh/ontology-anything",
       "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "stars": 1814,
+      "stars": 1853,
       "license": "Apache-2.0",
       "createdAt": "2026-12-06T03:33:08Z",
-      "pushedAt": "2026-12-22T14:39:09Z",
+      "pushedAt": "2026-12-24T02:37:44Z",
       "topics": [
         "ai-agents",
         "entity-extraction",
@@ -283,17 +308,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 105.2,
+      "starsPerDay": 101.5,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "stars": 1744,
+      "stars": 1784,
       "license": "NOASSERTION",
       "createdAt": "2026-12-19T21:14:14Z",
-      "pushedAt": "2026-12-23T01:04:39Z",
+      "pushedAt": "2026-12-23T23:32:57Z",
       "topics": [
         "ai-agents",
         "cloudflare-pages",
@@ -311,14 +336,14 @@
         "no-license",
         "star-spike"
       ],
-      "starsPerDay": 496.7,
+      "starsPerDay": 394.4,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "chen9965/shift",
       "url": "https://github.com/chen9965/shift",
       "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
-      "stars": 1409,
+      "stars": 1414,
       "license": "MIT",
       "createdAt": "2026-11-30T17:27:36Z",
       "pushedAt": "2026-12-22T18:46:06Z",
@@ -342,17 +367,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 62.2,
+      "starsPerDay": 59.7,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "hridaya423/kelvin",
       "url": "https://github.com/hridaya423/kelvin",
       "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-      "stars": 946,
+      "stars": 1035,
       "license": "GPL-3.0",
       "createdAt": "2026-12-03T19:02:01Z",
-      "pushedAt": "2026-12-23T09:00:37Z",
+      "pushedAt": "2026-12-24T06:17:35Z",
       "topics": [
         "ai-agents",
         "autorouter",
@@ -369,17 +394,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 48.3,
+      "starsPerDay": 50.2,
       "discoveredDate": "2026-12-21"
     },
     {
       "id": "zheznanohana/nekodrop",
       "url": "https://github.com/zheznanohana/nekodrop",
       "description": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
-      "stars": 4630,
+      "stars": 4964,
       "license": "GPL-2.0",
       "createdAt": "2026-11-17T00:12:03Z",
-      "pushedAt": "2026-12-23T08:35:33Z",
+      "pushedAt": "2026-12-24T09:40:15Z",
       "topics": [
         "airdrop",
         "awdl",
@@ -395,17 +420,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 127.2,
+      "starsPerDay": 132.7,
       "discoveredDate": "2026-12-20"
     },
     {
       "id": "bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "stars": 3282,
+      "stars": 3639,
       "license": "MIT",
       "createdAt": "2026-12-18T20:56:48Z",
-      "pushedAt": "2026-12-23T09:15:50Z",
+      "pushedAt": "2026-12-24T00:36:11Z",
       "topics": [
         "3d",
         "agents",
@@ -422,17 +447,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 725.5,
+      "starsPerDay": 657.4,
       "discoveredDate": "2026-12-20"
     },
     {
       "id": "rustyardorg/rustyard",
       "url": "https://github.com/rustyardorg/rustyard",
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": 1257,
+      "stars": 1429,
       "license": "MIT",
       "createdAt": "2026-12-14T13:17:13Z",
-      "pushedAt": "2026-12-23T03:00:42Z",
+      "pushedAt": "2026-12-24T09:09:28Z",
       "topics": [
         "ai-agents",
         "app-store",
@@ -457,17 +482,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 142.2,
+      "starsPerDay": 145,
       "discoveredDate": "2026-12-20"
     },
     {
       "id": "daugf2527/maiyulao-cad",
       "url": "https://github.com/daugf2527/maiyulao-cad",
       "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
-      "stars": 742,
+      "stars": 762,
       "license": "AGPL-3.0",
       "createdAt": "2026-12-09T00:13:59Z",
-      "pushedAt": "2026-12-23T09:29:57Z",
+      "pushedAt": "2026-12-24T09:47:38Z",
       "topics": [
         "ai-agents",
         "autocad-alternative",
@@ -492,17 +517,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 51.6,
+      "starsPerDay": 49.5,
       "discoveredDate": "2026-12-20"
     },
     {
       "id": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "stars": 2283,
+      "stars": 2409,
       "license": "Apache-2.0",
       "createdAt": "2026-12-14T16:35:31Z",
-      "pushedAt": "2026-12-23T09:30:43Z",
+      "pushedAt": "2026-12-24T09:45:45Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -529,17 +554,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 262.3,
+      "starsPerDay": 247.9,
       "discoveredDate": "2026-12-19"
     },
     {
       "id": "web-casa/divemakeup",
       "url": "https://github.com/web-casa/divemakeup",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "stars": 1365,
+      "stars": 1407,
       "license": "Apache-2.0",
       "createdAt": "2026-12-17T04:27:51Z",
-      "pushedAt": "2026-12-23T05:59:39Z",
+      "pushedAt": "2026-12-24T06:58:54Z",
       "topics": [
         "ai-agent",
         "byok",
@@ -566,14 +591,14 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 219.8,
+      "starsPerDay": 194.8,
       "discoveredDate": "2026-12-19"
     },
     {
       "id": "deadinternetstudios/unslop-godot",
       "url": "https://github.com/DeadInternetStudios/unslop-godot",
       "description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
-      "stars": 1349,
+      "stars": 1352,
       "license": "MIT",
       "createdAt": "2026-12-03T14:50:15Z",
       "pushedAt": "2026-12-20T22:56:15Z",
@@ -601,17 +626,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 68.2,
+      "starsPerDay": 65,
       "discoveredDate": "2026-12-19"
     },
     {
       "id": "mirabase/mirabase",
       "url": "https://github.com/mirabase/mirabase",
       "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-      "stars": 1251,
+      "stars": 1343,
       "license": "Apache-2.0",
       "createdAt": "2026-12-07T09:34:39Z",
-      "pushedAt": "2026-12-23T07:23:11Z",
+      "pushedAt": "2026-12-24T06:33:21Z",
       "topics": [
         "agent-context",
         "agent-memory",
@@ -636,7 +661,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 78.2,
+      "starsPerDay": 79,
       "discoveredDate": "2026-12-19"
     },
     {
@@ -646,7 +671,7 @@
       "stars": 947,
       "license": "Apache-2.0",
       "createdAt": "2026-10-28T02:56:15Z",
-      "pushedAt": "2026-12-23T00:02:09Z",
+      "pushedAt": "2026-12-23T14:07:20Z",
       "topics": [
         "agentic-engineering",
         "agy-plugin",
@@ -671,17 +696,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 16.8,
+      "starsPerDay": 16.5,
       "discoveredDate": "2026-12-19"
     },
     {
       "id": "lynote-ai/ai-study-agent",
       "url": "https://github.com/lynote-ai/ai-study-agent",
       "description": "Lynote AI Study Agent is an open-source AI Tutor skill with table-driven permissions. See how 19 models respond when students ask to move an exam, erase their study history, or just give them the answer.",
-      "stars": 514,
+      "stars": 516,
       "license": "MIT",
       "createdAt": "2026-11-16T06:47:44Z",
-      "pushedAt": "2026-12-18T04:32:40Z",
+      "pushedAt": "2026-12-24T03:54:19Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -706,14 +731,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 13.8,
+      "starsPerDay": 13.5,
       "discoveredDate": "2026-12-19"
     },
     {
       "id": "danielwh2/ply2d",
       "url": "https://github.com/danielwh2/ply2d",
       "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
-      "stars": 3068,
+      "stars": 3115,
       "license": "MIT",
       "createdAt": "2026-11-20T14:32:43Z",
       "pushedAt": "2026-12-17T23:12:35Z",
@@ -741,14 +766,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 93.6,
+      "starsPerDay": 92.2,
       "discoveredDate": "2026-12-18"
     },
     {
       "id": "nvidia-omniverse/usd-brep",
       "url": "https://github.com/NVIDIA-Omniverse/usd-brep",
       "description": "USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling",
-      "stars": 2232,
+      "stars": 2234,
       "license": "Apache-2.0",
       "createdAt": "2026-10-08T17:27:36Z",
       "pushedAt": "2026-12-19T01:14:06Z",
@@ -768,14 +793,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 29.5,
+      "starsPerDay": 29.1,
       "discoveredDate": "2026-12-18"
     },
     {
       "id": "maobao-ai/banana3-25d-parallax",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-      "stars": 1392,
+      "stars": 1401,
       "license": "MIT",
       "createdAt": "2026-12-09T16:31:18Z",
       "pushedAt": "2026-12-15T15:16:31Z",
@@ -794,17 +819,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 101.5,
+      "starsPerDay": 95.2,
       "discoveredDate": "2026-12-18"
     },
     {
       "id": "hyunseob/droidpod",
       "url": "https://github.com/HyunSeob/droidpod",
       "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": 887,
+      "stars": 941,
       "license": "MIT",
       "createdAt": "2026-12-10T03:10:12Z",
-      "pushedAt": "2026-12-23T06:25:40Z",
+      "pushedAt": "2026-12-24T06:50:21Z",
       "topics": [
         "accessibility",
         "ai-agent",
@@ -823,7 +848,41 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 66.9,
+      "starsPerDay": 65.9,
+      "discoveredDate": "2026-12-18"
+    },
+    {
+      "id": "starknightt/world-taste",
+      "url": "https://github.com/StarKnightt/world-taste",
+      "description": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
+      "stars": 469,
+      "license": "MIT",
+      "createdAt": "2026-11-17T15:40:44Z",
+      "pushedAt": "2026-12-22T20:39:16Z",
+      "topics": [
+        "3d",
+        "3d-game",
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "browser-game",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "game-development",
+        "gamedev",
+        "react-three-fiber",
+        "skills",
+        "threejs",
+        "threejs-game",
+        "webgl",
+        "webgpu"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 12.8,
       "discoveredDate": "2026-12-18"
     },
     {
@@ -862,40 +921,6 @@
       "discoveredDate": "2026-12-18"
     },
     {
-      "id": "starknightt/world-taste",
-      "url": "https://github.com/StarKnightt/world-taste",
-      "description": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
-      "stars": 419,
-      "license": "MIT",
-      "createdAt": "2026-11-17T15:40:44Z",
-      "pushedAt": "2026-12-16T10:00:28Z",
-      "topics": [
-        "3d",
-        "3d-game",
-        "agent-skill",
-        "agent-skills",
-        "ai-agents",
-        "browser-game",
-        "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "game-development",
-        "gamedev",
-        "react-three-fiber",
-        "skills",
-        "threejs",
-        "threejs-game",
-        "webgl",
-        "webgpu"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 13.6,
-      "discoveredDate": "2026-12-18"
-    },
-    {
       "id": "qbeka/jev-job-search",
       "url": "https://github.com/qbeka/jev-job-search",
       "description": "Find software internships and new-grad jobs, fill the application forms, check every answer on the page, and send the ones you approve. JEV decides, code acts, Claude writes. Runs on your machine with Claude Code.",
@@ -926,12 +951,13 @@
     {
       "id": "lymvista/deskdive",
       "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "stars": 5598,
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "stars": 5988,
       "license": "Apache-2.0",
       "createdAt": "2026-12-15T09:45:49Z",
-      "pushedAt": "2026-12-23T08:51:58Z",
+      "pushedAt": "2026-12-24T09:08:51Z",
       "topics": [
+        "claude-code",
         "codex",
         "computer-use",
         "computer-use-agent",
@@ -949,23 +975,24 @@
         "skydive",
         "skydive-alternative",
         "voice-control",
+        "wayland",
         "windows"
       ],
       "status": "unreviewed",
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 700.7,
+      "starsPerDay": 665.2,
       "discoveredDate": "2026-12-17"
     },
     {
       "id": "future-agi/omega",
       "url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "stars": 2883,
+      "stars": 3219,
       "license": "Apache-2.0",
       "createdAt": "2026-12-10T07:24:56Z",
-      "pushedAt": "2026-12-23T09:23:18Z",
+      "pushedAt": "2026-12-24T09:39:53Z",
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -980,17 +1007,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 220.3,
+      "starsPerDay": 228.3,
       "discoveredDate": "2026-12-17"
     },
     {
       "id": "infinitary-labs/infinitary-apps",
       "url": "https://github.com/infinitary-labs/infinitary-apps",
       "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "stars": 1829,
+      "stars": 1865,
       "license": "MIT",
       "createdAt": "2026-11-19T16:28:22Z",
-      "pushedAt": "2026-12-23T09:25:33Z",
+      "pushedAt": "2026-12-24T09:46:15Z",
       "topics": [
         "agent-orchestration",
         "ai-agents",
@@ -1002,14 +1029,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 54.3,
+      "starsPerDay": 53.7,
       "discoveredDate": "2026-12-17"
     },
     {
       "id": "warpdotdev/open-factory-spec",
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 1792,
+      "stars": 1821,
       "license": "MIT",
       "createdAt": "2026-12-09T22:12:08Z",
       "pushedAt": "2026-12-18T20:14:56Z",
@@ -1024,7 +1051,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 133,
+      "starsPerDay": 125.7,
       "discoveredDate": "2026-12-17"
     },
     {
@@ -1066,10 +1093,10 @@
       "id": "popostai/popost",
       "url": "https://github.com/PopostAI/popost",
       "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "stars": 9316,
+      "stars": 10280,
       "license": "NOASSERTION",
       "createdAt": "2026-11-19T07:20:33Z",
-      "pushedAt": "2026-12-23T05:35:23Z",
+      "pushedAt": "2026-12-24T09:20:59Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1097,17 +1124,17 @@
         "no-license",
         "star-spike"
       ],
-      "starsPerDay": 273.3,
+      "starsPerDay": 292.9,
       "discoveredDate": "2026-12-16"
     },
     {
       "id": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 7618,
+      "stars": 7976,
       "license": "MIT",
       "createdAt": "2026-12-14T22:23:08Z",
-      "pushedAt": "2026-12-23T07:04:22Z",
+      "pushedAt": "2026-12-24T06:05:48Z",
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -1134,14 +1161,14 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 900.1,
+      "starsPerDay": 841.7,
       "discoveredDate": "2026-12-16"
     },
     {
       "id": "darrenprx/lolping",
       "url": "https://github.com/darrenprx/lolPing",
       "description": "League of Legends pings and emotes for your whole desktop, on Windows, macOS and Linux. Ping with friends in rooms, or ping anything for an AI model or coding agent to answer.",
-      "stars": 1998,
+      "stars": 1996,
       "license": "NOASSERTION",
       "createdAt": "2026-10-02T19:57:41Z",
       "pushedAt": "2026-12-16T23:04:03Z",
@@ -1169,7 +1196,7 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 24.5,
+      "starsPerDay": 24.2,
       "discoveredDate": "2026-12-16"
     },
     {
@@ -1204,7 +1231,7 @@
       "id": "stanislavv01/pdfctx",
       "url": "https://github.com/StanislavV01/pdfctx",
       "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-      "stars": 1130,
+      "stars": 1218,
       "license": "MIT",
       "createdAt": "2026-11-27T01:20:32Z",
       "pushedAt": "2026-12-21T12:06:20Z",
@@ -1227,14 +1254,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 42.9,
+      "starsPerDay": 44.5,
       "discoveredDate": "2026-12-16"
     },
     {
       "id": "owoevan-dev/music-skill",
       "url": "https://github.com/owoevan-dev/music-skill",
       "description": "An Agent Skill that writes original instrumental music as editable notes, then performs, mixes and masters it on free sampled instruments (CC0 or free for any use) and synthesizers. MIDI, stems and game loops; no audio-generation model.",
-      "stars": 509,
+      "stars": 511,
       "license": "MIT",
       "createdAt": "2026-11-02T10:25:32Z",
       "pushedAt": "2026-12-20T15:05:30Z",
@@ -1257,14 +1284,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 10,
+      "starsPerDay": 9.8,
       "discoveredDate": "2026-12-16"
     },
     {
       "id": "underleveledbuilder/awesome-social-media-skills",
       "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
       "description": "自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaohongshu (RedNote), Douyin, WeChat, X, YouTube, TikTok and LinkedIn",
-      "stars": 456,
+      "stars": 467,
       "license": "CC0-1.0",
       "createdAt": "2026-10-19T21:12:45Z",
       "pushedAt": "2026-12-21T01:48:39Z",
@@ -1292,17 +1319,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 7.2,
+      "starsPerDay": 7.1,
       "discoveredDate": "2026-12-16"
     },
     {
       "id": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 40873,
+      "stars": 42134,
       "license": "MIT",
       "createdAt": "2026-12-15T00:03:35Z",
-      "pushedAt": "2026-12-23T08:39:32Z",
+      "pushedAt": "2026-12-23T22:29:55Z",
       "topics": [
         "ai-agent",
         "claude",
@@ -1327,17 +1354,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 4869.4,
+      "starsPerDay": 4479.6,
       "discoveredDate": "2026-12-15"
     },
     {
       "id": "zaneris/passenger",
       "url": "https://github.com/Zaneris/passenger",
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "stars": 2499,
+      "stars": 2525,
       "license": "MIT",
       "createdAt": "2026-10-11T23:52:13Z",
-      "pushedAt": "2026-12-23T09:29:44Z",
+      "pushedAt": "2026-12-24T09:36:13Z",
       "topics": [
         "avalonia",
         "csharp",
@@ -1350,17 +1377,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 34.5,
+      "starsPerDay": 34.4,
       "discoveredDate": "2026-12-15"
     },
     {
       "id": "flohoeller/affectui",
       "url": "https://github.com/flohoeller/affectui",
       "description": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source.",
-      "stars": 2161,
+      "stars": 2275,
       "license": "MIT",
       "createdAt": "2026-10-03T19:58:10Z",
-      "pushedAt": "2026-12-22T23:13:19Z",
+      "pushedAt": "2026-12-23T17:04:23Z",
       "topics": [
         "agent-ui",
         "ai",
@@ -1385,14 +1412,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 26.8,
+      "starsPerDay": 27.9,
       "discoveredDate": "2026-12-15"
     },
     {
       "id": "xsser/agx",
       "url": "https://github.com/xsser/agx",
       "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "stars": 807,
+      "stars": 809,
       "license": "MIT",
       "createdAt": "2026-12-12T09:11:12Z",
       "pushedAt": "2026-12-17T06:05:49Z",
@@ -1408,14 +1435,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 73.3,
+      "starsPerDay": 67.3,
       "discoveredDate": "2026-12-15"
     },
     {
       "id": "aicodedecode/awesome-muse-skills",
       "url": "https://github.com/aicodedecode/awesome-muse-skills",
       "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents.",
-      "stars": 663,
+      "stars": 707,
       "license": "MIT",
       "createdAt": "2026-09-26T07:41:13Z",
       "pushedAt": "2026-12-23T08:25:23Z",
@@ -1443,17 +1470,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 7.5,
+      "starsPerDay": 7.9,
       "discoveredDate": "2026-12-15"
     },
     {
       "id": "doorlessai/explainer-video",
       "url": "https://github.com/doorlessai/explainer-video",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 5564,
+      "stars": 5985,
       "license": "MIT",
       "createdAt": "2026-12-06T11:32:02Z",
-      "pushedAt": "2026-12-20T11:53:42Z",
+      "pushedAt": "2026-12-24T02:51:44Z",
       "topics": [
         "agent-skills",
         "claude-code",
@@ -1480,17 +1507,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 328.9,
+      "starsPerDay": 333.8,
       "discoveredDate": "2026-12-14"
     },
     {
       "id": "erkamyaman/sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "stars": 2563,
+      "stars": 2637,
       "license": "MIT",
       "createdAt": "2026-12-08T11:07:44Z",
-      "pushedAt": "2026-12-21T07:15:31Z",
+      "pushedAt": "2026-12-23T10:13:02Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -1511,17 +1538,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 171.6,
+      "starsPerDay": 165.4,
       "discoveredDate": "2026-12-14"
     },
     {
       "id": "jazzenchen/agent-hud-open",
       "url": "https://github.com/jazzenchen/agent-hud-open",
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
-      "stars": 1541,
+      "stars": 1813,
       "license": "Apache-2.0",
       "createdAt": "2026-10-22T09:27:58Z",
-      "pushedAt": "2026-12-18T19:52:50Z",
+      "pushedAt": "2026-12-24T02:52:20Z",
       "topics": [
         "ai-agents",
         "antigravity",
@@ -1546,14 +1573,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 26.6,
+      "starsPerDay": 28.8,
       "discoveredDate": "2026-12-13"
     },
     {
       "id": "lumtekvn/lumreels",
       "url": "https://github.com/lumtekvn/lumreels",
       "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
-      "stars": 987,
+      "stars": 994,
       "license": "MIT",
       "createdAt": "2026-11-27T17:34:40Z",
       "pushedAt": "2026-12-23T06:23:38Z",
@@ -1581,14 +1608,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 38.5,
+      "starsPerDay": 37.3,
       "discoveredDate": "2026-12-13"
     },
     {
       "id": "lemonface0309/charles-skills",
       "url": "https://github.com/LemonFace0309/charles-skills",
       "description": "Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from my reels",
-      "stars": 684,
+      "stars": 686,
       "license": "MIT",
       "createdAt": "2026-11-07T02:12:02Z",
       "pushedAt": "2026-12-22T21:00:46Z",
@@ -1604,14 +1631,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 14.8,
+      "starsPerDay": 14.5,
       "discoveredDate": "2026-12-13"
     },
     {
       "id": "meka-im/google-trends-for-agent",
       "url": "https://github.com/meka-im/google-trends-for-agent",
       "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "stars": 812,
+      "stars": 861,
       "license": "MIT",
       "createdAt": "2026-11-25T12:20:21Z",
       "pushedAt": "2026-12-23T05:43:41Z",
@@ -1635,14 +1662,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 29.1,
+      "starsPerDay": 29.8,
       "discoveredDate": "2026-12-12"
     },
     {
       "id": "mrnote-ai/mrnote",
       "url": "https://github.com/mrnote-ai/MRNote",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-      "stars": 4128,
+      "stars": 4236,
       "license": "AGPL-3.0",
       "createdAt": "2026-12-02T12:46:30Z",
       "pushedAt": "2026-12-20T16:28:04Z",
@@ -1672,7 +1699,7 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 197.9,
+      "starsPerDay": 193.6,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -1697,14 +1724,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 38.9,
+      "starsPerDay": 38.3,
       "discoveredDate": "2026-12-11"
     },
     {
       "id": "tubelabhq/youtube-research-skills",
       "url": "https://github.com/TubeLabHQ/youtube-research-skills",
       "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
-      "stars": 1732,
+      "stars": 1754,
       "license": "MIT",
       "createdAt": "2026-11-04T20:44:33Z",
       "pushedAt": "2026-12-16T16:03:36Z",
@@ -1726,7 +1753,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 35.7,
+      "starsPerDay": 35.4,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -1802,7 +1829,7 @@
       "id": "dodaios/ste80-humanizer",
       "url": "https://github.com/Dodaios/ste80-humanizer",
       "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-      "stars": 1449,
+      "stars": 1455,
       "license": "MIT",
       "createdAt": "2026-11-09T17:18:59Z",
       "pushedAt": "2026-12-21T11:19:42Z",
@@ -1824,7 +1851,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 33.2,
+      "starsPerDay": 32.6,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -1858,10 +1885,10 @@
       "id": "derrors/iphone-control",
       "url": "https://github.com/Derrors/iphone-control",
       "description": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
-      "stars": 757,
+      "stars": 772,
       "license": "MIT",
       "createdAt": "2026-11-01T15:37:29Z",
-      "pushedAt": "2026-12-23T06:20:07Z",
+      "pushedAt": "2026-12-24T07:42:14Z",
       "topics": [
         "ai-agent",
         "automation",
@@ -1943,10 +1970,31 @@
       "discoveredDate": "2026-12-11"
     },
     {
+      "id": "scottduncanai/pid-to-knowledge-graph",
+      "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
+      "description": "P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned) into a process knowledge graph of flow, instruments and control loops.",
+      "stars": 621,
+      "license": "MIT",
+      "createdAt": "2026-11-08T18:58:21Z",
+      "pushedAt": "2026-12-23T20:32:33Z",
+      "topics": [
+        "chemical-engineering",
+        "claude-skills",
+        "isa-5-1",
+        "knowledge-graph",
+        "pid",
+        "process-engineering"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 13.6,
+      "discoveredDate": "2026-12-11"
+    },
+    {
       "id": "fatihaydost/brand-identity-skill",
       "url": "https://github.com/fatihaydost/brand-identity-skill",
       "description": "A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.",
-      "stars": 615,
+      "stars": 617,
       "license": "MIT",
       "createdAt": "2026-10-04T19:00:50Z",
       "pushedAt": "2026-12-09T20:37:44Z",
@@ -1973,27 +2021,6 @@
       "status": "unreviewed",
       "flags": [],
       "starsPerDay": 7.7,
-      "discoveredDate": "2026-12-11"
-    },
-    {
-      "id": "scottduncanai/pid-to-knowledge-graph",
-      "url": "https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph",
-      "description": "P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned) into a process knowledge graph of flow, instruments and control loops.",
-      "stars": 606,
-      "license": "MIT",
-      "createdAt": "2026-11-08T18:58:21Z",
-      "pushedAt": "2026-11-26T18:30:07Z",
-      "topics": [
-        "chemical-engineering",
-        "claude-skills",
-        "isa-5-1",
-        "knowledge-graph",
-        "pid",
-        "process-engineering"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 15.7,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -2024,6 +2051,33 @@
       "status": "unreviewed",
       "flags": [],
       "starsPerDay": 8,
+      "discoveredDate": "2026-12-11"
+    },
+    {
+      "id": "talsiach/take-one",
+      "url": "https://github.com/talsiach/take-one",
+      "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
+      "stars": 581,
+      "license": "MIT",
+      "createdAt": "2026-10-13T08:02:37Z",
+      "pushedAt": "2026-12-12T22:42:41Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-skill",
+        "ai-video",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "motion-graphics",
+        "music-video",
+        "video-generation"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 8.1,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -2058,33 +2112,6 @@
       "status": "unreviewed",
       "flags": [],
       "starsPerDay": 8.4,
-      "discoveredDate": "2026-12-11"
-    },
-    {
-      "id": "talsiach/take-one",
-      "url": "https://github.com/talsiach/take-one",
-      "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
-      "stars": 568,
-      "license": "MIT",
-      "createdAt": "2026-10-13T08:02:37Z",
-      "pushedAt": "2026-12-12T22:42:41Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-skill",
-        "ai-video",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "motion-graphics",
-        "music-video",
-        "video-generation"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 8,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -2158,35 +2185,10 @@
       "discoveredDate": "2026-12-11"
     },
     {
-      "id": "stubbi/asm",
-      "url": "https://github.com/stubbi/asm",
-      "description": "The package registry and command-line tool for assembly projects.",
-      "stars": 549,
-      "license": "AGPL-3.0",
-      "createdAt": "2026-10-31T23:22:41Z",
-      "pushedAt": "2026-11-23T11:41:01Z",
-      "topics": [
-        "aarch64",
-        "assembly",
-        "cli",
-        "linux",
-        "macos",
-        "mcp-server",
-        "package-manager",
-        "package-registry",
-        "riscv",
-        "x86-64"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 12.8,
-      "discoveredDate": "2026-12-11"
-    },
-    {
       "id": "mhfed/vn-law-check",
       "url": "https://github.com/mhfed/vn-law-check",
       "description": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline",
-      "stars": 548,
+      "stars": 550,
       "license": "NOASSERTION",
       "createdAt": "2026-11-02T09:22:02Z",
       "pushedAt": "2026-12-14T10:04:50Z",
@@ -2213,7 +2215,32 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 10.7,
+      "starsPerDay": 10.6,
+      "discoveredDate": "2026-12-11"
+    },
+    {
+      "id": "stubbi/asm",
+      "url": "https://github.com/stubbi/asm",
+      "description": "The package registry and command-line tool for assembly projects.",
+      "stars": 549,
+      "license": "AGPL-3.0",
+      "createdAt": "2026-10-31T23:22:41Z",
+      "pushedAt": "2026-11-23T11:41:01Z",
+      "topics": [
+        "aarch64",
+        "assembly",
+        "cli",
+        "linux",
+        "macos",
+        "mcp-server",
+        "package-manager",
+        "package-registry",
+        "riscv",
+        "x86-64"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 12.8,
       "discoveredDate": "2026-12-11"
     },
     {
@@ -2255,10 +2282,10 @@
       "id": "misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "stars": 3950,
+      "stars": 4001,
       "license": "AGPL-3.0",
       "createdAt": "2026-12-09T12:17:22Z",
-      "pushedAt": "2026-12-23T07:12:36Z",
+      "pushedAt": "2026-12-24T09:44:15Z",
       "topics": [
         "2d-animation",
         "agent-skills",
@@ -2283,17 +2310,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 284.5,
+      "starsPerDay": 268.6,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "zen-labs-corp/hatamoto",
       "url": "https://github.com/Zen-Labs-Corp/hatamoto",
       "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
-      "stars": 2352,
+      "stars": 2407,
       "license": "Apache-2.0",
       "createdAt": "2026-10-27T03:50:28Z",
-      "pushedAt": "2026-12-23T09:27:36Z",
+      "pushedAt": "2026-12-24T08:20:24Z",
       "topics": [
         "aeo",
         "api",
@@ -2318,42 +2345,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 41.1,
-      "discoveredDate": "2026-12-10"
-    },
-    {
-      "id": "brianlee0113/hire-your-mck",
-      "url": "https://github.com/brianlee0113/hire-your-mck",
-      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
-      "stars": 2133,
-      "license": "MIT",
-      "createdAt": "2026-11-06T21:10:16Z",
-      "pushedAt": "2026-12-20T03:26:07Z",
-      "topics": [
-        "agent-skills",
-        "claude",
-        "claude-code-plugin",
-        "claude-skills",
-        "consulting",
-        "mckinsey-style",
-        "powerpoint",
-        "pptx",
-        "presentation",
-        "storytelling"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 45.9,
+      "starsPerDay": 41.3,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "everyinfra/seo-skills",
       "url": "https://github.com/everyinfra/seo-skills",
       "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
-      "stars": 2091,
+      "stars": 2174,
       "license": "Apache-2.0",
       "createdAt": "2026-09-28T20:56:51Z",
-      "pushedAt": "2026-12-23T07:12:06Z",
+      "pushedAt": "2026-12-24T07:22:57Z",
       "topics": [
         "agent-skills",
         "ai-seo",
@@ -2377,17 +2379,42 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 24.4,
+      "starsPerDay": 25.1,
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "id": "brianlee0113/hire-your-mck",
+      "url": "https://github.com/brianlee0113/hire-your-mck",
+      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
+      "stars": 2167,
+      "license": "MIT",
+      "createdAt": "2026-11-06T21:10:16Z",
+      "pushedAt": "2026-12-20T03:26:07Z",
+      "topics": [
+        "agent-skills",
+        "claude",
+        "claude-code-plugin",
+        "claude-skills",
+        "consulting",
+        "mckinsey-style",
+        "powerpoint",
+        "pptx",
+        "presentation",
+        "storytelling"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 45.6,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "komako-workshop/stringers",
       "url": "https://github.com/komako-workshop/stringers",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-      "stars": 2072,
+      "stars": 2135,
       "license": "MIT",
       "createdAt": "2026-11-04T11:48:14Z",
-      "pushedAt": "2026-12-23T05:42:46Z",
+      "pushedAt": "2026-12-24T08:35:52Z",
       "topics": [
         "agent-skills",
         "app-store",
@@ -2412,14 +2439,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 42.4,
+      "starsPerDay": 42.8,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "scrolltide/ai-studio-skill",
       "url": "https://github.com/scrolltide/ai-studio-skill",
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-      "stars": 1802,
+      "stars": 1844,
       "license": "NOASSERTION",
       "createdAt": "2026-11-23T15:23:25Z",
       "pushedAt": "2026-12-22T18:23:03Z",
@@ -2447,14 +2474,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 60.6,
+      "starsPerDay": 59.9,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "el4cteo/rust-blender-mcp",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "stars": 1714,
+      "stars": 1728,
       "license": "Apache-2.0",
       "createdAt": "2026-12-03T19:33:16Z",
       "pushedAt": "2026-12-23T00:39:37Z",
@@ -2477,14 +2504,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 87.5,
+      "starsPerDay": 83.9,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "dansugc/reverse-engineer-marketing",
       "url": "https://github.com/dansugc/reverse-engineer-marketing",
       "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
-      "stars": 1682,
+      "stars": 1687,
       "license": "MIT",
       "createdAt": "2026-10-18T14:30:57Z",
       "pushedAt": "2026-12-14T05:40:57Z",
@@ -2504,7 +2531,34 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 25.6,
+      "starsPerDay": 25.3,
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "id": "emirmrkaljevic/usb-rea",
+      "url": "https://github.com/emirmrkaljevic/usb-rea",
+      "description": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.",
+      "stars": 1521,
+      "license": "MIT",
+      "createdAt": "2026-10-13T22:37:01Z",
+      "pushedAt": "2026-12-24T08:26:43Z",
+      "topics": [
+        "cli",
+        "drivers",
+        "libusb",
+        "linux",
+        "mcp",
+        "mcp-server",
+        "python",
+        "pyusb",
+        "reverse-engineering",
+        "usb",
+        "usbmon",
+        "wireshark"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 21.3,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -2579,13 +2633,50 @@
       "discoveredDate": "2026-12-10"
     },
     {
+      "id": "innei/artideck",
+      "url": "https://github.com/Innei/artideck",
+      "description": "Artifacts for coding agents. You pick, they build. Your agent draws artboards, design docs, whiteboards, decks, tables and verify reports instead of describing them in Markdown; you answer right on the page.",
+      "stars": 1301,
+      "license": "NOASSERTION",
+      "createdAt": "2026-10-19T10:05:43Z",
+      "pushedAt": "2026-12-23T17:21:44Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artboard",
+        "artifacts",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "design-docs",
+        "design-review",
+        "developer-tools",
+        "gemini-cli",
+        "github-copilot",
+        "human-in-the-loop",
+        "local-first",
+        "opencode",
+        "slides",
+        "ui-review",
+        "whiteboard"
+      ],
+      "status": "unreviewed",
+      "flags": [
+        "no-license"
+      ],
+      "starsPerDay": 19.7,
+      "discoveredDate": "2026-12-10"
+    },
+    {
       "id": "phuryn/product-engineering",
       "url": "https://github.com/phuryn/product-engineering",
       "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
-      "stars": 1277,
+      "stars": 1280,
       "license": "MIT",
       "createdAt": "2026-10-29T11:32:54Z",
-      "pushedAt": "2026-12-22T16:29:02Z",
+      "pushedAt": "2026-12-23T18:13:03Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2600,17 +2691,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 23.3,
+      "starsPerDay": 22.9,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "felipebasurto/unslop-ui",
       "url": "https://github.com/felipebasurto/unslop-ui",
       "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
-      "stars": 1276,
+      "stars": 1278,
       "license": "MIT",
       "createdAt": "2026-10-27T13:00:12Z",
-      "pushedAt": "2026-12-23T08:44:43Z",
+      "pushedAt": "2026-12-23T09:43:49Z",
       "topics": [
         "agent-skills",
         "ai-slop",
@@ -2623,7 +2714,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 22.4,
+      "starsPerDay": 22.1,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -2662,6 +2753,37 @@
       "discoveredDate": "2026-12-10"
     },
     {
+      "id": "codepawl/crucible",
+      "url": "https://github.com/codepawl/crucible",
+      "description": "Open WebGL2/WebGPU 3D engine and MCP server for AI agents",
+      "stars": 1240,
+      "license": "MIT",
+      "createdAt": "2026-10-08T20:06:27Z",
+      "pushedAt": "2026-12-23T14:45:34Z",
+      "topics": [
+        "3d",
+        "3d-engine",
+        "agentic-ai",
+        "ai-agents",
+        "claude-code",
+        "gaussian-splatting",
+        "gltf",
+        "javascript",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pbr",
+        "rendering",
+        "webgl",
+        "webgl2",
+        "webgpu"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 16.2,
+      "discoveredDate": "2026-12-10"
+    },
+    {
       "id": "insane0777/awwwards-mcp",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
       "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
@@ -2685,74 +2807,6 @@
       "status": "unreviewed",
       "flags": [],
       "starsPerDay": 13.8,
-      "discoveredDate": "2026-12-10"
-    },
-    {
-      "id": "codepawl/crucible",
-      "url": "https://github.com/codepawl/crucible",
-      "description": "Open WebGL2/WebGPU 3D engine and MCP server for AI agents",
-      "stars": 1239,
-      "license": "MIT",
-      "createdAt": "2026-10-08T20:06:27Z",
-      "pushedAt": "2026-12-23T08:16:10Z",
-      "topics": [
-        "3d",
-        "3d-engine",
-        "agentic-ai",
-        "ai-agents",
-        "claude-code",
-        "gaussian-splatting",
-        "gltf",
-        "javascript",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "pbr",
-        "rendering",
-        "webgl",
-        "webgl2",
-        "webgpu"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 16.4,
-      "discoveredDate": "2026-12-10"
-    },
-    {
-      "id": "innei/artideck",
-      "url": "https://github.com/Innei/artideck",
-      "description": "Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and pass right on the page.",
-      "stars": 1230,
-      "license": "NOASSERTION",
-      "createdAt": "2026-10-19T10:05:43Z",
-      "pushedAt": "2026-12-14T16:02:19Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "artboard",
-        "artideck",
-        "artifacts",
-        "brainstorming",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "design-docs",
-        "design-review",
-        "developer-tools",
-        "gemini-cli-extension",
-        "human-in-the-loop",
-        "mockups",
-        "visual-review",
-        "whiteboard"
-      ],
-      "status": "unreviewed",
-      "flags": [
-        "no-license"
-      ],
-      "starsPerDay": 21.8,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -2812,40 +2866,13 @@
       "discoveredDate": "2026-12-10"
     },
     {
-      "id": "stashdock/stashdock",
-      "url": "https://github.com/StashDock/StashDock",
-      "description": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
-      "stars": 1208,
-      "license": "AGPL-3.0",
-      "createdAt": "2026-10-19T11:22:38Z",
-      "pushedAt": "2026-12-01T07:21:56Z",
-      "topics": [
-        "ai",
-        "bookmark-manager",
-        "chatgpt",
-        "chrome-extension",
-        "context-library",
-        "context-management",
-        "deepseek",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "note-taking",
-        "productivity"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 18.9,
-      "discoveredDate": "2026-12-10"
-    },
-    {
       "id": "chanke17/kurocat",
       "url": "https://github.com/chanke17/KuroCat",
       "description": "KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (v1.10.0, 448 KB–2.1 MB, macOS/Win/Linux/UOS)｜官网 kurocat.cc：纯原生桌面打字猫、143+ 皮肤与 11 插件",
-      "stars": 1204,
+      "stars": 1209,
       "license": "MIT",
       "createdAt": "2026-11-23T01:06:18Z",
-      "pushedAt": "2026-12-23T04:11:34Z",
+      "pushedAt": "2026-12-24T07:32:33Z",
       "topics": [
         "bongo-cat",
         "bongo-cat-alternative",
@@ -2870,7 +2897,34 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 39.7,
+      "starsPerDay": 38.5,
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "id": "stashdock/stashdock",
+      "url": "https://github.com/StashDock/StashDock",
+      "description": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
+      "stars": 1208,
+      "license": "AGPL-3.0",
+      "createdAt": "2026-10-19T11:22:38Z",
+      "pushedAt": "2026-12-01T07:21:56Z",
+      "topics": [
+        "ai",
+        "bookmark-manager",
+        "chatgpt",
+        "chrome-extension",
+        "context-library",
+        "context-management",
+        "deepseek",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "note-taking",
+        "productivity"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 18.9,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -2910,10 +2964,10 @@
       "id": "duyunzhoudyz/dyz-gongwen-skills",
       "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
       "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 26 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
-      "stars": 1090,
+      "stars": 1096,
       "license": "NOASSERTION",
       "createdAt": "2026-10-15T19:34:19Z",
-      "pushedAt": "2026-12-22T09:01:30Z",
+      "pushedAt": "2026-12-23T14:43:27Z",
       "topics": [
         "agent-skills",
         "ai-writing",
@@ -2940,7 +2994,28 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 15.9,
+      "starsPerDay": 15.7,
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "id": "blotato/contentskills",
+      "url": "https://github.com/blotato/contentskills",
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+      "stars": 1055,
+      "license": "MIT",
+      "createdAt": "2026-11-21T17:15:13Z",
+      "pushedAt": "2026-12-22T00:34:15Z",
+      "topics": [
+        "agent-skills",
+        "ai-video-editing",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "video-editor"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 32.3,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -2969,27 +3044,6 @@
       "discoveredDate": "2026-12-10"
     },
     {
-      "id": "blotato/contentskills",
-      "url": "https://github.com/blotato/contentskills",
-      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
-      "stars": 1027,
-      "license": "MIT",
-      "createdAt": "2026-11-21T17:15:13Z",
-      "pushedAt": "2026-12-22T00:34:15Z",
-      "topics": [
-        "agent-skills",
-        "ai-video-editing",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "video-editor"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 32.4,
-      "discoveredDate": "2026-12-10"
-    },
-    {
       "id": "fahniazz/claude-shorts-skills",
       "url": "https://github.com/fahniazz/claude-shorts-skills",
       "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
@@ -3011,40 +3065,13 @@
       "discoveredDate": "2026-12-10"
     },
     {
-      "id": "emirmrkaljevic/usb-rea",
-      "url": "https://github.com/emirmrkaljevic/usb-rea",
-      "description": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.",
-      "stars": 907,
-      "license": "MIT",
-      "createdAt": "2026-10-13T22:37:01Z",
-      "pushedAt": "2026-12-23T09:10:55Z",
-      "topics": [
-        "cli",
-        "drivers",
-        "libusb",
-        "linux",
-        "mcp",
-        "mcp-server",
-        "python",
-        "pyusb",
-        "reverse-engineering",
-        "usb",
-        "usbmon",
-        "wireshark"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 12.9,
-      "discoveredDate": "2026-12-10"
-    },
-    {
       "id": "phone-harness/mcp",
       "url": "https://github.com/phone-harness/mcp",
       "description": "Connect AI agents to real iPhones and Androids",
-      "stars": 877,
+      "stars": 879,
       "license": "MIT",
       "createdAt": "2026-10-23T06:27:40Z",
-      "pushedAt": "2026-12-13T22:00:41Z",
+      "pushedAt": "2026-12-24T01:03:55Z",
       "topics": [
         "ai-agents",
         "android",
@@ -3057,14 +3084,45 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 14.3,
+      "starsPerDay": 14.1,
+      "discoveredDate": "2026-12-10"
+    },
+    {
+      "id": "liuhaisi2026212-maker/taishang-laojun",
+      "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
+      "description": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
+      "stars": 874,
+      "license": "NOASSERTION",
+      "createdAt": "2026-10-22T07:42:15Z",
+      "pushedAt": "2026-12-21T07:52:47Z",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "chinese",
+        "claude-skills",
+        "codex-skills",
+        "content-creation",
+        "copywriting",
+        "douyin",
+        "humanizer",
+        "prompt-engineering",
+        "short-video",
+        "skills",
+        "video-script",
+        "xiaohongshu"
+      ],
+      "status": "unreviewed",
+      "flags": [
+        "no-license"
+      ],
+      "starsPerDay": 13.9,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "arwidcool/betterspice",
       "url": "https://github.com/arwidcool/BetterSPICE",
       "description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
-      "stars": 858,
+      "stars": 870,
       "license": "NOASSERTION",
       "createdAt": "2026-11-07T13:44:00Z",
       "pushedAt": "2026-12-17T04:22:49Z",
@@ -3094,38 +3152,7 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 18.7,
-      "discoveredDate": "2026-12-10"
-    },
-    {
-      "id": "liuhaisi2026212-maker/taishang-laojun",
-      "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
-      "description": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
-      "stars": 855,
-      "license": "NOASSERTION",
-      "createdAt": "2026-10-22T07:42:15Z",
-      "pushedAt": "2026-12-21T07:52:47Z",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "chinese",
-        "claude-skills",
-        "codex-skills",
-        "content-creation",
-        "copywriting",
-        "douyin",
-        "humanizer",
-        "prompt-engineering",
-        "short-video",
-        "skills",
-        "video-script",
-        "xiaohongshu"
-      ],
-      "status": "unreviewed",
-      "flags": [
-        "no-license"
-      ],
-      "starsPerDay": 13.8,
+      "starsPerDay": 18.6,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -3167,10 +3194,10 @@
       "id": "jackson-cmd/zeus-options-terminal",
       "url": "https://github.com/jackson-cmd/zeus-options-terminal",
       "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
-      "stars": 777,
+      "stars": 784,
       "license": "NOASSERTION",
       "createdAt": "2026-11-12T07:16:02Z",
-      "pushedAt": "2026-12-23T01:29:26Z",
+      "pushedAt": "2026-12-24T01:35:00Z",
       "topics": [
         "alpaca",
         "benzinga",
@@ -3197,14 +3224,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 18.9,
+      "starsPerDay": 18.6,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "kanaworksai-hue/audio-studio-mcp",
       "url": "https://github.com/kanaworksai-hue/audio-studio-mcp",
       "description": "Local AI songs with vocals, BGM and sound effects for Claude Code and any MCP client. YuE2 sings your lyrics; Stable Audio 3 makes BGM and SFX. Runs on Apple Silicon Macs and Windows NVIDIA GPUs. No cloud, no API key.",
-      "stars": 769,
+      "stars": 773,
       "license": "MIT",
       "createdAt": "2026-10-18T11:13:56Z",
       "pushedAt": "2026-12-11T15:14:25Z",
@@ -3228,7 +3255,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 11.7,
+      "starsPerDay": 11.5,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -3266,7 +3293,7 @@
       "id": "mocasus/unprompted",
       "url": "https://github.com/mocasus/unprompted",
       "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "stars": 740,
+      "stars": 743,
       "license": "MIT",
       "createdAt": "2026-11-29T15:09:21Z",
       "pushedAt": "2026-12-05T14:11:12Z",
@@ -3293,17 +3320,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 31.1,
+      "starsPerDay": 30,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "threerocks/article2media",
       "url": "https://github.com/threerocks/article2media",
       "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
-      "stars": 736,
+      "stars": 739,
       "license": "MIT",
       "createdAt": "2026-11-08T08:07:28Z",
-      "pushedAt": "2026-12-19T14:17:14Z",
+      "pushedAt": "2026-12-23T11:51:36Z",
       "topics": [
         "agent-skills",
         "bilibili",
@@ -3328,14 +3355,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 16.3,
+      "starsPerDay": 16,
       "discoveredDate": "2026-12-10"
     },
     {
       "id": "sunghwan0112/spritecast",
       "url": "https://github.com/Sunghwan0112/spritecast",
       "description": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
-      "stars": 668,
+      "stars": 669,
       "license": "MIT",
       "createdAt": "2026-11-03T21:16:10Z",
       "pushedAt": "2026-12-20T07:20:15Z",
@@ -3354,7 +3381,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 13.5,
+      "starsPerDay": 13.2,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -3364,7 +3391,7 @@
       "stars": 666,
       "license": "Apache-2.0",
       "createdAt": "2026-10-14T12:25:36Z",
-      "pushedAt": "2026-12-21T01:05:51Z",
+      "pushedAt": "2026-12-24T05:15:42Z",
       "topics": [
         "agent-memory",
         "ai-agents",
@@ -3389,7 +3416,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 9.8,
+      "starsPerDay": 9.4,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -3412,7 +3439,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 30.5,
+      "starsPerDay": 29.1,
       "discoveredDate": "2026-12-10"
     },
     {
@@ -3481,7 +3508,7 @@
       "id": "leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 10961,
+      "stars": 11968,
       "license": "MIT",
       "createdAt": "2026-09-28T22:57:22Z",
       "pushedAt": "2026-12-19T21:40:49Z",
@@ -3495,17 +3522,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 128.3,
+      "starsPerDay": 138.4,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "stars": 5191,
+      "stars": 5230,
       "license": "Apache-2.0",
       "createdAt": "2026-11-22T16:08:49Z",
-      "pushedAt": "2026-12-23T03:18:56Z",
+      "pushedAt": "2026-12-24T07:14:20Z",
       "topics": [
         "agent-readable",
         "ai-agents",
@@ -3532,14 +3559,14 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 169,
+      "starsPerDay": 164.8,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "artemnovitckii/claude-animation-skills",
       "url": "https://github.com/artemnovitckii/claude-animation-skills",
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
-      "stars": 3636,
+      "stars": 3752,
       "license": "MIT",
       "createdAt": "2026-11-01T02:53:31Z",
       "pushedAt": "2026-12-14T01:59:55Z",
@@ -3556,14 +3583,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 69.6,
+      "starsPerDay": 70.4,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "andrew-babo/muse4ai",
       "url": "https://github.com/andrew-babo/muse4ai",
       "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
-      "stars": 2816,
+      "stars": 2833,
       "license": "MIT",
       "createdAt": "2026-11-03T17:45:18Z",
       "pushedAt": "2026-12-22T03:27:49Z",
@@ -3591,14 +3618,46 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 56.7,
+      "starsPerDay": 55.9,
+      "discoveredDate": "2026-12-09"
+    },
+    {
+      "id": "aaryan1524/visualize",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "stars": 2728,
+      "license": "MIT",
+      "createdAt": "2026-11-11T00:46:03Z",
+      "pushedAt": "2026-12-24T07:21:54Z",
+      "topics": [
+        "3d",
+        "agent-skill",
+        "agent-skills",
+        "algorithms",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "data-structures",
+        "education",
+        "explainer",
+        "explorable-explanations",
+        "interactive-learning",
+        "svg",
+        "text-to-speech",
+        "threejs",
+        "visualization"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 62.9,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "fengyiqicoder/awesome-fable-5.2",
       "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
       "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
-      "stars": 2702,
+      "stars": 2716,
       "license": "CC0-1.0",
       "createdAt": "2026-11-10T13:56:30Z",
       "pushedAt": "2026-12-12T01:42:37Z",
@@ -3626,49 +3685,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 63.1,
-      "discoveredDate": "2026-12-09"
-    },
-    {
-      "id": "aaryan1524/visualize",
-      "url": "https://github.com/Aaryan1524/Visualize",
-      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-      "stars": 2611,
-      "license": "MIT",
-      "createdAt": "2026-11-11T00:46:03Z",
-      "pushedAt": "2026-12-23T05:33:34Z",
-      "topics": [
-        "3d",
-        "agent-skill",
-        "agent-skills",
-        "algorithms",
-        "animation",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "data-structures",
-        "education",
-        "explainer",
-        "explorable-explanations",
-        "interactive-learning",
-        "svg",
-        "text-to-speech",
-        "threejs",
-        "visualization"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 61.6,
+      "starsPerDay": 62,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "sol1560/captae",
       "url": "https://github.com/sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "stars": 2603,
+      "stars": 2620,
       "license": "AGPL-3.0",
       "createdAt": "2026-11-26T17:28:47Z",
-      "pushedAt": "2026-12-22T10:25:13Z",
+      "pushedAt": "2026-12-24T05:46:10Z",
       "topics": [
         "browser-extension",
         "downloader",
@@ -3681,7 +3708,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 97.6,
+      "starsPerDay": 94.7,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -3744,10 +3771,10 @@
       "id": "agentes-chat/agentes-chat",
       "url": "https://github.com/agentes-chat/agentes-chat",
       "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
-      "stars": 2443,
+      "stars": 2458,
       "license": "AGPL-3.0",
       "createdAt": "2026-11-09T00:50:28Z",
-      "pushedAt": "2026-12-23T09:29:36Z",
+      "pushedAt": "2026-12-24T09:47:06Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -3772,17 +3799,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 55.1,
+      "starsPerDay": 54.2,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "computeruseagent/autocua",
       "url": "https://github.com/ComputerUseAgent/AutoCua",
       "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
-      "stars": 2386,
+      "stars": 2413,
       "license": "MIT",
       "createdAt": "2026-10-08T21:12:54Z",
-      "pushedAt": "2026-12-23T01:13:29Z",
+      "pushedAt": "2026-12-24T09:46:31Z",
       "topics": [
         "browser-use",
         "browser-use-agent",
@@ -3807,17 +3834,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 31.6,
+      "starsPerDay": 31.5,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "lingcore/winshun",
       "url": "https://github.com/LingCore/WinShun",
       "description": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
-      "stars": 2361,
+      "stars": 2387,
       "license": "MIT",
       "createdAt": "2026-10-08T03:18:00Z",
-      "pushedAt": "2026-12-23T06:45:50Z",
+      "pushedAt": "2026-12-24T07:36:03Z",
       "topics": [
         "chinese",
         "clipboard-history",
@@ -3840,17 +3867,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 31,
+      "starsPerDay": 30.9,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "kubai087/kubai-icons",
       "url": "https://github.com/kubai087/kubai-icons",
       "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
-      "stars": 2289,
+      "stars": 2326,
       "license": "NOASSERTION",
       "createdAt": "2026-11-03T09:52:39Z",
-      "pushedAt": "2026-12-23T08:32:37Z",
+      "pushedAt": "2026-12-24T06:29:07Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -3876,14 +3903,41 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 45.8,
+      "starsPerDay": 45.6,
+      "discoveredDate": "2026-12-09"
+    },
+    {
+      "id": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "stars": 2223,
+      "license": "MIT",
+      "createdAt": "2026-11-14T09:48:23Z",
+      "pushedAt": "2026-12-23T03:56:32Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "creative-writing",
+        "creativity",
+        "design",
+        "llm",
+        "naming",
+        "svg",
+        "ui-design"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 55.6,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "ebony-vinyl/eac-design-world",
       "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
       "description": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
-      "stars": 2204,
+      "stars": 2213,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-17T06:46:19Z",
       "pushedAt": "2026-12-05T20:03:10Z",
@@ -3911,14 +3965,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 32.8,
+      "starsPerDay": 32.5,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "yjid/kensaku",
       "url": "https://github.com/yjid/kensaku",
       "description": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
-      "stars": 2189,
+      "stars": 2191,
       "license": "MIT",
       "createdAt": "2026-10-24T21:00:26Z",
       "pushedAt": "2026-12-21T03:56:30Z",
@@ -3942,34 +3996,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 36.8,
-      "discoveredDate": "2026-12-09"
-    },
-    {
-      "id": "mankidev/antialgorithm",
-      "url": "https://github.com/mankidev/antialgorithm",
-      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
-      "stars": 2176,
-      "license": "MIT",
-      "createdAt": "2026-11-14T09:48:23Z",
-      "pushedAt": "2026-12-23T03:56:32Z",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "creative-writing",
-        "creativity",
-        "design",
-        "llm",
-        "naming",
-        "svg",
-        "ui-design"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 55.8,
+      "starsPerDay": 36.2,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4007,10 +4034,10 @@
       "id": "juliobsz/skills",
       "url": "https://github.com/juliobsz/skills",
       "description": "An agent skill that builds award-caliber websites from one line",
-      "stars": 2072,
+      "stars": 2081,
       "license": "MIT",
       "createdAt": "2026-10-12T00:07:32Z",
-      "pushedAt": "2026-12-22T20:37:56Z",
+      "pushedAt": "2026-12-23T10:15:36Z",
       "topics": [
         "agent-skills",
         "astro",
@@ -4027,7 +4054,38 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 28.6,
+      "starsPerDay": 28.4,
+      "discoveredDate": "2026-12-09"
+    },
+    {
+      "id": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 2081,
+      "license": "Apache-2.0",
+      "createdAt": "2026-11-17T02:25:25Z",
+      "pushedAt": "2026-12-24T08:03:38Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artifacts",
+        "claude-artifacts",
+        "claude-code",
+        "claude-design",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "design-tools",
+        "dsh-plugin",
+        "dsh-plugins",
+        "github-copilot",
+        "local-first",
+        "mcp",
+        "mcp-apps"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 55.8,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4062,44 +4120,13 @@
       "discoveredDate": "2026-12-09"
     },
     {
-      "id": "openartifactsai/open-artifacts",
-      "url": "https://github.com/openartifactsai/open-artifacts",
-      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "stars": 2056,
-      "license": "Apache-2.0",
-      "createdAt": "2026-11-17T02:25:25Z",
-      "pushedAt": "2026-12-23T07:33:51Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "artifacts",
-        "claude-artifacts",
-        "claude-code",
-        "claude-design",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "design-tools",
-        "dsh-plugin",
-        "dsh-plugins",
-        "github-copilot",
-        "local-first",
-        "mcp",
-        "mcp-apps"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 56.6,
-      "discoveredDate": "2026-12-09"
-    },
-    {
       "id": "wuyoscar/aisafetyhot",
       "url": "https://github.com/wuyoscar/AISafetyHot",
       "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
-      "stars": 2037,
+      "stars": 2039,
       "license": "NOASSERTION",
       "createdAt": "2026-10-01T11:33:59Z",
-      "pushedAt": "2026-12-23T07:06:19Z",
+      "pushedAt": "2026-12-24T09:07:36Z",
       "topics": [
         "ai-alignment",
         "ai-governance",
@@ -4118,17 +4145,17 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 24.6,
+      "starsPerDay": 24.3,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "alexgaoth/awesome-reverse-engineered",
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
-      "stars": 1949,
+      "stars": 1961,
       "license": "MIT",
       "createdAt": "2026-10-11T17:30:10Z",
-      "pushedAt": "2026-12-22T14:24:39Z",
+      "pushedAt": "2026-12-23T14:11:57Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -4153,17 +4180,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 26.8,
+      "starsPerDay": 26.6,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "reason-machines/reason-network",
       "url": "https://github.com/reason-machines/reason-network",
       "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
-      "stars": 1929,
+      "stars": 1934,
       "license": "Apache-2.0",
       "createdAt": "2026-10-16T15:34:34Z",
-      "pushedAt": "2026-12-23T08:34:17Z",
+      "pushedAt": "2026-12-24T08:08:33Z",
       "topics": [
         "agent-to-agent",
         "ai-agents",
@@ -4181,14 +4208,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 28.5,
+      "starsPerDay": 28.1,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "marclou/mailcheap",
       "url": "https://github.com/marclou/mailcheap",
       "description": "Newsletters where you pay for the emails you send, not for dormant subscribers, at a fraction of the price of beehiiv and the like. Open source: self-host it, or use mailcheap.ai.",
-      "stars": 1859,
+      "stars": 1862,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-10T12:55:36Z",
       "pushedAt": "2026-12-23T09:07:30Z",
@@ -4209,7 +4236,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 25.2,
+      "starsPerDay": 24.9,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4272,10 +4299,10 @@
       "id": "openqodex/openqodex",
       "url": "https://github.com/openqodex/openqodex",
       "description": "Open source AI code review (Apache 2.0), an alternative to CodeRabbit and Greptile. Choose your review model or use your ChatGPT subscription through Codex before pushing to GitHub, GitLab, Bitbucket or any Git host. Also reviews pull requests in GitHub Actions.",
-      "stars": 1679,
+      "stars": 1685,
       "license": "Apache-2.0",
       "createdAt": "2026-10-02T06:19:06Z",
-      "pushedAt": "2026-12-23T08:42:18Z",
+      "pushedAt": "2026-12-23T18:54:40Z",
       "topics": [
         "agent-skills",
         "ai-code-review",
@@ -4300,14 +4327,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 20.4,
+      "starsPerDay": 20.3,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "abdiraimov-otabek/dashboard-design-skill",
       "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
-      "stars": 1654,
+      "stars": 1664,
       "license": "MIT",
       "createdAt": "2026-10-20T06:20:46Z",
       "pushedAt": "2026-12-09T06:54:57Z",
@@ -4324,14 +4351,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 25.8,
+      "starsPerDay": 25.5,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "vibha-ramprakash/claude-video-effects",
       "url": "https://github.com/Vibha-Ramprakash/claude-video-effects",
       "description": "56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behind-your-head layers. From Hop Studio by @vibha.in.progress",
-      "stars": 1649,
+      "stars": 1664,
       "license": "NOASSERTION",
       "createdAt": "2026-10-22T08:59:18Z",
       "pushedAt": "2026-12-04T13:18:56Z",
@@ -4354,7 +4381,7 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 26.6,
+      "starsPerDay": 26.4,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4382,10 +4409,10 @@
       "id": "21stware/bowel",
       "url": "https://github.com/21stware/bowel",
       "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
-      "stars": 1606,
+      "stars": 1617,
       "license": "NOASSERTION",
       "createdAt": "2026-11-07T17:45:52Z",
-      "pushedAt": "2026-12-23T09:28:45Z",
+      "pushedAt": "2026-12-24T07:53:55Z",
       "topics": [
         "android",
         "clash",
@@ -4412,14 +4439,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 35.2,
+      "starsPerDay": 34.6,
       "discoveredDate": "2026-12-09"
     },
     {
       "id": "heychengc/wallstreet-explainer",
       "url": "https://github.com/HeyChengC/wallstreet-explainer",
       "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
-      "stars": 1605,
+      "stars": 1609,
       "license": "NOASSERTION",
       "createdAt": "2026-10-18T09:33:56Z",
       "pushedAt": "2026-12-12T14:24:23Z",
@@ -4443,7 +4470,7 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 24.3,
+      "starsPerDay": 24,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4584,7 +4611,7 @@
       "id": "emanuele-em/kanzo",
       "url": "https://github.com/emanuele-em/kanzo",
       "description": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
-      "stars": 1517,
+      "stars": 1520,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-25T11:14:03Z",
       "pushedAt": "2026-12-21T08:27:45Z",
@@ -4609,7 +4636,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 25.7,
+      "starsPerDay": 25.4,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4678,7 +4705,7 @@
       "id": "dagoste/squadra",
       "url": "https://github.com/dagoSte/squadra",
       "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits.",
-      "stars": 1050,
+      "stars": 1052,
       "license": "MIT",
       "createdAt": "2026-09-28T04:44:21Z",
       "pushedAt": "2026-12-20T12:52:13Z",
@@ -4706,7 +4733,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 12.2,
+      "starsPerDay": 12.1,
       "discoveredDate": "2026-12-09"
     },
     {
@@ -4751,7 +4778,7 @@
       "id": "gathin23/cleanyourtv",
       "url": "https://github.com/Gathin23/cleanyourtv",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "stars": 66163,
+      "stars": 66384,
       "license": "NOASSERTION",
       "createdAt": "2026-10-17T08:12:35Z",
       "pushedAt": "2026-12-21T14:39:33Z",
@@ -4779,7 +4806,7 @@
         "no-license",
         "star-spike"
       ],
-      "starsPerDay": 986.7,
+      "starsPerDay": 975.3,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -4818,10 +4845,10 @@
       "id": "baarai/artex",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 50245,
+      "stars": 51165,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-08T21:14:39Z",
-      "pushedAt": "2026-12-22T19:56:28Z",
+      "pushedAt": "2026-12-24T05:59:20Z",
       "topics": [
         "ai",
         "ai-agents",
@@ -4848,17 +4875,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 665.4,
+      "starsPerDay": 668.6,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 36427,
+      "stars": 37160,
       "license": "GPL-3.0",
       "createdAt": "2026-12-02T18:09:07Z",
-      "pushedAt": "2026-12-23T09:26:37Z",
+      "pushedAt": "2026-12-24T04:58:10Z",
       "topics": [
         "3d",
         "3mf",
@@ -4873,7 +4900,7 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 1764.9,
+      "starsPerDay": 1716.2,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -4951,10 +4978,10 @@
       "id": "tangency-labs/solidcraft",
       "url": "https://github.com/tangency-labs/solidcraft",
       "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-      "stars": 22653,
+      "stars": 22814,
       "license": "Apache-2.0",
       "createdAt": "2026-10-07T18:57:48Z",
-      "pushedAt": "2026-12-23T09:29:33Z",
+      "pushedAt": "2026-12-24T09:47:50Z",
       "topics": [
         "3d-modeling",
         "brep",
@@ -4970,17 +4997,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 295.7,
+      "starsPerDay": 293.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "juneyaooo/rea-video",
       "url": "https://github.com/JuneYaooo/rea-video",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "stars": 21237,
+      "stars": 21524,
       "license": "Apache-2.0",
       "createdAt": "2026-10-29T16:15:01Z",
-      "pushedAt": "2026-12-22T03:59:43Z",
+      "pushedAt": "2026-12-24T03:30:24Z",
       "topics": [
         "agent-skills",
         "ai-video",
@@ -5005,17 +5032,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 388.1,
+      "starsPerDay": 386.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "ersinkoc/phonebox",
       "url": "https://github.com/ersinkoc/phonebox",
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
-      "stars": 19310,
+      "stars": 19496,
       "license": "MIT",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-23T00:35:12Z",
+      "pushedAt": "2026-12-24T09:30:19Z",
       "topics": [
         "ai-coding",
         "android",
@@ -5042,17 +5069,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 422.6,
+      "starsPerDay": 417.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "microsoft/freehand",
       "url": "https://github.com/microsoft/FreeHand",
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-      "stars": 14294,
+      "stars": 14470,
       "license": "MIT",
       "createdAt": "2026-11-17T09:07:41Z",
-      "pushedAt": "2026-12-23T02:05:25Z",
+      "pushedAt": "2026-12-24T07:23:03Z",
       "topics": [
         "agent-harness",
         "agentopt",
@@ -5066,17 +5093,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 396.9,
+      "starsPerDay": 390.8,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "kkkkhazix/aihot",
       "url": "https://github.com/KKKKhazix/AIHOT",
       "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
-      "stars": 12486,
+      "stars": 12538,
       "license": "MIT",
       "createdAt": "2026-09-28T23:40:05Z",
-      "pushedAt": "2026-12-23T09:22:52Z",
+      "pushedAt": "2026-12-23T18:43:26Z",
       "topics": [
         "ai",
         "chinese",
@@ -5093,17 +5120,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 146.2,
+      "starsPerDay": 145.1,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "stars": 11435,
+      "stars": 11592,
       "license": "MIT",
       "createdAt": "2026-11-26T17:53:07Z",
-      "pushedAt": "2026-12-22T23:12:02Z",
+      "pushedAt": "2026-12-23T14:06:25Z",
       "topics": [
         "ccpa",
         "cli",
@@ -5125,17 +5152,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 429.1,
+      "starsPerDay": 419,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "openfilm/openfilm",
       "url": "https://github.com/openfilm/openfilm",
       "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-      "stars": 11129,
+      "stars": 11197,
       "license": "MIT",
       "createdAt": "2026-10-04T09:29:07Z",
-      "pushedAt": "2026-12-23T08:32:42Z",
+      "pushedAt": "2026-12-24T09:40:13Z",
       "topics": [
         "ai-video",
         "claude-code",
@@ -5148,17 +5175,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 139.1,
+      "starsPerDay": 138.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "mdiri-ai/soduwork",
       "url": "https://github.com/mdiri-ai/SoduWork",
       "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-      "stars": 10434,
+      "stars": 10357,
       "license": "NOASSERTION",
       "createdAt": "2026-10-29T02:43:14Z",
-      "pushedAt": "2026-12-23T05:06:07Z",
+      "pushedAt": "2026-12-24T09:38:34Z",
       "topics": [
         "agent-harness",
         "agent-orchestration",
@@ -5186,17 +5213,17 @@
         "no-license",
         "star-spike"
       ],
-      "starsPerDay": 188.7,
+      "starsPerDay": 184,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "rehan-remade/universal-modder",
       "url": "https://github.com/rehan-remade/universal-modder",
       "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-      "stars": 10308,
+      "stars": 10329,
       "license": "MIT",
       "createdAt": "2026-09-30T05:00:35Z",
-      "pushedAt": "2026-12-23T06:27:09Z",
+      "pushedAt": "2026-12-24T06:26:47Z",
       "topics": [
         "age-of-empires",
         "claude-code",
@@ -5211,14 +5238,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 122.4,
+      "starsPerDay": 121.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "kaankiziltug/logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
       "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-      "stars": 9871,
+      "stars": 9926,
       "license": "MIT",
       "createdAt": "2026-09-26T08:23:34Z",
       "pushedAt": "2026-12-07T13:44:54Z",
@@ -5234,14 +5261,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 112.1,
+      "starsPerDay": 111.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "microsoft/tokeneconomizer",
       "url": "https://github.com/microsoft/TokenEconomizer",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "stars": 9647,
+      "stars": 9675,
       "license": "MIT",
       "createdAt": "2026-10-13T04:16:50Z",
       "pushedAt": "2026-12-18T23:52:36Z",
@@ -5268,17 +5295,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 135.5,
+      "starsPerDay": 133.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "vercel-labs/ui",
       "url": "https://github.com/vercel-labs/ui",
       "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-      "stars": 9227,
+      "stars": 9253,
       "license": "Apache-2.0",
       "createdAt": "2026-10-26T17:39:27Z",
-      "pushedAt": "2026-12-23T08:52:22Z",
+      "pushedAt": "2026-12-24T02:50:45Z",
       "topics": [
         "accessibility",
         "agent",
@@ -5302,17 +5329,44 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 160,
+      "starsPerDay": 157.7,
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "id": "hkuds/game-anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 9223,
+      "license": "MIT",
+      "createdAt": "2026-12-06T05:12:35Z",
+      "pushedAt": "2026-12-24T08:05:39Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "status": "unreviewed",
+      "flags": [
+        "star-spike"
+      ],
+      "starsPerDay": 507,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "qybaihe/bla",
       "url": "https://github.com/qybaihe/bla",
       "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-      "stars": 9169,
+      "stars": 9204,
       "license": "MIT",
       "createdAt": "2026-10-25T05:25:45Z",
-      "pushedAt": "2026-12-23T06:00:21Z",
+      "pushedAt": "2026-12-24T09:22:22Z",
       "topics": [
         "adversarial-ai",
         "ai-security",
@@ -5338,41 +5392,14 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 155,
-      "discoveredDate": "2026-12-08"
-    },
-    {
-      "id": "hkuds/game-anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 9090,
-      "license": "MIT",
-      "createdAt": "2026-12-06T05:12:35Z",
-      "pushedAt": "2026-12-23T07:36:24Z",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "status": "unreviewed",
-      "flags": [
-        "star-spike"
-      ],
-      "starsPerDay": 529.1,
+      "starsPerDay": 152.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "alchaincyf/huashu-art-motion",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
       "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-      "stars": 9007,
+      "stars": 9035,
       "license": "MIT",
       "createdAt": "2026-10-06T04:49:37Z",
       "pushedAt": "2026-12-22T09:36:14Z",
@@ -5394,7 +5421,7 @@
       "flags": [
         "thin-description"
       ],
-      "starsPerDay": 115.2,
+      "starsPerDay": 114.1,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -5434,10 +5461,10 @@
       "id": "el4cteo/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-      "stars": 8194,
+      "stars": 8216,
       "license": "Apache-2.0",
       "createdAt": "2026-11-21T14:40:27Z",
-      "pushedAt": "2026-12-22T19:44:31Z",
+      "pushedAt": "2026-12-23T23:44:04Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -5464,17 +5491,17 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 257.8,
+      "starsPerDay": 250.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "n8n-io/nod",
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "stars": 7937,
+      "stars": 7976,
       "license": "Apache-2.0",
       "createdAt": "2026-09-25T13:46:42Z",
-      "pushedAt": "2026-12-23T09:30:45Z",
+      "pushedAt": "2026-12-24T09:21:19Z",
       "topics": [
         "agents",
         "ai-agent",
@@ -5499,14 +5526,36 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 89.4,
+      "starsPerDay": 88.8,
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "id": "leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
+      "stars": 7751,
+      "license": "MIT",
+      "createdAt": "2026-10-15T06:52:46Z",
+      "pushedAt": "2026-12-19T21:49:33Z",
+      "topics": [
+        "ai-agents",
+        "audio",
+        "claude-code",
+        "mcp",
+        "sfx",
+        "sound-design",
+        "sound-effects"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 110.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "louis-cfm/coucou",
       "url": "https://github.com/Louis-CFM/coucou",
       "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.",
-      "stars": 7741,
+      "stars": 7742,
       "license": "MIT",
       "createdAt": "2026-09-27T21:54:12Z",
       "pushedAt": "2026-12-22T15:23:07Z",
@@ -5534,39 +5583,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 89.5,
-      "discoveredDate": "2026-12-08"
-    },
-    {
-      "id": "leonxlnx/earshot",
-      "url": "https://github.com/Leonxlnx/earshot",
-      "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
-      "stars": 7700,
-      "license": "MIT",
-      "createdAt": "2026-10-15T06:52:46Z",
-      "pushedAt": "2026-12-19T21:49:33Z",
-      "topics": [
-        "ai-agents",
-        "audio",
-        "claude-code",
-        "mcp",
-        "sfx",
-        "sound-design",
-        "sound-effects"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 111.4,
+      "starsPerDay": 88.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "kkkkhazix/agent-autoloop",
       "url": "https://github.com/KKKKhazix/agent-autoloop",
       "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "stars": 7586,
+      "stars": 7607,
       "license": "MIT",
       "createdAt": "2026-11-03T08:02:11Z",
-      "pushedAt": "2026-12-23T01:45:46Z",
+      "pushedAt": "2026-12-24T01:54:56Z",
       "topics": [
         "ai-agents",
         "automation",
@@ -5581,20 +5608,18 @@
         "workflow"
       ],
       "status": "unreviewed",
-      "flags": [
-        "star-spike"
-      ],
-      "starsPerDay": 151.5,
+      "flags": [],
+      "starsPerDay": 148.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "stars": 7507,
+      "stars": 7579,
       "license": "Apache-2.0",
       "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-12-23T09:28:04Z",
+      "pushedAt": "2026-12-24T09:47:03Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -5621,14 +5646,36 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 268.5,
+      "starsPerDay": 261.6,
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "id": "whitebr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "stars": 7340,
+      "license": "MIT",
+      "createdAt": "2026-11-16T21:35:31Z",
+      "pushedAt": "2026-12-24T04:49:04Z",
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "status": "unreviewed",
+      "flags": [
+        "star-spike"
+      ],
+      "starsPerDay": 195.7,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "simbasjungles/free-my-tv",
       "url": "https://github.com/simbasjungles/free-my-tv",
       "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
-      "stars": 7307,
+      "stars": 7335,
       "license": "MIT",
       "createdAt": "2026-10-19T19:29:01Z",
       "pushedAt": "2026-12-22T05:42:06Z",
@@ -5647,36 +5694,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 113.1,
-      "discoveredDate": "2026-12-08"
-    },
-    {
-      "id": "whitebr1ck/agy-powertools",
-      "url": "https://github.com/WhiteBr1ck/agy-powertools",
-      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-      "stars": 7264,
-      "license": "MIT",
-      "createdAt": "2026-11-16T21:35:31Z",
-      "pushedAt": "2026-12-23T05:39:35Z",
-      "topics": [
-        "antigravity",
-        "antigravity-plugin",
-        "codex",
-        "telemetry",
-        "ui-enhancement"
-      ],
-      "status": "unreviewed",
-      "flags": [
-        "star-spike"
-      ],
-      "starsPerDay": 199,
+      "starsPerDay": 111.8,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "el4cteo/blender-skills",
       "url": "https://github.com/EL4CTEO/blender-skills",
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "stars": 7145,
+      "stars": 7304,
       "license": "MIT",
       "createdAt": "2026-10-14T19:08:14Z",
       "pushedAt": "2026-12-23T00:39:39Z",
@@ -5702,17 +5727,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 102.7,
+      "starsPerDay": 103.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "qingyuna/answer-me-with-html",
       "url": "https://github.com/QingYunA/answer-me-with-html",
       "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-      "stars": 7078,
+      "stars": 7096,
       "license": "MIT",
       "createdAt": "2026-10-02T09:57:40Z",
-      "pushedAt": "2026-12-23T06:00:32Z",
+      "pushedAt": "2026-12-24T09:38:29Z",
       "topics": [
         "agent-skill",
         "ai-agent",
@@ -5730,17 +5755,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 86.3,
+      "starsPerDay": 85.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "simplexai-labs/linger",
       "url": "https://github.com/simplexai-labs/linger",
       "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-      "stars": 6982,
+      "stars": 7004,
       "license": "NOASSERTION",
       "createdAt": "2026-11-10T03:50:38Z",
-      "pushedAt": "2026-12-23T09:29:41Z",
+      "pushedAt": "2026-12-24T09:41:03Z",
       "topics": [
         "agent-teams",
         "ai-agent",
@@ -5762,17 +5787,17 @@
         "no-license",
         "star-spike"
       ],
-      "starsPerDay": 161.5,
+      "starsPerDay": 158.3,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "vapi-network/vapi-network",
       "url": "https://github.com/vAPI-Network/vapi-network",
       "description": "Buyer-controlled client for x402 API payments in USDC on Base.",
-      "stars": 6744,
+      "stars": 6771,
       "license": "Apache-2.0",
       "createdAt": "2026-10-02T13:05:19Z",
-      "pushedAt": "2026-12-21T14:16:01Z",
+      "pushedAt": "2026-12-23T19:38:52Z",
       "topics": [
         "agent-payments",
         "agentic-payments",
@@ -5790,17 +5815,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 82.4,
+      "starsPerDay": 81.7,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "stars": 6522,
+      "stars": 6538,
       "license": "NOASSERTION",
       "createdAt": "2026-10-18T18:08:48Z",
-      "pushedAt": "2026-12-23T03:45:50Z",
+      "pushedAt": "2026-12-23T16:42:36Z",
       "topics": [
         "3d",
         "agent-skills",
@@ -5826,17 +5851,17 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 99.4,
+      "starsPerDay": 98.1,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "expo/exact",
       "url": "https://github.com/expo/exact",
       "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.",
-      "stars": 6403,
+      "stars": 6423,
       "license": "MIT",
       "createdAt": "2026-11-02T01:29:01Z",
-      "pushedAt": "2026-12-23T09:30:05Z",
+      "pushedAt": "2026-12-24T09:48:08Z",
       "topics": [
         "ai-agents",
         "appkit",
@@ -5854,17 +5879,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 124.7,
+      "starsPerDay": 122.7,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "onehumanbeing/esp32-iphone-agent",
       "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-      "stars": 6395,
+      "stars": 6417,
       "license": "MIT",
       "createdAt": "2026-10-11T19:10:25Z",
-      "pushedAt": "2026-12-22T23:50:32Z",
+      "pushedAt": "2026-12-24T08:35:28Z",
       "topics": [
         "ai-agent",
         "airplay",
@@ -5889,17 +5914,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 88.1,
+      "starsPerDay": 87.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "ink-q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "stars": 6221,
+      "stars": 6272,
       "license": "MIT",
       "createdAt": "2026-11-19T04:58:46Z",
-      "pushedAt": "2026-12-21T04:54:11Z",
+      "pushedAt": "2026-12-24T04:36:55Z",
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -5926,14 +5951,14 @@
       "flags": [
         "star-spike"
       ],
-      "starsPerDay": 182,
+      "starsPerDay": 178.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "shader-effects-inc/shaders",
       "url": "https://github.com/shader-effects-inc/shaders",
       "description": "The canvas where agents ship magic.",
-      "stars": 6218,
+      "stars": 6226,
       "license": "MIT",
       "createdAt": "2026-09-29T16:36:26Z",
       "pushedAt": "2026-12-22T13:47:55Z",
@@ -5952,7 +5977,7 @@
       "flags": [
         "thin-description"
       ],
-      "starsPerDay": 73.4,
+      "starsPerDay": 72.6,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -5982,10 +6007,10 @@
       "id": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-      "stars": 5252,
+      "stars": 5324,
       "license": "MIT",
       "createdAt": "2026-11-16T19:11:44Z",
-      "pushedAt": "2026-12-23T09:04:10Z",
+      "pushedAt": "2026-12-24T06:05:00Z",
       "topics": [
         "accessibility-testing",
         "ai-agents",
@@ -6010,17 +6035,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 143.5,
+      "starsPerDay": 141.6,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "frigadehq/yogurt",
       "url": "https://github.com/FrigadeHQ/yogurt",
       "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
-      "stars": 5217,
+      "stars": 5235,
       "license": "MIT",
       "createdAt": "2026-11-10T20:01:01Z",
-      "pushedAt": "2026-12-23T07:21:57Z",
+      "pushedAt": "2026-12-24T07:17:50Z",
       "topics": [
         "ai-meeting-assistant",
         "ai-notetaker",
@@ -6045,17 +6070,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 122.6,
+      "starsPerDay": 120.1,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "erkamyaman/unslop-anything",
       "url": "https://github.com/erkamyaman/unslop-anything",
       "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "stars": 5118,
+      "stars": 5172,
       "license": "MIT",
       "createdAt": "2026-11-09T19:42:33Z",
-      "pushedAt": "2026-12-22T23:35:10Z",
+      "pushedAt": "2026-12-23T23:38:11Z",
       "topics": [
         "accessibility",
         "agent-skills",
@@ -6080,49 +6105,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 117.5,
-      "discoveredDate": "2026-12-08"
-    },
-    {
-      "id": "xinatian/mroffice",
-      "url": "https://github.com/XinaTian/MROffice",
-      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
-      "stars": 4923,
-      "license": "AGPL-3.0",
-      "createdAt": "2026-11-10T17:54:07Z",
-      "pushedAt": "2026-12-23T07:53:21Z",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "copilot",
-        "cursor",
-        "document-editor",
-        "docx",
-        "embed",
-        "excel",
-        "mcp",
-        "mcp-server",
-        "microsoft-office-alternative",
-        "office-suite",
-        "pdf-editor",
-        "powerpoint",
-        "pptx",
-        "spreadsheet",
-        "word",
-        "xlsx"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 115.4,
+      "starsPerDay": 116,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "oil-oil/oil-ui",
       "url": "https://github.com/oil-oil/oil-ui",
       "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
-      "stars": 4803,
+      "stars": 4839,
       "license": "MIT",
       "createdAt": "2026-09-30T03:55:35Z",
       "pushedAt": "2026-12-22T15:58:07Z",
@@ -6143,7 +6133,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 57,
+      "starsPerDay": 56.8,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -6183,10 +6173,10 @@
       "id": "goodnight000/api-anything",
       "url": "https://github.com/goodnight000/api-anything",
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
-      "stars": 4639,
+      "stars": 4660,
       "license": "MIT",
       "createdAt": "2026-09-27T11:44:26Z",
-      "pushedAt": "2026-12-23T01:56:28Z",
+      "pushedAt": "2026-12-23T23:54:01Z",
       "topics": [
         "agent-tools",
         "ai-agents",
@@ -6207,7 +6197,42 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 53.4,
+      "starsPerDay": 53,
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "id": "xinatian/mroffice",
+      "url": "https://github.com/XinaTian/MROffice",
+      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
+      "stars": 4528,
+      "license": "AGPL-3.0",
+      "createdAt": "2026-11-10T17:54:07Z",
+      "pushedAt": "2026-12-23T07:53:21Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "copilot",
+        "cursor",
+        "document-editor",
+        "docx",
+        "embed",
+        "excel",
+        "mcp",
+        "mcp-server",
+        "microsoft-office-alternative",
+        "office-suite",
+        "pdf-editor",
+        "powerpoint",
+        "pptx",
+        "spreadsheet",
+        "word",
+        "xlsx"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 103.7,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -6239,10 +6264,10 @@
       "id": "reacher-z/awesome-rea",
       "url": "https://github.com/reacher-z/Awesome-REA",
       "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
-      "stars": 4223,
+      "stars": 4229,
       "license": "MIT",
       "createdAt": "2026-10-16T00:42:04Z",
-      "pushedAt": "2026-12-23T09:27:31Z",
+      "pushedAt": "2026-12-24T09:29:24Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -6267,17 +6292,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 61.8,
+      "starsPerDay": 61,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "zhuyansen/awesome-claude-video-skills",
       "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
       "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
-      "stars": 4170,
+      "stars": 4212,
       "license": "NOASSERTION",
       "createdAt": "2026-09-27T04:06:05Z",
-      "pushedAt": "2026-12-22T15:35:13Z",
+      "pushedAt": "2026-12-23T15:13:07Z",
       "topics": [
         "agent-skills",
         "awesome-list",
@@ -6294,14 +6319,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 47.8,
+      "starsPerDay": 47.7,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "hellohub1212/dsh-windows-mcp",
       "url": "https://github.com/helloHub1212/dsh-windows-mcp",
       "description": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
-      "stars": 4095,
+      "stars": 4153,
       "license": "MIT",
       "createdAt": "2026-10-11T02:20:53Z",
       "pushedAt": "2026-12-17T02:29:33Z",
@@ -6324,10 +6349,10 @@
       "id": "nanaism/yomiyasu",
       "url": "https://github.com/nanaism/yomiyasu",
       "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
-      "stars": 3856,
+      "stars": 3859,
       "license": "MIT",
       "createdAt": "2026-09-30T11:49:32Z",
-      "pushedAt": "2026-12-19T16:11:56Z",
+      "pushedAt": "2026-12-24T09:04:13Z",
       "topics": [
         "agent-skills",
         "ai-writing",
@@ -6346,14 +6371,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 46,
+      "starsPerDay": 45.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "sybil-solutions/inference-optimisation-skill",
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "stars": 3846,
+      "stars": 3852,
       "license": "MIT",
       "createdAt": "2026-11-16T18:40:04Z",
       "pushedAt": "2026-12-04T23:01:33Z",
@@ -6367,14 +6392,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 105,
+      "starsPerDay": 102.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "alchaincyf/huashu-motion",
       "url": "https://github.com/alchaincyf/huashu-motion",
       "description": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
-      "stars": 3831,
+      "stars": 3844,
       "license": "MIT",
       "createdAt": "2026-10-18T12:19:27Z",
       "pushedAt": "2026-12-10T12:34:19Z",
@@ -6395,14 +6420,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 58.1,
+      "starsPerDay": 57.5,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "qianyiai/kurocat",
       "url": "https://github.com/qianyiai/KuroCat",
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
-      "stars": 3686,
+      "stars": 3721,
       "license": "MIT",
       "createdAt": "2026-11-21T15:49:31Z",
       "pushedAt": "2026-12-23T07:38:06Z",
@@ -6430,14 +6455,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 116.1,
+      "starsPerDay": 113.6,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "underleveledbuilder/awesome-short-drama-skills",
       "url": "https://github.com/UnderleveledBuilder/awesome-short-drama-skills",
       "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts",
-      "stars": 3685,
+      "stars": 3711,
       "license": "CC0-1.0",
       "createdAt": "2026-10-13T20:35:18Z",
       "pushedAt": "2026-12-22T00:00:51Z",
@@ -6465,17 +6490,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 52.2,
+      "starsPerDay": 51.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "diygod/pinky",
       "url": "https://github.com/DIYgod/pinky",
       "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-      "stars": 3598,
+      "stars": 3616,
       "license": "Apache-2.0",
       "createdAt": "2026-11-06T16:53:14Z",
-      "pushedAt": "2026-12-23T06:15:13Z",
+      "pushedAt": "2026-12-24T09:40:45Z",
       "topics": [
         "ai-agent",
         "android",
@@ -6488,17 +6513,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 77.1,
+      "starsPerDay": 75.8,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "dozentwelve/papermorph",
       "url": "https://github.com/DozenTwelve/Papermorph",
       "description": "An AI skill that turns books into animated, narrated, interactive web experiences",
-      "stars": 3393,
+      "stars": 3410,
       "license": "MIT",
       "createdAt": "2026-10-03T01:38:22Z",
-      "pushedAt": "2026-12-23T08:02:47Z",
+      "pushedAt": "2026-12-24T04:36:37Z",
       "topics": [
         "ai-agents",
         "ai-education",
@@ -6514,14 +6539,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 41.7,
+      "starsPerDay": 41.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "caru-ini/stack-diagram",
       "url": "https://github.com/caru-ini/stack-diagram",
       "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-      "stars": 3378,
+      "stars": 3381,
       "license": "MIT",
       "createdAt": "2026-11-01T05:35:12Z",
       "pushedAt": "2026-12-20T07:49:43Z",
@@ -6537,17 +6562,17 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 64.8,
+      "starsPerDay": 63.6,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "denissergeevitch/ex-ussr-kinship-research",
       "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-      "stars": 3333,
+      "stars": 3378,
       "license": "MIT",
       "createdAt": "2026-10-25T10:05:56Z",
-      "pushedAt": "2026-12-22T21:13:18Z",
+      "pushedAt": "2026-12-24T01:37:52Z",
       "topics": [
         "agent-skills",
         "archives",
@@ -6560,7 +6585,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 56.5,
+      "starsPerDay": 56.3,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -6602,7 +6627,7 @@
       "id": "shaongitbd/doory",
       "url": "https://github.com/shaongitbd/doory",
       "description": "Open source canva alternative",
-      "stars": 3263,
+      "stars": 3276,
       "license": "NOASSERTION",
       "createdAt": "2026-10-10T00:03:25Z",
       "pushedAt": "2026-12-22T13:08:49Z",
@@ -6626,14 +6651,14 @@
         "thin-description",
         "no-license"
       ],
-      "starsPerDay": 43.9,
+      "starsPerDay": 43.4,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "minglink/dsh-jailbreak-workflow",
       "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
       "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-      "stars": 3239,
+      "stars": 3258,
       "license": "NOASSERTION",
       "createdAt": "2026-11-01T04:50:41Z",
       "pushedAt": "2026-12-22T08:12:53Z",
@@ -6661,14 +6686,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 62.1,
+      "starsPerDay": 61.2,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "n1neman/sapper-v2",
       "url": "https://github.com/N1nEmAn/sapper-v2",
       "description": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
-      "stars": 3154,
+      "stars": 3165,
       "license": "NOASSERTION",
       "createdAt": "2026-10-30T15:12:35Z",
       "pushedAt": "2026-12-22T04:13:28Z",
@@ -6690,14 +6715,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 58.7,
+      "starsPerDay": 57.8,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "josssphzhou/poki",
       "url": "https://github.com/JosssphZhou/poki",
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "stars": 2905,
+      "stars": 2921,
       "license": "AGPL-3.0",
       "createdAt": "2026-11-05T15:04:31Z",
       "pushedAt": "2026-12-22T03:26:05Z",
@@ -6722,37 +6747,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 60.8,
-      "discoveredDate": "2026-12-08"
-    },
-    {
-      "id": "helixdb/helix-foundry",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "stars": 2809,
-      "license": "Apache-2.0",
-      "createdAt": "2026-10-07T05:10:45Z",
-      "pushedAt": "2026-12-23T01:48:45Z",
-      "topics": [
-        "ai-agents",
-        "data-integration",
-        "golang",
-        "graph-database",
-        "helixdb",
-        "knowledge-graph",
-        "nextjs",
-        "ontology"
-      ],
-      "status": "unreviewed",
-      "flags": [],
-      "starsPerDay": 36.4,
+      "starsPerDay": 59.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "zichuanlan/agent-purge",
       "url": "https://github.com/ZiChuanLan/agent-purge",
       "description": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
-      "stars": 2797,
+      "stars": 2839,
       "license": "MIT",
       "createdAt": "2026-10-25T06:06:02Z",
       "pushedAt": "2026-12-21T05:40:28Z",
@@ -6771,14 +6773,37 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 47.3,
+      "starsPerDay": 47.2,
+      "discoveredDate": "2026-12-08"
+    },
+    {
+      "id": "helixdb/helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry",
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "stars": 2814,
+      "license": "Apache-2.0",
+      "createdAt": "2026-10-07T05:10:45Z",
+      "pushedAt": "2026-12-24T08:39:14Z",
+      "topics": [
+        "ai-agents",
+        "data-integration",
+        "golang",
+        "graph-database",
+        "helixdb",
+        "knowledge-graph",
+        "nextjs",
+        "ontology"
+      ],
+      "status": "unreviewed",
+      "flags": [],
+      "starsPerDay": 36,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "voyager-so/vork",
       "url": "https://github.com/voyager-so/vork",
       "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-      "stars": 2794,
+      "stars": 2804,
       "license": "NOASSERTION",
       "createdAt": "2026-11-05T22:37:07Z",
       "pushedAt": "2026-12-22T05:25:51Z",
@@ -6808,14 +6833,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 58.9,
+      "starsPerDay": 57.9,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "atuizz/posewear",
       "url": "https://github.com/atuizz/posewear",
       "description": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
-      "stars": 2791,
+      "stars": 2799,
       "license": "MIT",
       "createdAt": "2026-10-30T19:08:14Z",
       "pushedAt": "2026-12-22T15:15:55Z",
@@ -6843,14 +6868,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 52.1,
+      "starsPerDay": 51.3,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "shinshin86/mesh-avatar-studio",
       "url": "https://github.com/shinshin86/mesh-avatar-studio",
       "description": "Turn one illustration into an animated 2D mesh avatar with a coding agent and a local editor",
-      "stars": 2748,
+      "stars": 2765,
       "license": "MIT",
       "createdAt": "2026-10-04T03:33:57Z",
       "pushedAt": "2026-12-20T00:04:38Z",
@@ -6865,14 +6890,14 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 34.2,
+      "starsPerDay": 34,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "morluto/awesome-reverse-engineering",
       "url": "https://github.com/morluto/awesome-reverse-engineering",
       "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
-      "stars": 2667,
+      "stars": 2680,
       "license": "CC0-1.0",
       "createdAt": "2026-10-09T14:58:20Z",
       "pushedAt": "2026-12-22T19:32:06Z",
@@ -6900,7 +6925,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 35.7,
+      "starsPerDay": 35.4,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -6935,7 +6960,7 @@
       "id": "lexifina/global-law",
       "url": "https://github.com/lexifina/global-law",
       "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
-      "stars": 2574,
+      "stars": 2576,
       "license": "NOASSERTION",
       "createdAt": "2026-10-28T13:34:16Z",
       "pushedAt": "2026-12-23T01:05:47Z",
@@ -6951,14 +6976,14 @@
       "flags": [
         "no-license"
       ],
-      "starsPerDay": 46.1,
+      "starsPerDay": 45.3,
       "discoveredDate": "2026-12-08"
     },
     {
       "id": "claude-guardian/claude-guardian",
       "url": "https://github.com/Claude-Guardian/Claude-Guardian",
       "description": "Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, network environment, and payment options, then provides personalized guidance for local, VPS, or virtual machine setups.",
-      "stars": 2558,
+      "stars": 2560,
       "license": "GPL-3.0",
       "createdAt": "2026-10-15T06:09:53Z",
       "pushedAt": "2026-12-16T13:24:41Z",
@@ -6971,7 +6996,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 37,
+      "starsPerDay": 36.5,
       "discoveredDate": "2026-12-08"
     },
     {
@@ -7096,7 +7121,7 @@
       "id": "zhuyansen/new-term-radar",
       "url": "https://github.com/zhuyansen/new-term-radar",
       "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
-      "stars": 2302,
+      "stars": 2301,
       "license": "MIT",
       "createdAt": "2026-10-12T07:11:01Z",
       "pushedAt": "2026-12-14T07:05:05Z",
@@ -7117,7 +7142,7 @@
       ],
       "status": "unreviewed",
       "flags": [],
-      "starsPerDay": 31.9,
+      "starsPerDay": 31.5,
       "discoveredDate": "2026-12-08"
     }
   ]
