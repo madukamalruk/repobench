@@ -455,6 +455,26 @@
     {
       "id": "sonicloudtech/mouse-mcp",
       "postedAt": "2026-12-26T10:47:42.127Z"
+    },
+    {
+      "id": "kanaworksai-hue/audio-studio-mcp",
+      "postedAt": "2026-12-26T18:36:17.213Z"
+    },
+    {
+      "id": "mutonby/agentring",
+      "postedAt": "2026-12-26T18:36:21.246Z"
+    },
+    {
+      "id": "chipfighter/context-attachment-manager",
+      "postedAt": "2026-12-26T18:36:28.279Z"
+    },
+    {
+      "id": "graphicle-ai/graphicle",
+      "postedAt": "2026-12-26T18:36:32.242Z"
+    },
+    {
+      "id": "oss-invisible/playwright_mcp",
+      "postedAt": "2026-12-26T18:36:35.981Z"
     }
   ]
 }
